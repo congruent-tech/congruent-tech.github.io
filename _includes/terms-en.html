@@ -25,8 +25,10 @@
 
   /* Parts */
   .terms .t-part { margin-top: 3.5rem; }
-  .terms .t-part-head { display: flex; align-items: baseline; gap: .9rem; border-bottom: 2px solid var(--t-ink); padding-bottom: .6rem; margin-bottom: 1.2rem; }
+  .terms .t-part-head { display: grid; grid-template-columns: auto 1fr; column-gap: .9rem; align-items: center; border-bottom: 2px solid var(--t-ink); padding-bottom: .6rem; margin-bottom: 1.2rem; }
   .terms .t-part-letter { font-family: Roboto, sans-serif; font-weight: 700; font-size: 2.2rem; color: var(--t-blue); line-height: 1; }
+  .terms .t-part-head > div { display: contents; }
+  .terms .t-part-head p { grid-column: 2; }
   .terms .t-part-head h2 { font-family: Roboto, sans-serif; font-weight: 700; font-size: 1.6rem; }
   .terms .t-part-head p { color: var(--t-muted); font-size: .95rem; }
 
