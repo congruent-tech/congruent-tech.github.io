@@ -14,6 +14,7 @@ permalink: /en/products/isync/
   "applicationCategory": "UtilitiesApplication",
   "license": "https://opensource.org/licenses/MIT",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "softwareVersion": "0.6.1",
   "codeRepository": "https://github.com/arashkashi/iSyncBackup-",
   "description": "Verified folder and drive mirroring for macOS from the terminal. Copies only what changed and SHA-256-checks every copy.",
   "publisher": { "@type": "Organization", "name": "Congruent Tech UG", "url": "https://congruent-tech.github.io" }
@@ -27,7 +28,8 @@ permalink: /en/products/isync/
     <p class="text-xl text-gray-700 max-w-2xl mx-auto leading-relaxed">
       A backup you can trust. <code>isync</code> mirrors a folder or a whole drive onto another drive,
       copies only what changed, and reads every copied file back from the destination to check it
-      before it says <strong>SYNCED</strong>.
+      before it says <strong>SYNCED</strong>. Type <code>isync</code> on its own and it walks you
+      through it.
     </p>
     <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
       <a href="https://github.com/arashkashi/iSyncBackup-" class="inline-block px-6 py-3 rounded-lg text-white font-semibold shadow" style="background:#1D4ED8;">
@@ -41,7 +43,10 @@ permalink: /en/products/isync/
   </section>
 
   <section class="mb-14">
-    <pre class="bg-gray-900 text-gray-100 rounded-xl p-6 overflow-x-auto text-sm leading-relaxed shadow-xl"><code><span class="text-gray-400"># back up a folder: new and changed files are copied and verified</span>
+    <pre class="bg-gray-900 text-gray-100 rounded-xl p-6 overflow-x-auto text-sm leading-relaxed shadow-xl"><code><span class="text-gray-400"># no arguments: choose what and where, check the suggested settings, start</span>
+isync
+
+<span class="text-gray-400"># back up a folder: new and changed files are copied and verified</span>
 isync ~/Documents /Volumes/BackupDrive/Documents
 
 <span class="text-gray-400"># dry run: show what would change, change nothing</span>
@@ -73,8 +78,20 @@ isync --compare hash ~/Documents /Volumes/BackupDrive/Documents</code></pre>
     <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
       <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Fast on big drives</h2>
       <p class="text-gray-700 leading-relaxed">Unchanged files are not even read. Folders are scanned in
-        parallel with the fastest macOS directory API, and progress shows what it is doing. Runs
-        unattended from launchd or cron with a JSON report.</p>
+        parallel with the fastest macOS directory API, and progress shows the step it is at and how
+        far along it is. Runs unattended from launchd or cron with a JSON report.</p>
+    </div>
+    <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
+      <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Walks you through it</h2>
+      <p class="text-gray-700 leading-relaxed">Run <code>isync</code> with no arguments: pick a recent
+        backup to repeat, or a folder and a drive, then check the suggested settings and start. It
+        shows the exact command, so next time you can type it yourself or put it in a script.</p>
+    </div>
+    <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
+      <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Suggests the safe choice</h2>
+      <p class="text-gray-700 leading-relaxed">It remembers how each backup was run and explains every
+        suggestion: a dry run first when the destination holds other things, a warning when the backup
+        drive seems unplugged or sits on the same disk, a reminder when a full byte-by-byte check is due.</p>
     </div>
   </section>
 
@@ -84,7 +101,7 @@ isync --compare hash ~/Documents /Volumes/BackupDrive/Documents</code></pre>
     <pre class="bg-gray-900 text-gray-100 rounded-lg p-5 overflow-x-auto text-sm"><code>git clone https://github.com/arashkashi/iSyncBackup-.git
 cd iSyncBackup-
 PREFIX=$HOME/.local make install
-isync --version</code></pre>
+isync          <span class="text-gray-400"># start the guided mode</span></code></pre>
     <p class="text-gray-700 mt-4">The full guide, every option and a comparison with rsync are in the
       <a class="text-blue-700 underline" href="https://github.com/arashkashi/iSyncBackup-#readme">README</a>.
       Found a problem or have an idea? <a class="text-blue-700 underline" href="https://github.com/arashkashi/iSyncBackup-/issues">Open an issue</a>.</p>

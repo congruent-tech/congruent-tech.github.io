@@ -37,7 +37,7 @@ permalink: /en/products/
       </div>
       <p class="text-gray-700 leading-relaxed">
         Mirrors a folder or a whole drive onto another drive, copies only what changed, and checks
-        every copy with SHA-256 before it says SYNCED.
+        every copy with SHA-256 before it says SYNCED. Type <code>isync</code> on its own and it walks you through it.
       </p>
       <p class="mt-4 font-semibold" style="color:#1D4ED8;">Learn more →</p>
     </a>
