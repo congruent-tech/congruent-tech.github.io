@@ -4,6 +4,12 @@ on:
   push:
     branches: ["master"]
   workflow_dispatch:
+  # Daily rebuild so future-dated posts (the content drip) go live on their date
+  # and the sitemap's lastmod stays fresh. 05:17 UTC ≈ early morning in Berlin.
+  # NOTE: GitHub disables scheduled workflows after 60 days with no repo activity —
+  # any push (including the drip commits) resets that clock.
+  schedule:
+    - cron: "17 5 * * *"
 
 permissions:
   contents: read
