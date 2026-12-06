@@ -23,7 +23,9 @@ email: congruent.tech.ug@gmail.com
 # Tip jar for Hindsight (Ko-fi or Buy Me a Coffee). Empty hides the button.
 hindsight_tip_url: "https://paypal.me/arashkashithegreat"
 description: >- # this means to ignore newlines until "baseurl:"
-  iOS Developer - Freelancer - Mac OS - SEO Services - Berlin | Congruent Tech
+  Berlin software engineer building AI-powered products — RAG systems, LLM agents,
+  and developer tooling — on 13 years of Swift, iOS and macOS experience, shipped
+  with AI-augmented workflows like Claude Code.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://congruent-tech.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb

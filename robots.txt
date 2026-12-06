@@ -1,0 +1,17 @@
+---
+# Static passthrough — Jekyll copies this to the site root.
+permalink: /robots.txt
+sitemap: false
+---
+User-agent: *
+Allow: /
+
+# Common AI crawlers are welcome (remove any you want to block).
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://congruent-tech.github.io/sitemap.xml
