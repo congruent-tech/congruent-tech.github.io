@@ -14,6 +14,9 @@
 
 /* Specific targeting for insight layout main element */
 main.markdown-body {
+  /* Grow to the article's height. With `flex: 1 1 0%` (Tailwind's flex-1) and overflow
+     hidden, the box shrank to the window height and cut the article off after one screen. */
+  flex: 1 0 auto;
   border-radius: 1rem !important;
   margin: 1rem;
   overflow: hidden;
