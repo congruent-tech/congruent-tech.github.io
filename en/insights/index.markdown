@@ -8,6 +8,22 @@ permalink: /en/insights/
   <h1 class="text-4xl font-bold tracking-tight mb-6 mt-12">Insights</h1>
   <p class="mb-8 text-lg text-gray-600">Explore our technical articles and guides organized by topic</p>
 
+  {% if site.posts.size > 0 %}
+  <!-- Latest Articles (blog drip — future-dated posts appear automatically on their date) -->
+  <div class="mb-12">
+    <h2 class="text-2xl font-bold mb-4">Latest Articles</h2>
+    <div class="space-y-3">
+      {% for post in site.posts limit: 6 %}
+      <a href="{{ post.url }}" class="block bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 border border-gray-200 p-4">
+        <span class="text-xs text-gray-400">{{ post.date | date: "%b %-d, %Y" }}{% if post.category %} · {{ post.category }}{% endif %}</span>
+        <h3 class="text-lg font-semibold text-gray-900">{{ post.title }}</h3>
+        {% if post.description %}<p class="text-sm text-gray-600 mt-1">{{ post.description | strip_html | truncate: 160 }}</p>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
   {% assign insights = site.pages | where_exp: "p", "p.url contains '/en/insights/' and p.url != '/en/insights/'" %}
   
   <!-- Group insights by their parent directory (topic) -->
