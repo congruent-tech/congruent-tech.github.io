@@ -58,3 +58,8 @@ plugins:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Working notes kept beside the site, never published
+exclude:
+  - CLAUDE.md
+  - SEO-PLAN.md
