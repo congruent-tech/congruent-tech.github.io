@@ -1,1 +1,6 @@
 _site/
+
+# Internal notes and Finder files: never part of the public site
+CLAUDE.md
+SEO-PLAN.md
+.DS_Store
