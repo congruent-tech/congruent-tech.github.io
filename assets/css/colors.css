@@ -28,7 +28,7 @@
     color: var(--text-color);
     font-family: Arial, sans-serif;
     margin: 0;
-    padding: 20px;
+    padding: 0;   /* the menu runs edge to edge; the article box keeps its own margin */
   }
   
   /* Primary Button */
