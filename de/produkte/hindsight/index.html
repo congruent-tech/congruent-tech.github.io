@@ -1,0 +1,144 @@
+---
+layout: default
+title: Hindsight for Git – Git-Status und Dateiversionen im Mac-Finder
+description: Hindsight zeigt den Git-Status jeder Datei als Symbol im Finder und öffnet jede frühere Version einer Datei mit ihren Änderungen über das Kontextmenü. Schnell, lokal, privat.
+lang: de
+translation_url: /en/products/hindsight/
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Hindsight for Git",
+  "inLanguage": "de",
+  "operatingSystem": "macOS 12 oder neuer",
+  "applicationCategory": "DeveloperApplication",
+  "description": "Git-Status als Symbol im Finder und der vollständige Verlauf jeder Datei mit gut lesbaren Diffs, direkt aus dem Kontextmenü.",
+  "image": "https://congruent-tech.github.io/assets/products/hindsight/history-window.png",
+  "publisher": { "@type": "Organization", "name": "Congruent Tech UG", "url": "https://congruent-tech.github.io" }
+}
+</script>
+<div class="wrap">
+  <section class="hero">
+    <img class="icon" src="/assets/products/hindsight/icon.png" alt="App-Symbol von Hindsight" width="128" height="128">
+    <p class="kicker"><a href="/de/produkte/" style="color:inherit;text-decoration:none">Produkte</a> · Mac · Finder-Erweiterung</p>
+    <h1 class="measure">Hindsight for Git <span class="tag">Beta</span></h1>
+    <p class="lead">Sehen Sie, was sich in Ihrem Projekt geändert hat, ohne den Finder zu verlassen. Jede Datei zeigt
+      ihren Git-Status als Symbol, und jede frühere Version einer Datei ist einen Rechtsklick entfernt.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/congruent-tech-berlin/hindsight-releases/releases/latest/download/Hindsight.dmg">Hindsight laden</a>
+      <a class="btn" href="#funktionen">Was es kann</a>
+    </div>
+    <p class="fine">macOS 12 oder neuer · Apple silicon und Intel · signiert und notarisiert · öffentliche Beta · 6 Monate kostenlos · Symbole dauerhaft kostenlos</p>
+  </section>
+
+  <figure class="shot">
+    <img src="/assets/products/hindsight/history-window.png" width="1400" height="600" loading="lazy"
+         alt="Das Verlaufsfenster von Hindsight: links die Commits, die eine Datei geändert haben, rechts die Änderungen des gewählten Commits">
+    <figcaption>Rechtsklick auf eine Datei im Finder, dann „Git History…“ – und Sie sehen jede Version.</figcaption>
+  </figure>
+
+  <section id="funktionen" class="section">
+    <div class="cols two">
+      <div>
+        <h2 style="font-size:1.2rem;margin-top:0">Ein Symbol an jeder Datei</h2>
+        <p>Dateien und Ordner in einem Git-Repository bekommen ein kleines Symbol, sodass Sie auf einen Blick
+          sehen, was fertig ist und was nicht. Ein Ordner zeigt den wichtigsten Zustand seines Inhalts.</p>
+        <ul style="padding-left:1.1rem">
+          <li><strong>✓</strong> committet, nichts geändert</li>
+          <li><strong>M</strong> geändert · <strong>A</strong> hinzugefügt · <strong>D</strong> darin gelöscht</li>
+          <li><strong>?</strong> neu, noch nicht in Git · <strong>!</strong> Merge-Konflikt</li>
+          <li>Ignorierte Dateien bekommen kein Symbol</li>
+        </ul>
+      </div>
+      <div>
+        <h2 style="font-size:1.2rem;margin-top:0">Jede Version einer Datei</h2>
+        <p><strong>Git History…</strong> listet jeden Commit auf, der eine Datei berührt hat, Umbenennungen
+          eingeschlossen, mit Ihren noch nicht committeten Änderungen ganz oben. Für jede Version wählen Sie,
+          was Sie sehen möchten: die Änderungen dieses Commits, den Unterschied zur Datei, wie sie jetzt ist,
+          oder die ganze Datei, wie sie damals war. Jede alte Version lässt sich mit einem Klick sichern oder öffnen.</p>
+      </div>
+      <div>
+        <h2 style="font-size:1.2rem;margin-top:0">Committen aus dem Finder</h2>
+        <p><strong>Commit Changes…</strong> zeigt, was sich im Repository geändert hat. Stagen, unstagen,
+          Nachricht schreiben, committen. Verwerfen Sie eine Änderung, landet Ihre Version zuerst im Papierkorb –
+          ein falscher Klick lässt sich also rückgängig machen.</p>
+      </div>
+      <div>
+        <h2 style="font-size:1.2rem;margin-top:0">Die kleinen Dinge</h2>
+        <p>Das Menü <strong>Git</strong> kopiert den Branch-Namen, öffnet den Ordner im Terminal oder die Datei
+          auf GitHub oder GitLab. Diffs zeigen Text, der von rechts nach links läuft, etwa Persisch und Arabisch,
+          richtig herum und folgen dem hellen und dunklen Erscheinungsbild.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section measure">
+    <h2>Schnell – und alles bleibt auf Ihrem Mac</h2>
+    <dl class="facts" style="grid-template-columns:9rem 1fr">
+      <dt>Schont Ihren Mac</dt><dd>Hindsight fragt Git nur nach den Ordnern, die Sie gerade ansehen, merkt sich
+        die Antwort und hält sich bei sehr großen Repositories zurück. Es nimmt nie Gits Sperre und kommt so
+        Ihrem Editor oder Terminal nicht in die Quere.</dd>
+      <dt>Nichts verlässt Ihren Mac</dt><dd>Kein Konto, kein Tracking, keine Netzwerkzugriffe. Selbst der
+        Lizenzschlüssel wird offline geprüft.</dd>
+      <dt>Ihr eigenes Git</dt><dd>Hindsight nutzt das Git, das schon installiert ist (es gehört zu Apples
+        Command Line Tools), und liest Ihre Repositories deshalb genau so wie Git selbst.</dd>
+    </dl>
+  </section>
+
+  <section id="support" class="section measure">
+    <p class="kicker">Öffentliche Beta</p>
+    <h2 style="margin-top:0">6 Monate kostenlos, während wir zuhören</h2>
+    <p>Alle Funktionen sind 6 Monate lang kostenlos, und Ihre Ideen bestimmen, was als Nächstes kommt. Danach
+      brauchen Git History, Commit Changes und das Git-Menü eine Lizenz: geplant <strong>1,99 € einmalig, pro Mac</strong>.
+      Der Onlinekauf kommt bald; bis dahin schickt uns <strong>Request a License…</strong> in der App eine E-Mail.
+      Die Finder-Symbole bleiben dauerhaft kostenlos.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/congruent-tech-berlin/hindsight-releases/releases/latest/download/Hindsight.dmg">Hindsight laden</a>
+      {% if site.hindsight_tip_url and site.hindsight_tip_url != "" %}
+      <a class="btn" href="{{ site.hindsight_tip_url }}" target="_blank" rel="noopener">Einen Kaffee ausgeben <span class="sub">PayPal</span></a>
+      {% endif %}
+      <a class="btn" href="mailto:{{ site.email }}?subject=Hindsight%3A%20Bitte%20melden%2C%20sobald%20Lizenzen%20erh%C3%A4ltlich%20sind">Benachrichtigen, sobald Lizenzen erhältlich sind</a>
+    </div>
+    <p class="fine">Wofür nutzen Sie es, und was fehlt? Wir lesen jede Nachricht, und sie bestimmt mit, was als
+      Nächstes kommt. In der App: <strong>Hindsight › Send Feedback…</strong>, oder
+      <a href="mailto:{{ site.email }}?subject=Hindsight%20Feedback">schreiben Sie uns</a>.</p>
+  </section>
+
+  <section class="section measure faq" style="padding-bottom:5rem">
+    <h2>Fragen</h2>
+    <details>
+      <summary>Muss ich etwas einrichten?</summary>
+      <p>Öffnen Sie das geladene Disk-Image, ziehen Sie Hindsight in den Ordner „Programme“ und öffnen Sie es
+        einmal. Die Finder-Erweiterung schaltet es selbst ein. Die Symbole erscheinen in jedem Git-Repository,
+        das Sie im Finder öffnen.</p>
+    </details>
+    <details>
+      <summary>Funktioniert es in iCloud Drive oder Dropbox?</summary>
+      <p>Nicht in Ordnern, die macOS über einen Cloud-Anbieter anzeigt (iCloud Drive, Dropbox, OneDrive,
+        Google Drive): Dort erlaubt macOS keine Finder-Symbole. Repositories an jedem anderen Ort, auch auf
+        externen Laufwerken, funktionieren.</p>
+    </details>
+    <details>
+      <summary>Kann es mein Repository beschädigen?</summary>
+      <p>Symbole und Verlauf lesen nur. Geändert wird nur etwas, wenn Sie im Commit-Fenster auf Stage, Commit
+        oder Discard klicken – und Discard legt Ihre Version vorher in den Papierkorb.</p>
+    </details>
+    <details>
+      <summary>Ich nutze schon eine andere App mit Finder-Symbolen.</summary>
+      <p>macOS lässt nur eine Erweiterung einen Ordner kennzeichnen. Schalten Sie die andere unter
+        Systemeinstellungen › Allgemein › Anmeldeobjekte &amp; Erweiterungen › Finder aus, bevor Sie Hindsight ausprobieren.</p>
+    </details>
+    <details>
+      <summary>Was passiert nach den 6 Monaten?</summary>
+      <p>Git History, Commit Changes und das Git-Menü pausieren, bis Sie eine Lizenz hinzufügen (geplant 1,99 €,
+        einmalig, für Ihren Mac). Die Finder-Symbole funktionieren weiter. Bis der Onlinekauf startet, klicken Sie
+        in Hindsight › License… auf <strong>Request a License…</strong>, und wir schicken Ihnen einen Schlüssel per E-Mail.</p>
+    </details>
+    <details>
+      <summary>Wie entferne ich es?</summary>
+      <p>Beenden Sie Hindsight und ziehen Sie es aus „Programme“ in den Papierkorb. Die Finder-Erweiterung
+        verschwindet mit.</p>
+    </details>
+  </section>
+</div>

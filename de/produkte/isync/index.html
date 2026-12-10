@@ -1,0 +1,79 @@
+---
+layout: default
+title: iSyncBackup – kostenloses, geprüftes Backup für das Mac-Terminal
+description: iSyncBackup (der Befehl isync) spiegelt einen Ordner oder ein ganzes Laufwerk auf ein anderes Laufwerk, kopiert nur Geändertes und liest jede Kopie mit SHA-256 zurück, bevor es SYNCED meldet. Kostenlos und Open Source.
+lang: de
+translation_url: /en/products/isync/
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "iSyncBackup",
+  "alternateName": "isync",
+  "inLanguage": "de",
+  "operatingSystem": "macOS 13 oder neuer",
+  "applicationCategory": "UtilitiesApplication",
+  "license": "https://opensource.org/licenses/MIT",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "softwareVersion": "0.6.2",
+  "codeRepository": "https://github.com/arashkashi/iSyncBackup-",
+  "description": "Geprüftes Spiegeln von Ordnern und Laufwerken unter macOS im Terminal. Kopiert nur Geändertes und prüft jede Kopie mit SHA-256.",
+  "publisher": { "@type": "Organization", "name": "Congruent Tech UG", "url": "https://congruent-tech.github.io" }
+}
+</script>
+<div class="wrap">
+  <section class="hero">
+    <p class="kicker"><a href="/de/produkte/" style="color:inherit;text-decoration:none">Produkte</a> · Kostenlos · Open Source (MIT)</p>
+    <h1 class="measure">iSyncBackup</h1>
+    <p class="lead">Ein Backup, dem Sie vertrauen können. <code>isync</code> spiegelt einen Ordner oder ein ganzes Laufwerk
+      auf ein anderes Laufwerk, kopiert nur Geändertes und liest jede kopierte Datei vom Ziel zurück, um sie zu
+      prüfen, bevor es <strong>SYNCED</strong> meldet. Geben Sie nur <code>isync</code> ein, und es führt Sie Schritt für Schritt.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/arashkashi/iSyncBackup-">Auf GitHub laden</a>
+      <a class="btn" href="#installieren">In einer Minute installiert</a>
+    </div>
+    <p class="fine">macOS 13 oder neuer · Kommandozeile · keine Abhängigkeiten</p>
+  </section>
+
+  <pre class="terminal"><code><span class="c"># ohne Argumente: Quelle und Ziel wählen, Vorschläge prüfen, starten</span>
+isync
+
+<span class="c"># Ordner sichern: neue und geänderte Dateien werden kopiert und geprüft</span>
+isync ~/Documents /Volumes/BackupDrive/Documents
+
+<span class="c"># Probelauf: zeigt, was sich ändern würde, und ändert nichts</span>
+isync -n --delete ~/Documents /Volumes/BackupDrive/Documents
+
+<span class="c"># vorhandenes Backup Byte für Byte prüfen und Abweichungen reparieren (Bit Rot)</span>
+isync --compare hash ~/Documents /Volumes/BackupDrive/Documents</code></pre>
+
+  <section class="section">
+    <div class="cols">
+      <div><h2 style="font-size:1.2rem;margin-top:0">Beweist die Kopie</h2>
+        <p>Jede kopierte Datei wird vom Ziel zurückgelesen und per SHA-256 verglichen. Die letzte Zeile jedes Laufs ist das Ergebnis: Steht dort nicht SYNCED, sagen die Zeilen darüber genau, was fehlt.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Bewahrt alles, was zum Mac gehört</h2>
+        <p>Finder-Tags, erweiterte Attribute, Resource Forks, Zugriffsrechte und nanosekundengenaue Zeitstempel auf APFS bleiben erhalten – <code>rsync -a</code> verliert unter macOS einige davon.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Vorsichtig beim Löschen</h2>
+        <p>Ohne <code>--delete</code> wird im Backup nie etwas entfernt. Mit der Option kopiert isync zuerst, zeigt dann, was nur noch im Backup existiert, und fragt nach. Mehr als ein Viertel des Backups löscht es nur, wenn Sie darauf bestehen.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Schnell auf großen Laufwerken</h2>
+        <p>Unveränderte Dateien werden nicht einmal gelesen. Ordner werden parallel mit der schnellsten Verzeichnis-API von macOS durchsucht, und die Fortschrittsanzeige nennt den aktuellen Schritt und wie weit er ist. Läuft auch unbeaufsichtigt über launchd oder cron, mit einem Bericht als JSON.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Führt Sie durch</h2>
+        <p>Starten Sie <code>isync</code> ohne Argumente: Wählen Sie ein früheres Backup zum Wiederholen oder einen Ordner und ein Laufwerk, prüfen Sie die vorgeschlagenen Einstellungen und starten Sie. Es zeigt den genauen Befehl, damit Sie ihn beim nächsten Mal selbst eingeben oder in ein Skript schreiben können.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Schlägt die sichere Wahl vor</h2>
+        <p>Es merkt sich, wie jedes Backup lief, und begründet jeden Vorschlag: zuerst ein Probelauf, wenn das Ziel schon anderes enthält; eine Warnung, wenn das Backup-Laufwerk nicht angeschlossen scheint oder auf demselben Datenträger liegt; eine Erinnerung, wenn eine vollständige Prüfung fällig ist.</p></div>
+    </div>
+  </section>
+
+  <section id="installieren" class="section measure" style="padding-bottom:5rem">
+    <h2>Installieren</h2>
+    <p>Sie brauchen Apples Command Line Tools (<code>xcode-select --install</code>). Dann:</p>
+    <pre class="terminal"><code>git clone https://github.com/arashkashi/iSyncBackup-.git
+cd iSyncBackup-
+PREFIX=$HOME/.local make install
+isync          <span class="c"># startet den geführten Modus</span></code></pre>
+    <p style="margin-top:1.2rem">Die vollständige Anleitung, alle Optionen und einen Vergleich mit rsync finden Sie in der
+      <a href="https://github.com/arashkashi/iSyncBackup-#readme">README</a> (auf Englisch).
+      Ein Problem gefunden oder eine Idee? <a href="https://github.com/arashkashi/iSyncBackup-/issues">Eröffnen Sie ein Issue</a>.</p>
+  </section>
+</div>
