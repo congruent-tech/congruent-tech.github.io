@@ -1,47 +1,47 @@
 <style>
   .terms {
-    --t-blue: #1D4ED8;
-    --t-blue-soft: #EFF4FF;
+    --t-blue: var(--accent);
+    --t-blue-soft: var(--wash);
     --t-yellow: #FFB900;
-    --t-yellow-soft: #FFF8E6;
+    --t-yellow-soft: var(--wash);
     --t-brown: #8B5E3C;
-    --t-ink: #1F2937;
-    --t-muted: #6B7280;
-    --t-line: #E5E7EB;
+    --t-ink: var(--ink);
+    --t-muted: var(--ink-3);
+    --t-line: var(--rule);
     color: var(--t-ink);
     font-weight: 400;
     line-height: 1.65;
   }
   .terms h1, .terms h2, .terms h3 { color: var(--t-ink); }
-  .terms h1 { font-family: Roboto, sans-serif; font-weight: 700; font-size: 2.4rem; line-height: 1.15; letter-spacing: -0.01em; }
+  .terms h1 { font-family: var(--serif); font-weight: 700; font-size: 2.4rem; line-height: 1.15; letter-spacing: -0.01em; }
   .terms .t-kicker { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--t-blue); }
   .terms .t-lead { font-size: 1.15rem; color: var(--t-muted); }
 
   /* Short version cards */
   .terms .t-short { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-  .terms .t-short div { background: #fff; border: 1px solid var(--t-line); border-top: 4px solid var(--t-blue); border-radius: .75rem; padding: 1rem 1.1rem; }
-  .terms .t-short strong { display: block; font-family: Roboto, sans-serif; font-weight: 700; margin-bottom: .25rem; }
+  .terms .t-short div { background: var(--paper); border: 1px solid var(--t-line); border-top: 2px solid var(--t-ink); border-radius: .75rem; padding: 1rem 1.1rem; }
+  .terms .t-short strong { display: block; font-family: var(--serif); font-weight: 700; margin-bottom: .25rem; }
   .terms .t-short span { color: var(--t-muted); font-size: .95rem; }
 
   /* Parts */
   .terms .t-part { margin-top: 3.5rem; }
   .terms .t-part-head { display: grid; grid-template-columns: auto 1fr; column-gap: .9rem; align-items: center; border-bottom: 2px solid var(--t-ink); padding-bottom: .6rem; margin-bottom: 1.2rem; }
-  .terms .t-part-letter { font-family: Roboto, sans-serif; font-weight: 700; font-size: 2.2rem; color: var(--t-blue); line-height: 1; }
+  .terms .t-part-letter { font-family: var(--serif); font-weight: 700; font-size: 2.2rem; color: var(--t-blue); line-height: 1; }
   .terms .t-part-head > div { display: contents; }
   .terms .t-part-head p { grid-column: 2; }
-  .terms .t-part-head h2 { font-family: Roboto, sans-serif; font-weight: 700; font-size: 1.6rem; }
+  .terms .t-part-head h2 { font-family: var(--serif); font-weight: 700; font-size: 1.6rem; }
   .terms .t-part-head p { color: var(--t-muted); font-size: .95rem; }
 
   /* Accordion */
-  .terms .acc { border: 1px solid var(--t-line); border-radius: .75rem; background: #fff; margin-bottom: .75rem; transition: box-shadow .2s, border-color .2s; }
-  .terms .acc.open { border-color: #C7D2FE; box-shadow: 0 6px 20px rgba(29, 78, 216, .08); }
+  .terms .acc { border: 1px solid var(--t-line); border-radius: .75rem; background: var(--paper); margin-bottom: .75rem; transition: box-shadow .2s, border-color .2s; }
+  .terms .acc.open { border-color: var(--ink-3); box-shadow: none; }
   .terms .acc-btn { width: 100%; display: flex; align-items: center; gap: 1rem; text-align: left; padding: 1rem 1.2rem; cursor: pointer; background: none; border: 0; border-radius: .75rem; }
   .terms .acc-btn:focus-visible { outline: 3px solid var(--t-yellow); outline-offset: 2px; }
-  .terms .acc-num { flex: none; font-family: Roboto, sans-serif; font-weight: 700; font-size: .85rem; color: var(--t-blue); background: var(--t-blue-soft); border-radius: .5rem; padding: .3rem .55rem; }
+  .terms .acc-num { flex: none; font-family: var(--serif); font-weight: 700; font-size: .85rem; color: var(--t-blue); background: var(--t-blue-soft); border-radius: .5rem; padding: .3rem .55rem; }
   .terms .acc-text { flex: 1; }
-  .terms .acc-title { display: block; font-family: Roboto, sans-serif; font-weight: 700; font-size: 1.15rem; }
+  .terms .acc-title { display: block; font-family: var(--serif); font-weight: 700; font-size: 1.15rem; }
   .terms .acc-sum { display: block; color: var(--t-muted); font-size: .95rem; margin-top: .1rem; }
-  .terms .chev { flex: none; width: 2rem; height: 2rem; border-radius: 999px; display: grid; place-items: center; background: #F3F4F6; transition: background .2s, transform .35s ease; }
+  .terms .chev { flex: none; width: 2rem; height: 2rem; border-radius: 999px; display: grid; place-items: center; background: var(--wash); transition: background .2s, transform .35s ease; }
   .terms .chev::before { content: ""; width: .55rem; height: .55rem; border-right: 2px solid var(--t-ink); border-bottom: 2px solid var(--t-ink); transform: translateY(-2px) rotate(45deg); }
   .terms .acc.open > .acc-btn .chev { transform: rotate(180deg); background: var(--t-blue-soft); }
   .terms .acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
@@ -54,8 +54,8 @@
   .terms .acc-body li + li { margin-top: .35rem; }
 
   /* Second level */
-  .terms .acc .acc { border-radius: .6rem; background: #FAFAFA; margin-bottom: .5rem; box-shadow: none; }
-  .terms .acc .acc.open { background: #fff; }
+  .terms .acc .acc { border-radius: .6rem; background: var(--wash); margin-bottom: .5rem; box-shadow: none; }
+  .terms .acc .acc.open { background: var(--paper); }
   .terms .acc .acc .acc-btn { padding: .75rem 1rem; }
   .terms .acc .acc .acc-title { font-size: 1rem; }
   .terms .acc .acc .acc-body { padding: 0 1rem 1rem 1rem; }
@@ -63,19 +63,19 @@
 
   /* Callouts */
   .terms .t-example { background: var(--t-yellow-soft); border-left: 4px solid var(--t-yellow); border-radius: .5rem; padding: .8rem 1rem; }
-  .terms .t-example::before { content: "Example"; display: block; font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #92400E; margin-bottom: .2rem; }
-  .terms .t-why { border-left: 4px solid var(--t-brown); background: #F8F3EE; border-radius: .5rem; padding: .8rem 1rem; }
+  .terms .t-example::before { content: "Example"; display: block; font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin-bottom: .2rem; }
+  .terms .t-why { border-left: 4px solid var(--t-brown); background: var(--wash); border-radius: .5rem; padding: .8rem 1rem; }
   .terms .t-why::before { content: "Why we do it this way"; display: block; font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--t-brown); margin-bottom: .2rem; }
 
   /* Defect table */
   .terms .t-classes { display: grid; gap: .6rem; }
-  .terms .t-class { display: grid; grid-template-columns: auto 1fr; gap: .8rem; align-items: start; border: 1px solid var(--t-line); border-radius: .6rem; padding: .7rem .9rem; background: #fff; }
+  .terms .t-class { display: grid; grid-template-columns: auto 1fr; gap: .8rem; align-items: start; border: 1px solid var(--t-line); border-radius: .6rem; padding: .7rem .9rem; background: var(--paper); }
   .terms .t-badge { font-size: .75rem; font-weight: 800; border-radius: 999px; padding: .2rem .6rem; white-space: nowrap; }
   .terms .t-badge.c1 { background: #FEE2E2; color: #991B1B; }
   .terms .t-badge.c2 { background: #FEF3C7; color: #92400E; }
   .terms .t-badge.c3 { background: #DCFCE7; color: #166534; }
 
-  .terms .t-tools button { font-size: .9rem; font-weight: 600; color: var(--t-blue); border: 1px solid #C7D2FE; border-radius: 999px; padding: .35rem .9rem; background: #fff; }
+  .terms .t-tools button { font-size: .9rem; font-weight: 600; color: var(--t-blue); border: 1px solid var(--rule); border-radius: 999px; padding: .35rem .9rem; background: var(--paper); }
   .terms .t-tools button:hover { background: var(--t-blue-soft); }
 
   @media (prefers-reduced-motion: reduce) {
@@ -86,9 +86,12 @@
     .terms .acc-btn { padding: .9rem; gap: .7rem; }
     .terms .acc-body { padding: 0 .9rem 1rem .9rem; }
   }
+  .terms > section { margin-top: 2.5rem; }
+  .terms .t-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+  .terms h1 { margin-top: .5rem; }
 </style>
 
-<div class="terms container mx-auto px-4 sm:px-8 md:px-16 lg:px-40 pb-20">
+<div class="terms wrap page">
 
   <header class="mt-12">
     <p class="t-kicker">Terms &amp; Conditions · AGB</p>
@@ -102,7 +105,7 @@
   </header>
 
   <section class="mt-10">
-    <h2 class="text-xl" style="font-family: Roboto, sans-serif; font-weight: 700;">The short version</h2>
+    <h2 class="text-xl" >The short version</h2>
     <div class="t-short mt-4">
       <div><strong>The offer comes first</strong><span>Your offer from us says what we build, by when and for how much. These terms fill in the rest.</span></div>
       <div><strong>You own what you pay for</strong><span>Custom work becomes yours once it is fully paid. You can publish it, sell it and change it.</span></div>
