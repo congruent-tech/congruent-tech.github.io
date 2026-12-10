@@ -1,0 +1,59 @@
+<div class="wrap page">
+  <p class="kicker">Congruent Tech · Berlin</p>
+  <h1 class="measure">Softwareentwicklung &amp; KI-gestützte Produkte</h1>
+  <p class="lead">Congruent Tech ist ein Berliner Softwarestudio unter der Leitung von Arash Kashi. Ich entwickle KI-gestützte Produkte – RAG-Systeme, LLM-Agenten und Entwicklerwerkzeuge – auf Grundlage von 13 Jahren Arbeit mit Swift, iOS und macOS, und setze dabei selbst KI-Werkzeuge wie Claude Code ein.</p>
+  <p class="measure muted">Congruent heißt übereinstimmend: Software, die zu den Anforderungen passt, angemessen kostet und lange hält.</p>
+  <div class="actions">
+    <a class="btn primary" href="/de/leistungen/">Leistungen</a>
+    <a class="btn" href="mailto:{{ site.email }}">Schreiben Sie uns</a>
+  </div>
+
+  <section class="section">
+    <div class="section-head"><h2>Neueste Artikel <span class="muted" style="font-weight:400">(auf Englisch)</span></h2><a href="/en/insights/">Alle Artikel →</a></div>
+    {% include latest-writing.html limit=5 lang="de" %}
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Produkte</h2><a href="/de/produkte/">Alle Produkte →</a></div>
+    <ul class="entries">
+      <li><a href="/de/produkte/hindsight/">
+        <span class="meta">Mac · Finder</span>
+        <span><span class="title">Hindsight for Git</span>
+        <span class="desc" style="display:block">Der Git-Status jeder Datei als Symbol im Finder, und jede frühere Version einer Datei mit ihren Änderungen – einen Rechtsklick entfernt.</span></span>
+      </a></li>
+      <li><a href="/de/produkte/isync/">
+        <span class="meta">Mac · Terminal</span>
+        <span><span class="title">iSyncBackup</span>
+        <span class="desc" style="display:block">Spiegelt einen Ordner oder ein ganzes Laufwerk, kopiert nur Geändertes und prüft jede Kopie mit SHA-256. Kostenlos und Open Source.</span></span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Branchen &amp; Erfahrung</h2></div>
+    <div class="cols">
+      <div><h3>Finanzen</h3><p>Sichere Banking- und Fintech-Anwendungen.</p></div>
+      <div><h3>Gesundheit</h3><p>Health-Tech für Patientenversorgung, Monitoring und medizinische Daten.</p></div>
+      <div><h3>Games &amp; Unterhaltung</h3><p>Leistungsstarke Mobile Games, Medien-Streaming und Content-Apps.</p></div>
+      <div><h3>Forschung &amp; Lehre</h3><p>Software für Datenanalyse, Automatisierung und Unterricht.</p></div>
+      <div><h3>Unternehmenswerkzeuge</h3><p>Interne Tools, Echtzeit-Dashboards und Lieferautomatisierung mit KI-gestützter Planung.</p></div>
+      <div><h3>Suche &amp; Analyse</h3><p>SEO-Audits, strukturierte Daten und Performance-Tracking.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Technologien &amp; Werkzeuge</h2></div>
+    <dl class="facts">
+      <dt>Apple-Plattformen</dt><dd>Swift, SwiftUI, Objective-C, SwiftData, Core Data, CloudKit, Combine, URLSession</dd>
+      <dt>KI &amp; ML</dt><dd>LLM-Agenten, RAG, Vektorsuche, Core ML, Vision</dd>
+      <dt>Backend &amp; APIs</dt><dd>REST- und GraphQL-APIs, Datenpipelines, Dashboards</dd>
+      <dt>Auslieferung</dt><dd>CI/CD, Xcode Instruments, TestFlight, Claude Code</dd>
+      <dt>Web &amp; Suche</dt><dd>Google Search Console, Analytics, PageSpeed Insights, Ahrefs, SEMrush</dd>
+    </dl>
+  </section>
+
+  <section class="section measure">
+    <h2>Kontakt</h2>
+    <p>Erzählen Sie uns, woran Sie arbeiten: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  </section>
+</div>
