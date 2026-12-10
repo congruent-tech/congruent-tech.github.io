@@ -45,7 +45,8 @@
 {%- if page.translation_url %}
 <link rel="alternate" hreflang="{{ seo_lang }}" href="{{ seo_url }}">
 <link rel="alternate" hreflang="{% if page.lang == 'de' %}en{% else %}de{% endif %}" href="{{ page.translation_url | absolute_url }}">
-<link rel="alternate" hreflang="x-default" href="{{ '/en/' | absolute_url }}">
+{%- if page.lang == 'de' %}{% assign en_url = page.translation_url | absolute_url %}{% else %}{% assign en_url = seo_url %}{% endif %}
+<link rel="alternate" hreflang="x-default" href="{{ en_url }}">
 {%- endif %}
 
 {%- if page.date %}

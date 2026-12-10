@@ -1,0 +1,25 @@
+{%- assign u = page.url -%}
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign other = page.translation_url | default: t.switch_home -%}
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="{{ t.home }}" aria-label="{{ t.home_label }}">
+      <img src="/assets/svg/congruent.svg" alt="" width="22" height="22">
+      <span>Congruent Tech</span>
+    </a>
+    <div class="head-end">
+      <nav class="nav" id="site-nav" aria-label="{{ t.main_nav }}">
+        {%- for key in "services,products,insights,about,contact" | split: "," %}
+        {%- assign item = t[key] %}
+        {%- assign current = false %}
+        {%- if u contains item.url %}{% assign current = true %}{% endif %}
+        {%- if key == "insights" and u contains '/en/blog/' %}{% assign current = true %}{% endif %}
+        <a href="{{ item.url }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {%- endfor %}
+      </nav>
+      <a class="lang" href="{{ other }}" hreflang="{{ t.switch_lang }}" lang="{{ t.switch_lang }}" title="{{ t.switch_label }}"><span aria-hidden="true">{{ t.switch_short }}</span><span class="vh">{{ t.switch_label }}</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">{{ t.menu }}</button>
+    </div>
+  </div>
+</header>

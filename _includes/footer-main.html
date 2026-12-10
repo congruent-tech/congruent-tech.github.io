@@ -1,0 +1,21 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] -%}
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© {{ site.time | date: '%Y' }} Congruent Tech UG (haftungsbeschränkt) · Berlin</span>
+    <nav aria-label="{{ t.legal_nav }}">
+      <a href="/en/terms/">{{ t.terms }}</a>
+      <a href="/en/impressum/">Impressum</a>
+      <a href="/en/datenschutzer/">{{ t.privacy }}</a>
+      <a href="#" data-consent-open>Cookies</a>
+      <a href="https://stackoverflow.com/users/2833860/congruent-tech-ug" rel="nofollow noopener" target="_blank">Stack Overflow</a>
+    </nav>
+  </div>
+</footer>
+<div class="consent" id="consent" role="dialog" aria-label="{{ t.consent_label }}" hidden>
+  <p>{{ t.consent_text }} <a href="/en/datenschutzer/">Datenschutz</a></p>
+  <div class="actions">
+    <button class="btn primary" type="button" data-consent="analytics">{{ t.accept }}</button>
+    <button class="btn" type="button" data-consent="none">{{ t.decline }}</button>
+  </div>
+</div>

@@ -1,0 +1,43 @@
+# Interface labels per language. Page text lives in the pages and includes themselves.
+en:
+  home: /en/
+  home_label: "Congruent Tech UG, home"
+  menu: Menu
+  services: { label: Services, url: /en/services/ }
+  products: { label: Products, url: /en/products/ }
+  insights: { label: Insights, url: /en/insights/ }
+  about: { label: About, url: /en/about-us/ }
+  contact: { label: Contact, url: /en/contact-us/ }
+  terms: Terms (AGB)
+  privacy: Datenschutz
+  main_nav: Main
+  legal_nav: Legal
+  switch_label: Deutsch
+  switch_short: DE
+  switch_home: /de/
+  switch_lang: de
+  consent_label: Cookie choice
+  consent_text: "With your consent we use Google Analytics to see which pages are read."
+  accept: Accept
+  decline: Decline
+de:
+  home: /de/
+  home_label: "Congruent Tech UG, Startseite"
+  menu: Menü
+  services: { label: Leistungen, url: /de/leistungen/ }
+  products: { label: Produkte, url: /de/produkte/ }
+  insights: { label: Artikel, url: /en/insights/ }
+  about: { label: Über uns, url: /de/ueber-uns/ }
+  contact: { label: Kontakt, url: /de/kontakt/ }
+  terms: AGB
+  privacy: Datenschutz
+  main_nav: Hauptnavigation
+  legal_nav: Rechtliches
+  switch_label: English
+  switch_short: EN
+  switch_home: /en/
+  switch_lang: en
+  consent_label: Cookie-Auswahl
+  consent_text: "Mit Ihrer Einwilligung nutzen wir Google Analytics, um zu sehen, welche Seiten gelesen werden."
+  accept: Zustimmen
+  decline: Ablehnen

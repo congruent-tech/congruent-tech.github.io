@@ -79,13 +79,20 @@ p { margin: 0 0 1.1rem; }
 .brand img { width: 1.4rem; height: 1.4rem; }
 @media (prefers-color-scheme: dark) { .brand img { filter: invert(1); } }
 .brand small { font: 500 .7rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.head-end { display: flex; align-items: center; gap: 1.6rem; }
 .nav { display: flex; gap: 1.6rem; }
+.lang { font: 600 .75rem/1 var(--sans); letter-spacing: .08em; color: var(--ink-2); text-decoration: none;
+  border: 1px solid var(--rule); border-radius: 3px; padding: .3rem .4rem; }
+.lang:hover { color: var(--ink); border-color: var(--ink-3); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:lang(de) h1, :lang(de) h2, :lang(de) h3, :lang(de) .lead, :lang(de) p, :lang(de) dd, :lang(de) li { hyphens: auto; -webkit-hyphens: auto; }
 .nav a { color: var(--ink-2); text-decoration: none; font-size: .925rem; padding: .3rem 0; border-bottom: 1px solid transparent; }
 .nav a:hover { color: var(--ink); }
 .nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
 .menu-toggle { display: none; background: none; border: 0; padding: .5rem; margin-right: -.5rem; color: var(--ink); cursor: pointer; font: 500 .925rem var(--sans); }
 @media (max-width: 760px) {
   .menu-toggle { display: block; }
+  .head-end { gap: .9rem; }
   .nav { display: none; position: absolute; top: 3.75rem; left: 0; right: 0; flex-direction: column; gap: 0;
     background: var(--paper); border-bottom: 1px solid var(--rule); padding: .5rem 1.5rem 1rem; }
   .nav.open { display: flex; }
