@@ -1,32 +1,17 @@
-<nav class="sticky top-0 z-40 bg-white shadow-md">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between h-16">
-      <a href="/en/" class="flex items-center" aria-label="Congruent Tech UG – home">
-        <img src="/assets/svg/congruent.svg" alt="" class="w-8 h-8 mr-2" />
-        <span class="text-lg font-bold text-gray-900">Congruent Tech. UG</span>
-      </a>
-      <div class="hidden md:flex space-x-6 items-center">
-        {% if page.url == '/en/' or page.url == '/' or page.url == '/en/index.html' %}<a href="/en/" aria-current="page" class="text-blue-700 font-semibold border-b-2 border-blue-700 pb-1">Home</a>{% else %}<a href="/en/" class="text-gray-700 hover:text-blue-600 font-medium border-b-2 border-transparent pb-1">Home</a>{% endif %}
-        {% if page.url contains '/en/services' %}<a href="/en/services" aria-current="page" class="text-blue-700 font-semibold border-b-2 border-blue-700 pb-1">Services</a>{% else %}<a href="/en/services" class="text-gray-700 hover:text-blue-600 font-medium border-b-2 border-transparent pb-1">Services</a>{% endif %}
-        {% if page.url contains '/en/products' %}<a href="/en/products/" aria-current="page" class="text-blue-700 font-semibold border-b-2 border-blue-700 pb-1">Products</a>{% else %}<a href="/en/products/" class="text-gray-700 hover:text-blue-600 font-medium border-b-2 border-transparent pb-1">Products</a>{% endif %}
-        {% if page.url contains '/en/insights' or page.url contains '/en/blog/' %}<a href="/en/insights" aria-current="page" class="text-blue-700 font-semibold border-b-2 border-blue-700 pb-1">Insights</a>{% else %}<a href="/en/insights" class="text-gray-700 hover:text-blue-600 font-medium border-b-2 border-transparent pb-1">Insights</a>{% endif %}
-        {% if page.url contains '/en/about-us' %}<a href="/en/about-us" aria-current="page" class="text-blue-700 font-semibold border-b-2 border-blue-700 pb-1">About Us</a>{% else %}<a href="/en/about-us" class="text-gray-700 hover:text-blue-600 font-medium border-b-2 border-transparent pb-1">About Us</a>{% endif %}
-        {% if page.url contains '/en/contact-us' %}<a href="/en/contact-us" aria-current="page" class="text-blue-700 font-semibold border-b-2 border-blue-700 pb-1">Contact Us</a>{% else %}<a href="/en/contact-us" class="text-gray-700 hover:text-blue-600 font-medium border-b-2 border-transparent pb-1">Contact Us</a>{% endif %}
-      </div>
-      <div class="md:hidden flex items-center">
-        <button id="menu-button" class="text-gray-700 hover:text-gray-900 focus:outline-none">
-          <img id="hamburger-icon" src="{{ site.baseurl }}/assets/svg/hamburger.svg" class="h-8 w-8" alt="Menu Icon">
-          <img id="close-icon" src="{{ site.baseurl }}/assets/svg/close.svg" class="h-8 w-8 hidden" alt="Close Icon">
-        </button>
-      </div>
-    </div>
+{%- assign u = page.url -%}
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/en/" aria-label="Congruent Tech UG, home">
+      <img src="/assets/svg/congruent.svg" alt="" width="22" height="22">
+      <span>Congruent Tech</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/en/services/"{% if u contains '/en/services' %} aria-current="page"{% endif %}>Services</a>
+      <a href="/en/products/"{% if u contains '/en/products' %} aria-current="page"{% endif %}>Products</a>
+      <a href="/en/insights/"{% if u contains '/en/insights' or u contains '/en/blog/' %} aria-current="page"{% endif %}>Insights</a>
+      <a href="/en/about-us/"{% if u contains '/en/about-us' %} aria-current="page"{% endif %}>About</a>
+      <a href="/en/contact-us/"{% if u contains '/en/contact-us' %} aria-current="page"{% endif %}>Contact</a>
+    </nav>
   </div>
-  <div id="mobile-menu" class="hidden md:hidden">
-    {% if page.url == '/en/' or page.url == '/' or page.url == '/en/index.html' %}<a href="/en/" aria-current="page" class="block py-2 px-4 text-blue-700 font-semibold bg-blue-50">Home</a>{% else %}<a href="/en/" class="block py-2 px-4 text-gray-700 hover:bg-gray-200">Home</a>{% endif %}
-    {% if page.url contains '/en/services' %}<a href="/en/services" aria-current="page" class="block py-2 px-4 text-blue-700 font-semibold bg-blue-50">Services</a>{% else %}<a href="/en/services" class="block py-2 px-4 text-gray-700 hover:bg-gray-200">Services</a>{% endif %}
-    {% if page.url contains '/en/products' %}<a href="/en/products/" aria-current="page" class="block py-2 px-4 text-blue-700 font-semibold bg-blue-50">Products</a>{% else %}<a href="/en/products/" class="block py-2 px-4 text-gray-700 hover:bg-gray-200">Products</a>{% endif %}
-    {% if page.url contains '/en/insights' or page.url contains '/en/blog/' %}<a href="/en/insights" aria-current="page" class="block py-2 px-4 text-blue-700 font-semibold bg-blue-50">Insights</a>{% else %}<a href="/en/insights" class="block py-2 px-4 text-gray-700 hover:bg-gray-200">Insights</a>{% endif %}
-    {% if page.url contains '/en/about-us' %}<a href="/en/about-us" aria-current="page" class="block py-2 px-4 text-blue-700 font-semibold bg-blue-50">About Us</a>{% else %}<a href="/en/about-us" class="block py-2 px-4 text-gray-700 hover:bg-gray-200">About Us</a>{% endif %}
-    {% if page.url contains '/en/contact-us' %}<a href="/en/contact-us" aria-current="page" class="block py-2 px-4 text-blue-700 font-semibold bg-blue-50">Contact Us</a>{% else %}<a href="/en/contact-us" class="block py-2 px-4 text-gray-700 hover:bg-gray-200">Contact Us</a>{% endif %}
-  </div>
-</nav>
+</header>

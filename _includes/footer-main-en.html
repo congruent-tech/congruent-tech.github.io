@@ -1,19 +1,19 @@
-<footer class="bg-white border-t">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row justify-between items-center">
-    <div class="flex items-center space-x-4">
-      <img src="/assets/svg/FlaggevonBerlin.svg" alt="Berlin Flag" class="h-5 w-5">
-      <span class="text-gray-700">Berlin · <span class="font-bold">Niederschönhausen</span></span>
-    </div>
-    <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-4 md:mt-0">
-      <a href="/en/terms/" class="text-gray-600 hover:underline">Terms (AGB)</a>
-      <a href="/en/impressum" class="text-gray-600 hover:underline">Impressum</a>
-      <a href="/en/datenschutzer" class="text-gray-600 hover:underline">Datenschutz</a>
-      <a href="/barrierefreiheit" class="text-gray-600 hover:underline">Erklärung zur Barrierefreiheit</a>
-    </div>
-    <div class="flex space-x-4 mt-4 md:mt-0">
-      <a href="https://stackoverflow.com/users/2833860/congruent-tech-ug" target="_blank" rel="nofollow">
-        <img src="/assets/svg/logo-stackoverflow.svg" alt="stackoverflow" class="w-24 h-auto md:w-28 lg:w-32">
-      </a>
-    </div>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© {{ site.time | date: '%Y' }} Congruent Tech UG (haftungsbeschränkt) · Berlin</span>
+    <nav aria-label="Legal">
+      <a href="/en/terms/">Terms (AGB)</a>
+      <a href="/en/impressum/">Impressum</a>
+      <a href="/en/datenschutzer/">Datenschutz</a>
+      <a href="#" data-consent-open>Cookies</a>
+      <a href="https://stackoverflow.com/users/2833860/congruent-tech-ug" rel="nofollow noopener" target="_blank">Stack Overflow</a>
+    </nav>
   </div>
 </footer>
+<div class="consent" id="consent" role="dialog" aria-label="Cookie choice" hidden>
+  <p>With your consent we use Google Analytics to see which pages are read. Mit Ihrer Einwilligung nutzen wir Google Analytics. <a href="/en/datenschutzer/">Datenschutz</a></p>
+  <div class="actions">
+    <button class="btn primary" type="button" data-consent="analytics">Accept</button>
+    <button class="btn" type="button" data-consent="none">Decline</button>
+  </div>
+</div>
