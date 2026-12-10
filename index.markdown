@@ -9,5 +9,4 @@ description: >-
   and developer tooling — on 13 years of Swift, iOS and macOS experience.
 lang: en
 ---
-{% include home-banner.html %}
 {% include home-details.html %}

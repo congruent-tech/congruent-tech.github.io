@@ -1,72 +1,59 @@
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="max-w-3xl">
-    <h1 class="text-4xl font-bold tracking-tight mb-6 mt-4">Software Engineering &amp; AI-Powered Products</h1>
-    <p>Congruent Tech is a Berlin software engineering studio led by Arash Kashi. I build AI-powered products — RAG systems, LLM agents, and developer tooling — on top of 13 years of Swift, iOS, and macOS experience, and I ship them with AI-augmented workflows like Claude Code. Staying true to the company name, the goal is software that is in harmony with the customer’s needs: cost-effective, tailored, and built to last.</p>
+<div class="wrap page">
+  <p class="kicker">Congruent Tech · Berlin</p>
+  <h1 class="measure">Software Engineering &amp; AI-Powered Products</h1>
+  <p class="lead">Congruent Tech is a Berlin software engineering studio led by Arash Kashi. I build AI-powered products — RAG systems, LLM agents and developer tooling — on 13 years of Swift, iOS and macOS work, and ship them with AI-augmented workflows like Claude Code.</p>
+  <p class="measure muted">Congruent means in harmony: software that fits the customer’s needs, costs what it should, and lasts.</p>
+  <div class="actions">
+    <a class="btn primary" href="/en/services/">Services</a>
+    <a class="btn" href="mailto:{{ site.email }}">Write to us</a>
+  </div>
 
-    <h2 class="text-2xl font-bold mt-6">Industries & Sectors of Expertise</h2>
-    <p>Significant experience across multiple industries, combining solid software engineering with modern AI capabilities:</p>
-    <ul class="list-disc list-inside mt-2">
-        <li><strong>Finance</strong> – Secure and efficient banking and fintech applications.</li>
-        <li><strong>Healthcare</strong> – Medical and health-tech solutions for better patient care and data management.</li>
-        <li><strong>Gaming</strong> – Engaging and high-performance mobile games.</li>
-        <li><strong>Entertainment</strong> – Media streaming and content distribution apps.</li>
-        <li><strong>Research & Academia</strong> – Specialized software for data analysis, automation, and educational tools.</li>
-        <li><strong>Enterprise & Business Solutions</strong> – Internal tools for workflow optimization and productivity.</li>
+  <section class="section">
+    <div class="section-head"><h2>Latest writing</h2><a href="/en/insights/">All articles →</a></div>
+    {% include latest-writing.html limit=5 %}
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Products</h2><a href="/en/products/">All products →</a></div>
+    <ul class="entries">
+      <li><a href="/en/products/hindsight/">
+        <span class="meta">Mac · Finder</span>
+        <span><span class="title">Hindsight for Git</span>
+        <span class="desc" style="display:block">Git status badges on your files in Finder, and every earlier version of a file with its changes, one right-click away.</span></span>
+      </a></li>
+      <li><a href="/en/products/isync/">
+        <span class="meta">Mac · Terminal</span>
+        <span><span class="title">iSyncBackup</span>
+        <span class="desc" style="display:block">Mirrors a folder or a whole drive, copies only what changed, and checks every copy with SHA-256. Free and open source.</span></span>
+      </a></li>
     </ul>
+  </section>
 
-    <h2 class="text-2xl font-bold mt-6">Portfolio: Featured Projects</h2>
-    <p>Our past projects emphasize:</p>
-    <ul class="list-disc list-inside mt-2">
-        <li><strong>Data-Intensive Applications</strong> – Advanced data processing and visualization.</li>
-        <li><strong>Standard UI & UX Best Practices</strong> – Intuitive interfaces for user engagement.</li>
-        <li><strong>Market Demand for Data Analysis & Intelligence</strong> – Machine learning and automation for business insights.</li>
-    </ul>
+  <section class="section">
+    <div class="section-head"><h2>Industries &amp; Sectors of Expertise</h2></div>
+    <div class="cols">
+      <div><h3>Finance</h3><p>Secure banking and fintech applications.</p></div>
+      <div><h3>Healthcare</h3><p>Health-tech for patient care, monitoring and medical data.</p></div>
+      <div><h3>Gaming &amp; entertainment</h3><p>High-performance mobile games, media streaming and content apps.</p></div>
+      <div><h3>Research &amp; academia</h3><p>Software for data analysis, automation and teaching.</p></div>
+      <div><h3>Enterprise tools</h3><p>Internal tools, real-time dashboards and delivery automation with AI scheduling.</p></div>
+      <div><h3>Search &amp; analytics</h3><p>SEO audits, structured data and performance tracking.</p></div>
+    </div>
+  </section>
 
-    <h2 class="text-2xl font-bold mt-6">Real-World Use Cases</h2>
-    <ul class="list-disc list-inside mt-2">
-        <li><strong>Delivery Automation</strong> – AI-powered scheduling for optimized dispatching.</li>
-        <li><strong>Enterprise Data Dashboards</strong> – Real-time data analysis and visualization tools.</li>
-        <li><strong>Healthcare Monitoring Solutions</strong> – Patient tracking apps to support medical decision-making.</li>
-        <li><strong>SEO & Web Analytics</strong> – Tools for SEO audits and performance tracking.</li>
-    </ul>
+  <section class="section">
+    <div class="section-head"><h2>Technical Stack &amp; Tools</h2></div>
+    <dl class="facts">
+      <dt>Apple platforms</dt><dd>Swift, SwiftUI, Objective-C, SwiftData, Core Data, CloudKit, Combine, URLSession</dd>
+      <dt>AI &amp; ML</dt><dd>LLM agents, RAG, vector search, Core ML, Vision</dd>
+      <dt>Backend &amp; APIs</dt><dd>REST and GraphQL APIs, data pipelines, dashboards</dd>
+      <dt>Delivery</dt><dd>CI/CD, Xcode Instruments, TestFlight, Claude Code</dd>
+      <dt>Web &amp; search</dt><dd>Google Search Console, Analytics, PageSpeed Insights, Ahrefs, SEMrush</dd>
+    </dl>
+  </section>
 
-    <h2 class="text-2xl font-bold mt-6">Technical Stack & Tools</h2>
-    
-    <h3 class="text-xl font-semibold mt-4">Programming Languages & Frameworks</h3>
-    <ul class="list-disc list-inside mt-2">
-        <li>Swift & SwiftUI – Modern development for iOS/macOS.</li>
-        <li>Objective-C – Maintaining legacy systems.</li>
-        <li>SwiftData & Core Data – Database management and persistence.</li>
-        <li>CloudKit – Apple ecosystem cloud sync and storage.</li>
-    </ul>
-
-    <h3 class="text-xl font-semibold mt-4">Machine Learning & AI</h3>
-    <ul class="list-disc list-inside mt-2">
-        <li>Core ML – AI insights and automation.</li>
-        <li>Vision Framework – Image processing and detection.</li>
-    </ul>
-
-    <h3 class="text-xl font-semibold mt-4">Networking & APIs</h3>
-    <ul class="list-disc list-inside mt-2">
-        <li>URLSession & Combine – Asynchronous networking.</li>
-        <li>GraphQL & RESTful APIs – Data integration and communication.</li>
-    </ul>
-
-    <h3 class="text-xl font-semibold mt-4">Automation & Development Tools</h3>
-    <ul class="list-disc list-inside mt-2">
-        <li>CI/CD Pipelines – Streamlined deployments and testing.</li>
-        <li>Xcode Instruments – Performance monitoring.</li>
-        <li>TestFlight – Beta testing and feedback.</li>
-    </ul>
-
-    <h3 class="text-xl font-semibold mt-4">SEO & Web Optimization Tools</h3>
-    <ul class="list-disc list-inside mt-2">
-        <li>Google Analytics & Search Console – SEO visibility tracking.</li>
-        <li>Ahrefs & SEMrush – Competitive SEO research.</li>
-        <li>PageSpeed Insights – Web and mobile performance audits.</li>
-    </ul>
-
-    <h2 class="text-xl font-bold mt-6">Get in Touch</h2>
-    <p>Let’s discuss how our services can benefit your business. Contact us at 
-        <a href="mailto:arashkashi@gmail.com" class="text-blue-500 hover:underline">here</a>.
-    </p>
-</div></div>
+  <section class="section measure">
+    <h2>Get in touch</h2>
+    <p>Tell us what you are building: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  </section>
+</div>
