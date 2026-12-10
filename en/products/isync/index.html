@@ -20,90 +20,58 @@ permalink: /en/products/isync/
   "publisher": { "@type": "Organization", "name": "Congruent Tech UG", "url": "https://congruent-tech.github.io" }
 }
 </script>
-<div class="container mx-auto px-6 md:px-16 lg:px-40">
-
-  <section class="text-center mt-12 mb-10">
-    <p class="inline-block px-3 py-1 mb-4 text-sm rounded-full font-semibold" style="background:#FFF4D1;color:#8a6500;">Free · open source (MIT)</p>
-    <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-4" style="color:#1D4ED8;">iSyncBackup</h1>
-    <p class="text-xl text-gray-700 max-w-2xl mx-auto leading-relaxed">
-      A backup you can trust. <code>isync</code> mirrors a folder or a whole drive onto another drive,
+<div class="wrap">
+  <section class="hero">
+    <p class="kicker"><a href="/en/products/" style="color:inherit;text-decoration:none">Products</a> · Free · open source (MIT)</p>
+    <h1 class="measure">iSyncBackup</h1>
+    <p class="lead">A backup you can trust. <code>isync</code> mirrors a folder or a whole drive onto another drive,
       copies only what changed, and reads every copied file back from the destination to check it
-      before it says <strong>SYNCED</strong>. Type <code>isync</code> on its own and it walks you
-      through it.
-    </p>
-    <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
-      <a href="https://github.com/arashkashi/iSyncBackup-" class="inline-block px-6 py-3 rounded-lg text-white font-semibold shadow" style="background:#1D4ED8;">
-        Get it on GitHub
-      </a>
-      <a href="#install" class="inline-block px-6 py-3 rounded-lg font-semibold border border-gray-300 text-gray-700 bg-white">
-        Install in one minute
-      </a>
+      before it says <strong>SYNCED</strong>. Type <code>isync</code> on its own and it walks you through it.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/arashkashi/iSyncBackup-">Get it on GitHub</a>
+      <a class="btn" href="#install">Install in one minute</a>
     </div>
-    <p class="mt-4 text-sm text-gray-500">macOS 13 or later · command line · no dependencies</p>
+    <p class="fine">macOS 13 or later · command line · no dependencies</p>
   </section>
 
-  <section class="mb-14">
-    <pre class="bg-gray-900 text-gray-100 rounded-xl p-6 overflow-x-auto text-sm leading-relaxed shadow-xl"><code><span class="text-gray-400"># no arguments: choose what and where, check the suggested settings, start</span>
+  <pre class="terminal"><code><span class="c"># no arguments: choose what and where, check the suggested settings, start</span>
 isync
 
-<span class="text-gray-400"># back up a folder: new and changed files are copied and verified</span>
+<span class="c"># back up a folder: new and changed files are copied and verified</span>
 isync ~/Documents /Volumes/BackupDrive/Documents
 
-<span class="text-gray-400"># dry run: show what would change, change nothing</span>
+<span class="c"># dry run: show what would change, change nothing</span>
 isync -n --delete ~/Documents /Volumes/BackupDrive/Documents
 
-<span class="text-gray-400"># check an existing backup byte by byte and repair what differs (bit rot)</span>
+<span class="c"># check an existing backup byte by byte and repair what differs (bit rot)</span>
 isync --compare hash ~/Documents /Volumes/BackupDrive/Documents</code></pre>
-  </section>
 
-  <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
-    <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
-      <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Proves the copy</h2>
-      <p class="text-gray-700 leading-relaxed">Every copied file is read back from the destination and
-        compared with SHA-256. The last line of each run is the verdict: if it does not say SYNCED,
-        the lines above say exactly what is missing.</p>
-    </div>
-    <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
-      <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Keeps everything Mac</h2>
-      <p class="text-gray-700 leading-relaxed">Finder tags, extended attributes, resource forks,
-        permissions and nanosecond timestamps on APFS are preserved, where <code>rsync -a</code> on
-        macOS drops some of them.</p>
-    </div>
-    <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
-      <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Careful with deletions</h2>
-      <p class="text-gray-700 leading-relaxed">Without <code>--delete</code> nothing is ever removed
-        from the backup. With it, isync copies first, then shows what exists only in the backup and asks.
-        It refuses to delete more than a quarter of the backup unless you insist.</p>
-    </div>
-    <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
-      <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Fast on big drives</h2>
-      <p class="text-gray-700 leading-relaxed">Unchanged files are not even read. Folders are scanned in
-        parallel with the fastest macOS directory API, and progress shows the step it is at and how
-        far along it is. Runs unattended from launchd or cron with a JSON report.</p>
-    </div>
-    <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
-      <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Walks you through it</h2>
-      <p class="text-gray-700 leading-relaxed">Run <code>isync</code> with no arguments: pick a recent
-        backup to repeat, or a folder and a drive, then check the suggested settings and start. It
-        shows the exact command, so next time you can type it yourself or put it in a script.</p>
-    </div>
-    <div class="bg-white rounded-xl p-6 shadow border border-gray-100">
-      <h2 class="text-2xl font-bold mb-3" style="color:#1D4ED8;">Suggests the safe choice</h2>
-      <p class="text-gray-700 leading-relaxed">It remembers how each backup was run and explains every
-        suggestion: a dry run first when the destination holds other things, a warning when the backup
-        drive seems unplugged or sits on the same disk, a reminder when a full byte-by-byte check is due.</p>
+  <section class="section">
+    <div class="cols">
+      <div><h2 style="font-size:1.2rem;margin-top:0">Proves the copy</h2>
+        <p>Every copied file is read back from the destination and compared with SHA-256. The last line of each run is the verdict: if it does not say SYNCED, the lines above say exactly what is missing.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Keeps everything Mac</h2>
+        <p>Finder tags, extended attributes, resource forks, permissions and nanosecond timestamps on APFS are preserved, where <code>rsync -a</code> on macOS drops some of them.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Careful with deletions</h2>
+        <p>Without <code>--delete</code> nothing is ever removed from the backup. With it, isync copies first, then shows what exists only in the backup and asks. It refuses to delete more than a quarter of the backup unless you insist.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Fast on big drives</h2>
+        <p>Unchanged files are not even read. Folders are scanned in parallel with the fastest macOS directory API, and progress shows the step it is at and how far along it is. Runs unattended from launchd or cron with a JSON report.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Walks you through it</h2>
+        <p>Run <code>isync</code> with no arguments: pick a recent backup to repeat, or a folder and a drive, then check the suggested settings and start. It shows the exact command, so next time you can type it yourself or put it in a script.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Suggests the safe choice</h2>
+        <p>It remembers how each backup was run and explains every suggestion: a dry run first when the destination holds other things, a warning when the backup drive seems unplugged or sits on the same disk, a reminder when a full byte-by-byte check is due.</p></div>
     </div>
   </section>
 
-  <section id="install" class="bg-white rounded-xl p-8 shadow border border-gray-100 mb-20">
-    <h2 class="text-2xl font-bold mb-4" style="color:#1D4ED8;">Install</h2>
-    <p class="text-gray-700 mb-4">You need Apple's Command Line Tools (<code>xcode-select --install</code>). Then:</p>
-    <pre class="bg-gray-900 text-gray-100 rounded-lg p-5 overflow-x-auto text-sm"><code>git clone https://github.com/arashkashi/iSyncBackup-.git
+  <section id="install" class="section measure" style="padding-bottom:5rem">
+    <h2>Install</h2>
+    <p>You need Apple's Command Line Tools (<code>xcode-select --install</code>). Then:</p>
+    <pre class="terminal"><code>git clone https://github.com/arashkashi/iSyncBackup-.git
 cd iSyncBackup-
 PREFIX=$HOME/.local make install
-isync          <span class="text-gray-400"># start the guided mode</span></code></pre>
-    <p class="text-gray-700 mt-4">The full guide, every option and a comparison with rsync are in the
-      <a class="text-blue-700 underline" href="https://github.com/arashkashi/iSyncBackup-#readme">README</a>.
-      Found a problem or have an idea? <a class="text-blue-700 underline" href="https://github.com/arashkashi/iSyncBackup-/issues">Open an issue</a>.</p>
+isync          <span class="c"># start the guided mode</span></code></pre>
+    <p style="margin-top:1.2rem">The full guide, every option and a comparison with rsync are in the
+      <a href="https://github.com/arashkashi/iSyncBackup-#readme">README</a>.
+      Found a problem or have an idea? <a href="https://github.com/arashkashi/iSyncBackup-/issues">Open an issue</a>.</p>
   </section>
 </div>
