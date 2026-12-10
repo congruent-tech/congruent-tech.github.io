@@ -85,7 +85,7 @@ p { margin: 0 0 1.1rem; }
   border: 1px solid var(--rule); border-radius: 3px; padding: .3rem .4rem; }
 .lang:hover { color: var(--ink); border-color: var(--ink-3); }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-:lang(de) h1, :lang(de) h2, :lang(de) h3, :lang(de) .lead, :lang(de) p, :lang(de) dd, :lang(de) li { hyphens: auto; -webkit-hyphens: auto; }
+@media (max-width: 600px) { :lang(de) h1, :lang(de) h2, :lang(de) h3, :lang(de) dd { hyphens: auto; -webkit-hyphens: auto; } }
 .nav a { color: var(--ink-2); text-decoration: none; font-size: .925rem; padding: .3rem 0; border-bottom: 1px solid transparent; }
 .nav a:hover { color: var(--ink); }
 .nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }

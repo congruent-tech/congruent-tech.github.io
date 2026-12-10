@@ -2,6 +2,7 @@
 {%- assign lang = page.lang | default: 'en' -%}
 {%- assign t = site.data.i18n[lang] -%}
 {%- assign other = page.translation_url | default: t.switch_home -%}
+{%- assign keys = "services,products,insights,about,contact" | split: "," -%}
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="{{ t.home }}" aria-label="{{ t.home_label }}">
@@ -10,7 +11,7 @@
     </a>
     <div class="head-end">
       <nav class="nav" id="site-nav" aria-label="{{ t.main_nav }}">
-        {%- for key in "services,products,insights,about,contact" | split: "," %}
+        {%- for key in keys %}
         {%- assign item = t[key] %}
         {%- assign current = false %}
         {%- if u contains item.url %}{% assign current = true %}{% endif %}
