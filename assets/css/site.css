@@ -107,7 +107,7 @@ p { margin: 0 0 1.1rem; }
   text-decoration: none; border: 1px solid var(--ink); color: var(--ink); background: transparent; transition: background .15s, color .15s; }
 .btn:hover { background: var(--ink); color: var(--paper); }
 .btn.primary { background: var(--ink); color: var(--paper); }
-.btn.primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
 .btn .sub { font-weight: 400; opacity: .7; font-size: .85em; }
 
 /* Lists of entries: articles, products, services */
@@ -186,7 +186,7 @@ p { margin: 0 0 1.1rem; }
 .prose pre, .prose .highlight { margin: 1.5rem 0; }
 .prose pre { background: var(--wash); border: 1px solid var(--rule); border-radius: 8px; padding: 1rem 1.2rem; overflow-x: auto; line-height: 1.55; font-size: .85rem; }
 .prose .highlight pre { margin: 0; }
-.prose .mermaid { margin: 2rem 0; text-align: center; background: transparent; border: 0; }
+.prose .mermaid { margin: 2rem 0; text-align: center; font-family: var(--sans); }
 .prose hr { margin: 2.5rem 0; }
 
 /* Article header and series navigation */
