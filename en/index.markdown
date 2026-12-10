@@ -8,5 +8,6 @@ description: >-
   Berlin software engineer building AI-powered products — RAG systems, LLM agents,
   and developer tooling — on 13 years of Swift, iOS and macOS experience.
 lang: en
+translation_url: /de/
 ---
 {% include home-details.html %}

@@ -1,11 +1,11 @@
-{%- comment -%} Newest articles across the blog and the Insights pages. include.limit sets how many. {%- endcomment -%}
+{%- comment -%} Newest articles across the blog and the Insights pages. include.limit sets how many; include.lang "de" gives German dates and labels. {%- endcomment -%}
 {%- assign dated = site.pages | where: "layout", "insight" | where_exp: "p", "p.date" | where_exp: "p", "p.part == nil or p.part == 1" -%}
 {%- assign all = dated | concat: site.posts | sort: "date" | reverse -%}
 <ul class="entries">
 {%- for p in all limit: include.limit %}
   <li><a href="{{ p.url }}">
-    <span class="meta"><time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%-d %b %Y" }}</time></span>
-    <span><span class="title">{{ p.title }}</span>{% if p.series %}<span class="desc small muted" style="display:block">Series · {{ p.series }}, {{ site.data.iassist_series | size }} parts</span>{% endif %}
+    <span class="meta"><time datetime="{{ p.date | date_to_xmlschema }}">{% if include.lang == "de" %}{{ p.date | date: "%-d.%-m.%Y" }}{% else %}{{ p.date | date: "%-d %b %Y" }}{% endif %}</time></span>
+    <span><span class="title">{{ p.title }}</span>{% if p.series %}<span class="desc small muted" style="display:block">{% if include.lang == "de" %}Serie · {{ p.series }}, {{ site.data.iassist_series | size }} Teile{% else %}Series · {{ p.series }}, {{ site.data.iassist_series | size }} parts{% endif %}</span>{% endif %}
     {%- assign d = p.description | default: p.excerpt | strip_html | strip_newlines -%}
     {%- if d != "" %}<span class="desc" style="display:block">{{ d | truncate: 170 }}</span>{% endif %}</span>
   </a></li>

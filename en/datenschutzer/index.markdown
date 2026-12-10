@@ -3,6 +3,7 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: default
+lang: de
 title: iOS Developer - Freelancer - Mac OS - SEO Services - Berlin | Congruent Tech
 ---
 {% include datenschutzer.html %}

@@ -1,6 +1,8 @@
 ---
 layout: default
 title: About us - Freelancer - MacOS - iOS - SEO Services - Berlin | Congruent Tech
+lang: en
+translation_url: /de/ueber-uns/
 ---
 <div class="wrap page">
   <p class="kicker">About</p>

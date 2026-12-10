@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Contact us - Freelancer - MacOS - iOS - SEO Services - Berlin | Congruent Tech
+lang: en
+translation_url: /de/kontakt/
 ---
 <div class="wrap page">
   <p class="kicker">Contact</p>

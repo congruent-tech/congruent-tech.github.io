@@ -3,6 +3,8 @@ layout: default
 title: Products - Mac apps by Congruent Tech, Berlin
 description: Small, fast Mac apps made in Berlin by Congruent Tech.
 permalink: /en/products/
+lang: en
+translation_url: /de/produkte/
 ---
 <div class="wrap page">
   <p class="kicker">Products</p>
