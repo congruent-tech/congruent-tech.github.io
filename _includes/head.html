@@ -4,6 +4,11 @@
 {% include json-ld-organization.html %}
 {%- if page.url contains '/services' %}
 {% include json-ld-services.html %}
+{%- elsif page.url contains '/de/leistungen' %}
+{% include json-ld-services-de.html %}
+{%- endif %}
+{%- if page.url == '/' or page.url == '/en/' or page.url == '/de/' %}
+{% include json-ld-website.html %}
 {%- endif %}
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="icon" href="{{ '/assets/JPEG/congruent_32.jpg' | relative_url }}" type="image/jpeg">

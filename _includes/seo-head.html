@@ -35,6 +35,9 @@
 <meta property="og:url" content="{{ seo_url }}">
 <meta property="og:image" content="{{ seo_image }}">
 <meta property="og:locale" content="{{ og_locale }}">
+{%- if page.translation_url %}
+<meta property="og:locale:alternate" content="{% if og_locale == 'de_DE' %}en_US{% else %}de_DE{% endif %}">
+{%- endif %}
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary">
