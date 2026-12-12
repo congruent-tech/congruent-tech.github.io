@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Kontakt | Congruent Tech, Berlin
+title: Kontakt – Softwareentwicklung in Berlin | Congruent Tech
 description: So erreichen Sie Congruent Tech UG in Berlin – am schnellsten per E-Mail.
 lang: de
 translation_url: /en/contact-us/

@@ -1,9 +1,9 @@
 ---
 layout: default
-title: "Congruent Tech — Softwareentwicklung und KI-Produkte aus Berlin"
+title: "Softwareentwicklung & KI-Entwicklung in Berlin | Congruent Tech"
 description: >-
-  Softwareentwicklung aus Berlin: KI-gestützte Produkte, RAG-Systeme, LLM-Agenten und
-  Entwicklerwerkzeuge, auf Grundlage von 13 Jahren Erfahrung mit Swift, iOS und macOS.
+  Congruent Tech in Berlin entwickelt KI-Lösungen für Unternehmen – KI-Agenten, RAG,
+  Automatisierung – und native Apps für iPhone, iPad und Mac. 13 Jahre Erfahrung mit Swift.
 lang: de
 translation_url: /en/
 ---
