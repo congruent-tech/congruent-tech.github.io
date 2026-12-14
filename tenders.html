@@ -139,12 +139,14 @@ permalink: /tenders.html
 
 <header>
   <h1>Public IT tenders – shortlist (as of 14 Dec 2026)</h1>
-  <p>German public-sector IT tenders that a small team of one or two people could realistically take on, or take on with a partner. Everything here comes from public notices and the buyers' published tender documents.</p>
+  <p>German public-sector IT tenders sorted in two phases: first those Congruent Tech can bid for alone (one developer), then those that need a team of two (developer and project manager). Everything here comes from public notices and the buyers' published tender documents.</p>
   <p class="meta">Status checked on 14 Dec 2026 (second sweep: small tenders, Germany only). Deadlines are German time. Always confirm dates on the portal: buyers extend, change or cancel tenders.</p>
 </header>
 
 <div class="summary">
-  <span class="badge b-open">10 open</span>
+  <span class="badge b-open">4 alone</span>
+  <span class="badge b-open">3 for two people</span>
+  <span class="badge b-out">3 need a partner</span>
   <span class="badge b-watch">2 watching</span>
   <span class="badge b-out">ruled out or closed: see list</span>
 </div>
@@ -152,15 +154,183 @@ permalink: /tenders.html
 <nav class="filter" aria-label="Filter by status">
   <span>Show:</span>
   <button type="button" data-filter="all" aria-pressed="true">All</button>
-  <button type="button" data-filter="open" aria-pressed="false">Open</button>
+  <button type="button" data-filter="solo" aria-pressed="false">Alone</button>
+  <button type="button" data-filter="duo" aria-pressed="false">Two people</button>
+  <button type="button" data-filter="partner" aria-pressed="false">Partner needed</button>
   <button type="button" data-filter="watch" aria-pressed="false">Watching</button>
   <button type="button" data-filter="out" aria-pressed="false">Ruled out / closed</button>
 </nav>
 
-<!-- ================= OPEN ================= -->
-<section id="open" data-status="open">
-  <h2>1. Open and worth a look</h2>
-  <p class="lead">Sorted by deadline. "Fit" notes describe what the tender asks of a 1–2 person team; they are not bid decisions.</p>
+<!-- ================= OPEN: ALONE ================= -->
+<section id="solo" data-status="solo">
+  <h2>Phase 1: Congruent Tech alone</h2>
+  <p class="lead">One developer can bid and deliver these. Sorted by deadline; notes describe what the tender asks, not bid decisions.</p>
+
+  <!-- klasseSachsen -->
+  <article class="card">
+    <div class="card-head">
+      <h3>App-Entwicklung klasseSachsen <span class="gloss">(mobile education and discovery app for a Saxon state exhibition)</span></h3>
+      <span class="deadline">Bids: 22 Dec 2026, 12:00 (extended)</span>
+    </div>
+    <p class="buyer">Staatliche Schlösser, Burgen und Gärten Sachsen gGmbH, Dresden · VgV 10/26 · EU open procedure</p>
+    <p class="scope">Concept, development and provision of a mobile education and discovery app for school classes visiting the 5th Saxon State Exhibition at the Albrechtsburg in Meissen. The deadline was first 30 Nov 2026 and has been extended.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published</dd>
+      <dt>Duration</dt><dd>16 months from 1 Jan 2027</dd>
+      <dt>Portal / notice</dt><dd>evergabe.de · <a href="https://www.evergabe.de/unterlagen/01a177d8-f987-4044-9320-05817abe0104/zustellweg-auswaehlen" rel="noopener noreferrer">public documents</a> · <a href="https://ted.europa.eu/en/notice/-/detail/863709-2026" rel="noopener noreferrer">EU notice 863709-2026</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>Suitability by self-declarations: total turnover, turnover in comparable work, staff numbers, liability insurance</li>
+        <li>Award: 35% price, 65% quality</li>
+        <li>German procedure</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Why in this group</strong>One developer can carry it: a defined app build with a clear end, concept to delivery over 16 months. Check the turnover and staff declarations against any minimums in the documents.</div>
+  </article>
+
+  <!-- BGZ -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Programmierunterstützung, Los 1 (ILS) und Los 2 (BIS) <span class="gloss">(programming support for in-house applications, 2 lots)</span></h3>
+      <span class="deadline">Bids: 8 Jan 2027, 16:00</span>
+    </div>
+    <p class="buyer">BGZ Gesellschaft für Zwischenlagerung mbH (federal interim-storage company), Essen · tender no. 00510171975 · EU open procedure, framework per lot</p>
+    <p class="scope">Programming, extension, bug fixing, testing and technical documentation of the buyer's own applications, built on its in-house development framework and coordinated with its technical project lead. Lot 1 (ILS): storage information system, about 1,600 hours. Lot 2 (BIS): operations information system (orders, recurring inspections, asset data, change handling), about 2,000 hours, roughly 2 days a week. A bidder may bid on both lots.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published; budgeted hours as above, no guaranteed volume</dd>
+      <dt>Duration</dt><dd>24 months per lot</dd>
+      <dt>Portal / notice</dt><dd>subreport ELViS, E21692431 · <a href="https://www.subreport.de/E21692431" rel="noopener noreferrer">portal notice</a> · <a href="https://ted.europa.eu/de/notice/-/detail/784542-2026" rel="noopener noreferrer">EU notice 784542-2026</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>The notice marks it "especially suitable for freelancers, self-employed, start-ups and SMEs"; place of performance largely remote</li>
+        <li>Lot 2, from the tender documents: named person(s) with practical experience in server-side C++ on Linux, Microsoft SQL Server, SQL, JavaScript/HTML/CSS, REST and Git</li>
+        <li>2 references (last 5 years) for comparable software development, each with a client contact</li>
+        <li>Current social-insurance, accident-insurance (Berufsgenossenschaft) and tax certificates; trade-register extract; liability insurance before contract</li>
+        <li>Award 60% quality / 40% price. Quality: a written concept in German (max. 5 pages) on a set task, plus a 15-minute presentation and 30-minute technical interview in German, normally in Essen</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Why in this group</strong>Each lot is part-time work for one named person, and the tender is explicitly open to freelancers and small firms. Scoring weighs a live technical interview in German heavily.</div>
+  </article>
+
+  <!-- BA Job-Futuromat -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Job-Futuromat 2027 <span class="gloss">(hosting, maintenance and a data-maintenance GUI for an online tool)</span></h3>
+      <span class="deadline">Bids: 11 Jan 2027, 12:00</span>
+    </div>
+    <p class="buyer">Bundesagentur für Arbeit (Federal Employment Agency), Nuremberg · Geschäftszeichen 12-26-00380 · national open procedure (UVgO)</p>
+    <p class="scope">Hosting, administration and maintenance of the public online tool "Job-Futuromat" including its infrastructure, data updates, technical documentation, and development of a graphical interface for maintaining the data. Options: infrastructure set-up and migration if the contractor changes, a quota of extra services, and exit management. No lots; performed nationwide.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published</dd>
+      <dt>Duration</dt><dd>Hosting 1 May 2027 – 30 Apr 2031</dd>
+      <dt>Portal / notice</dt><dd>evergabe-online, ID 913209 · <a href="https://www.evergabe-online.de/tenderdetails.html?id=913209" rel="noopener noreferrer">public notice</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>Two comparable references, at most 3 years old, each running for more than 12 months, with a client contact</li>
+        <li>Suitability scored on 6 points; at least 2 needed</li>
+        <li>Award criteria in the tender documents (download via the federal portal's bidder tool)</li>
+        <li>German procedure</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Why in this group</strong>A small web tool with a light suitability check; one developer can host it, maintain it and build the data-maintenance GUI. The four-year operations duty, including cover for holidays, is the main commitment.</div>
+  </article>
+
+  <!-- uni-assist DPS -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Dynamisches Beschaffungssystem IT-Dienstleistungen <span class="gloss">(dynamic purchasing system for IT services, replacing a legacy application system)</span></h3>
+      <span class="deadline">Applications: any time until 24 Jul 2029</span>
+    </div>
+    <p class="buyer">uni-assist e.V., Berlin · dynamic purchasing system (EU) · admission to a pool, then competed call-offs</p>
+    <p class="scope">A pool of IT contractors to help replace the legacy application-processing system (aBIS) for international university applicants. Five categories: software development support, requirements management, system administration, IT and data security, and coordination and consulting. Admitted firms compete for individual call-offs.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Per call-off; not published</dd>
+      <dt>Duration</dt><dd>System open until 24 Jul 2029</dd>
+      <dt>Portal / notice</dt><dd>DTVP · <a href="https://www.dtvp.de/Satellite/notice/CXP4D05HGSB/documents" rel="noopener noreferrer">public notice and documents</a> · <a href="https://ted.europa.eu/en/notice/-/detail/47039-2025" rel="noopener noreferrer">EU notice 47039-2025</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>One reference per category applied for, from the last 3 years, each with at least 160 hours</li>
+        <li>Liability insurance €500k personal/property and €200k financial loss</li>
+        <li>Company description (max. 2 pages) and trade-register extract</li>
+        <li>Applications only through the DTVP messaging function</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Why in this group</strong>Apply alone for the software-development category. The requirements-management and coordination categories become possible with a project manager. Admission gives access to call-offs, not a guaranteed contract.</div>
+  </article>
+</section>
+
+<!-- ================= OPEN: TWO PEOPLE ================= -->
+<section id="duo" data-status="duo">
+  <h2>Phase 2: two people (developer and project manager)</h2>
+  <p class="lead">These need a second person for project management, workshops, German-language content or the buyer relationship.</p>
+
+  <!-- Spree-Neisse -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Relaunch Website und Intranet <span class="gloss">(website relaunch and new intranet for a rural district)</span></h3>
+      <span class="deadline">Bids: 7 Jan 2027, 09:00</span>
+    </div>
+    <p class="buyer">Landkreis Spree-Neiße, Forst (Lausitz) · Vergabe-Nr. 00.1-2026-02 · national open procedure (UVgO)</p>
+    <p class="scope">About 100 fixed-price items: analysis and concept workshops, UX/UI and design system, a CMS (preferably WordPress) for the public site and an intranet (search, service finder, news, events, jobs, maps, tickets, document-system link), Sorbian/Wendish language version, online appointment booking, content migration with redirects, accessibility test report, security (MFA, backups), 4 trainings, documentation and go-live. Optional: 12 months of support.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published (below the EU threshold)</dd>
+      <dt>Duration</dt><dd>15 Feb – 3 Aug 2027 (about 24 weeks), plus optional support</dd>
+      <dt>Portal / notice</dt><dd>Vergabemarktplatz Brandenburg, CXS0YDDDYMVBJMF8 · <a href="https://vergabemarktplatz.brandenburg.de/VMPSatellite/notice/CXS0YDDDYMVBJMF8" rel="noopener noreferrer">public notice</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>Eligibility by self-declaration; turnover for the last 3 years</li>
+        <li>3 references, named only if the bid reaches the short list; no minimum turnover, staff or reference value</li>
+        <li>Workshops and trainings in German, place of performance Forst (Lausitz)</li>
+        <li>Award on price only; delay penalty 0.2% per working day, capped at 5%</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Why in this group</strong>Too much for one person: workshops, four trainings and content migration in German alongside the build, all within six months. Workable with a developer on the build and a project manager running workshops, content and the buyer. Award is on price only.</div>
+  </article>
+
+  <!-- RMV -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Verbunddatenbank <span class="gloss">(web database application for the regional transport association)</span></h3>
+      <span class="deadline">Participation: 19 Jan 2027, 11:00</span>
+    </div>
+    <p class="buyer">Rhein-Main-Verkehrsverbund GmbH (RMV), Hofheim am Taunus · EU restricted procedure (VgV); 5 candidates invited to bid</p>
+    <p class="scope">Concept, development and launch of a database application in which local transport organisations enter clearing data online: validation checks, import and export, user and role management, audit trail, documentation, tests and go-live support.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published</dd>
+      <dt>Duration</dt><dd>52 months</dd>
+      <dt>Portal / notice</dt><dd>subreport ELViS, E94943643 · <a href="https://vergabe-rmv.de/E94943643" rel="noopener noreferrer">public notice</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>At least 2 completed references (last 3 years) in concept, development and delivery of web database solutions</li>
+        <li>Total turnover and turnover in this kind of work for 3 years; short company profile with staff numbers (no minimums stated)</li>
+        <li>Liability insurance €500k each for injury, property and financial loss (commitment to obtain on award is enough)</li>
+        <li>Extra references and public-transport experience score positively; German procedure; no security clearance</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Why in this group</strong>Core web-database work with no size minimums. 52 months of concept, delivery and support needs a project lead next to the developer. The shortlist of 5 ranks on references and sector experience, which favours larger firms.</div>
+  </article>
+
+  <!-- futurum vogtland -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Machbarkeitsstudie und Pflichtenheft „Kulturweg der Vögte“ <span class="gloss">(feasibility study and specification for a German–Czech web portal)</span></h3>
+      <span class="deadline">Bids: 20 Jan 2027, 23:30</span>
+    </div>
+    <p class="buyer">futurum vogtland e.V., Reichenbach / Mylau (Saxony) · Vergabenummer „Unterwegs - Neue Wege“ · national public tender (UVgO)</p>
+    <p class="scope">A feasibility study and a tender-ready specification for an interactive German–Czech web portal on a cultural route. The study checks which existing databases, platforms and maps can be integrated (technically, legally, economically), researches comparable solutions internationally, and shows what can be built within the programming budget. The programming itself will be tendered later.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published (study only)</dd>
+      <dt>Duration</dt><dd>Until 30 Jun 2027; payment in stages (interim report, concept, final delivery)</dd>
+      <dt>Portal / notice</dt><dd>evergabe.de, free download without registration · <a href="https://www.evergabe.de/unterlagen/3493620/zustellweg-auswaehlen" rel="noopener noreferrer">public documents</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>At least 3 references from the last 10 years: tourism or culture portals, GIS and map applications, interfaces and data integration, specifications</li>
+        <li>Self-declaration of suitability</li>
+        <li>Variant offers allowed; place of performance Reichenbach / Mylau</li>
+        <li>Award criteria in the documents. The service.bund.de list shows 21 Jan; the notice text says 20 Jan, 23:30</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Why in this group</strong>Desk work with no build: research, talks with the partners and a German specification. Suits a project manager leading the study with the developer covering the technical assessment. The reference topics (culture portals, maps, data integration) are the main hurdle.</div>
+  </article>
+</section>
+
+<!-- ================= OPEN: PARTNER ================= -->
+<section id="partner" data-status="partner">
+  <h2>Beyond two people: only with a specialist partner</h2>
+  <p class="lead">Kept for reference. Each needs skills or capacity that a developer and a project manager together do not cover.</p>
 
   <!-- gkv PostgreSQL -->
   <article class="card">
@@ -181,28 +351,7 @@ permalink: /tenders.html
         <li>Place of performance remote. Award: 70% price, 30% qualification</li>
       </ul></dd>
     </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>Remote and narrowly technical, so formally open to a small team. The on-call reference and the out-of-hours duty are the real constraint for one or two people, and the bid window is short.</div>
-  </article>
-
-  <!-- klasseSachsen -->
-  <article class="card">
-    <div class="card-head">
-      <h3>App-Entwicklung klasseSachsen <span class="gloss">(mobile education and discovery app for a Saxon state exhibition)</span></h3>
-      <span class="deadline">Bids: 22 Dec 2026, 12:00 (extended)</span>
-    </div>
-    <p class="buyer">Staatliche Schlösser, Burgen und Gärten Sachsen gGmbH, Dresden · VgV 10/26 · EU open procedure</p>
-    <p class="scope">Concept, development and provision of a mobile education and discovery app for school classes visiting the 5th Saxon State Exhibition at the Albrechtsburg in Meissen. The deadline was first 30 Nov 2026 and has been extended.</p>
-    <dl class="facts">
-      <dt>Estimated value</dt><dd>Not published</dd>
-      <dt>Duration</dt><dd>16 months from 1 Jan 2027</dd>
-      <dt>Portal / notice</dt><dd>evergabe.de · <a href="https://www.evergabe.de/unterlagen/01a177d8-f987-4044-9320-05817abe0104/zustellweg-auswaehlen" rel="noopener noreferrer">public documents</a> · <a href="https://ted.europa.eu/en/notice/-/detail/863709-2026" rel="noopener noreferrer">EU notice 863709-2026</a></dd>
-      <dt>Key requirements</dt><dd><ul class="req">
-        <li>Suitability by self-declarations: total turnover, turnover in comparable work, staff numbers, liability insurance</li>
-        <li>Award: 35% price, 65% quality</li>
-        <li>German procedure</li>
-      </ul></dd>
-    </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>A defined app build with a clear end, the kind of work that suits a small team. Check the turnover and staff declarations against any minimums in the documents.</div>
+    <div class="fit"><strong>Why in this group</strong>Out-of-hours on-call support needs at least two people who can both handle production PostgreSQL faults; a project manager does not cover that. Realistic only with a database specialist partner.</div>
   </article>
 
   <!-- ZVEH -->
@@ -226,29 +375,7 @@ permalink: /tenders.html
         <li>German procedure; technical evidence may be in English. All eligible applicants are invited; award on quality only</li>
       </ul></dd>
     </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>No size minimums, and one person may fill several roles, so a small team is formally possible. The data-space and semantics expertise has to sit inside the bidding team, typically through a specialist partner.</div>
-  </article>
-
-  <!-- Spree-Neisse -->
-  <article class="card">
-    <div class="card-head">
-      <h3>Relaunch Website und Intranet <span class="gloss">(website relaunch and new intranet for a rural district)</span></h3>
-      <span class="deadline">Bids: 7 Jan 2027, 09:00</span>
-    </div>
-    <p class="buyer">Landkreis Spree-Neiße, Forst (Lausitz) · Vergabe-Nr. 00.1-2026-02 · national open procedure (UVgO)</p>
-    <p class="scope">About 100 fixed-price items: analysis and concept workshops, UX/UI and design system, a CMS (preferably WordPress) for the public site and an intranet (search, service finder, news, events, jobs, maps, tickets, document-system link), Sorbian/Wendish language version, online appointment booking, content migration with redirects, accessibility test report, security (MFA, backups), 4 trainings, documentation and go-live. Optional: 12 months of support.</p>
-    <dl class="facts">
-      <dt>Estimated value</dt><dd>Not published (below the EU threshold)</dd>
-      <dt>Duration</dt><dd>15 Feb – 3 Aug 2027 (about 24 weeks), plus optional support</dd>
-      <dt>Portal / notice</dt><dd>Vergabemarktplatz Brandenburg, CXS0YDDDYMVBJMF8 · <a href="https://vergabemarktplatz.brandenburg.de/VMPSatellite/notice/CXS0YDDDYMVBJMF8" rel="noopener noreferrer">public notice</a></dd>
-      <dt>Key requirements</dt><dd><ul class="req">
-        <li>Eligibility by self-declaration; turnover for the last 3 years</li>
-        <li>3 references, named only if the bid reaches the short list; no minimum turnover, staff or reference value</li>
-        <li>Workshops and trainings in German, place of performance Forst (Lausitz)</li>
-        <li>Award on price only; delay penalty 0.2% per working day, capped at 5%</li>
-      </ul></dd>
-    </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>No formal barriers. In practice it is a full website plus intranet in six months, which usually needs 2–3 people, and award is on price only.</div>
+    <div class="fit"><strong>Why in this group</strong>No size minimums, and one person may fill several roles, but the data-space and semantics expertise has to come from a specialist partner.</div>
   </article>
 
   <!-- HPA -->
@@ -271,123 +398,13 @@ permalink: /tenders.html
         <li>Turnover, average staff numbers, liability insurance</li>
       </ul></dd>
     </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>Strong topic match for AI work, but a large, long framework with a shortlist of 5. Realistic for a small team only inside a consortium that brings the security certification and the client-facing German lead.</div>
-  </article>
-
-  <!-- BGZ -->
-  <article class="card">
-    <div class="card-head">
-      <h3>Programmierunterstützung, Los 1 (ILS) und Los 2 (BIS) <span class="gloss">(programming support for in-house applications, 2 lots)</span></h3>
-      <span class="deadline">Bids: 8 Jan 2027, 16:00</span>
-    </div>
-    <p class="buyer">BGZ Gesellschaft für Zwischenlagerung mbH (federal interim-storage company), Essen · tender no. 00510171975 · EU open procedure, framework per lot</p>
-    <p class="scope">Programming, extension, bug fixing, testing and technical documentation of the buyer's own applications, built on its in-house development framework and coordinated with its technical project lead. Lot 1 (ILS): storage information system, about 1,600 hours. Lot 2 (BIS): operations information system (orders, recurring inspections, asset data, change handling), about 2,000 hours, roughly 2 days a week. A bidder may bid on both lots.</p>
-    <dl class="facts">
-      <dt>Estimated value</dt><dd>Not published; budgeted hours as above, no guaranteed volume</dd>
-      <dt>Duration</dt><dd>24 months per lot</dd>
-      <dt>Portal / notice</dt><dd>subreport ELViS, E21692431 · <a href="https://www.subreport.de/E21692431" rel="noopener noreferrer">portal notice</a> · <a href="https://ted.europa.eu/de/notice/-/detail/784542-2026" rel="noopener noreferrer">EU notice 784542-2026</a></dd>
-      <dt>Key requirements</dt><dd><ul class="req">
-        <li>The notice marks it "especially suitable for freelancers, self-employed, start-ups and SMEs"; place of performance largely remote</li>
-        <li>Lot 2, from the tender documents: named person(s) with practical experience in server-side C++ on Linux, Microsoft SQL Server, SQL, JavaScript/HTML/CSS, REST and Git</li>
-        <li>2 references (last 5 years) for comparable software development, each with a client contact</li>
-        <li>Current social-insurance, accident-insurance (Berufsgenossenschaft) and tax certificates; trade-register extract; liability insurance before contract</li>
-        <li>Award 60% quality / 40% price. Quality: a written concept in German (max. 5 pages) on a set task, plus a 15-minute presentation and 30-minute technical interview in German, normally in Essen</li>
-      </ul></dd>
-    </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>Explicitly aimed at freelancers and small firms, and each lot is part-time work for one named person. Scoring weighs a live technical interview in German heavily.</div>
-  </article>
-
-  <!-- BA Job-Futuromat -->
-  <article class="card">
-    <div class="card-head">
-      <h3>Job-Futuromat 2027 <span class="gloss">(hosting, maintenance and a data-maintenance GUI for an online tool)</span></h3>
-      <span class="deadline">Bids: 11 Jan 2027, 12:00</span>
-    </div>
-    <p class="buyer">Bundesagentur für Arbeit (Federal Employment Agency), Nuremberg · Geschäftszeichen 12-26-00380 · national open procedure (UVgO)</p>
-    <p class="scope">Hosting, administration and maintenance of the public online tool "Job-Futuromat" including its infrastructure, data updates, technical documentation, and development of a graphical interface for maintaining the data. Options: infrastructure set-up and migration if the contractor changes, a quota of extra services, and exit management. No lots; performed nationwide.</p>
-    <dl class="facts">
-      <dt>Estimated value</dt><dd>Not published</dd>
-      <dt>Duration</dt><dd>Hosting 1 May 2027 – 30 Apr 2031</dd>
-      <dt>Portal / notice</dt><dd>evergabe-online, ID 913209 · <a href="https://www.evergabe-online.de/tenderdetails.html?id=913209" rel="noopener noreferrer">public notice</a></dd>
-      <dt>Key requirements</dt><dd><ul class="req">
-        <li>Two comparable references, at most 3 years old, each running for more than 12 months, with a client contact</li>
-        <li>Suitability scored on 6 points; at least 2 needed</li>
-        <li>Award criteria in the tender documents (download via the federal portal's bidder tool)</li>
-        <li>German procedure</li>
-      </ul></dd>
-    </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>A small web tool with a light suitability check. The four-year hosting and operations duty is the main commitment for a team of one or two.</div>
-  </article>
-
-  <!-- RMV -->
-  <article class="card">
-    <div class="card-head">
-      <h3>Verbunddatenbank <span class="gloss">(web database application for the regional transport association)</span></h3>
-      <span class="deadline">Participation: 19 Jan 2027, 11:00</span>
-    </div>
-    <p class="buyer">Rhein-Main-Verkehrsverbund GmbH (RMV), Hofheim am Taunus · EU restricted procedure (VgV); 5 candidates invited to bid</p>
-    <p class="scope">Concept, development and launch of a database application in which local transport organisations enter clearing data online: validation checks, import and export, user and role management, audit trail, documentation, tests and go-live support.</p>
-    <dl class="facts">
-      <dt>Estimated value</dt><dd>Not published</dd>
-      <dt>Duration</dt><dd>52 months</dd>
-      <dt>Portal / notice</dt><dd>subreport ELViS, E94943643 · <a href="https://vergabe-rmv.de/E94943643" rel="noopener noreferrer">public notice</a></dd>
-      <dt>Key requirements</dt><dd><ul class="req">
-        <li>At least 2 completed references (last 3 years) in concept, development and delivery of web database solutions</li>
-        <li>Total turnover and turnover in this kind of work for 3 years; short company profile with staff numbers (no minimums stated)</li>
-        <li>Liability insurance €500k each for injury, property and financial loss (commitment to obtain on award is enough)</li>
-        <li>Extra references and public-transport experience score positively; German procedure; no security clearance</li>
-      </ul></dd>
-    </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>Core web-database work with no size minimums. The shortlist of 5 ranks on references and sector experience, which favours larger firms, and 52 months is a long commitment for a small team.</div>
-  </article>
-  <!-- futurum vogtland -->
-  <article class="card">
-    <div class="card-head">
-      <h3>Machbarkeitsstudie und Pflichtenheft „Kulturweg der Vögte“ <span class="gloss">(feasibility study and specification for a German–Czech web portal)</span></h3>
-      <span class="deadline">Bids: 20 Jan 2027, 23:30</span>
-    </div>
-    <p class="buyer">futurum vogtland e.V., Reichenbach / Mylau (Saxony) · Vergabenummer „Unterwegs - Neue Wege“ · national public tender (UVgO)</p>
-    <p class="scope">A feasibility study and a tender-ready specification for an interactive German–Czech web portal on a cultural route. The study checks which existing databases, platforms and maps can be integrated (technically, legally, economically), researches comparable solutions internationally, and shows what can be built within the programming budget. The programming itself will be tendered later.</p>
-    <dl class="facts">
-      <dt>Estimated value</dt><dd>Not published (study only)</dd>
-      <dt>Duration</dt><dd>Until 30 Jun 2027; payment in stages (interim report, concept, final delivery)</dd>
-      <dt>Portal / notice</dt><dd>evergabe.de, free download without registration · <a href="https://www.evergabe.de/unterlagen/3493620/zustellweg-auswaehlen" rel="noopener noreferrer">public documents</a></dd>
-      <dt>Key requirements</dt><dd><ul class="req">
-        <li>At least 3 references from the last 10 years: tourism or culture portals, GIS and map applications, interfaces and data integration, specifications</li>
-        <li>Self-declaration of suitability</li>
-        <li>Variant offers allowed; place of performance Reichenbach / Mylau</li>
-        <li>Award criteria in the documents. The service.bund.de list shows 21 Jan; the notice text says 20 Jan, 23:30</li>
-      </ul></dd>
-    </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>Desk work with no build and no operations, sized for one or two people. The reference topics (culture portals, maps, data integration) are the main hurdle.</div>
-  </article>
-
-  <!-- uni-assist DPS -->
-  <article class="card">
-    <div class="card-head">
-      <h3>Dynamisches Beschaffungssystem IT-Dienstleistungen <span class="gloss">(dynamic purchasing system for IT services, replacing a legacy application system)</span></h3>
-      <span class="deadline">Applications: any time until 24 Jul 2029</span>
-    </div>
-    <p class="buyer">uni-assist e.V., Berlin · dynamic purchasing system (EU) · admission to a pool, then competed call-offs</p>
-    <p class="scope">A pool of IT contractors to help replace the legacy application-processing system (aBIS) for international university applicants. Five categories: software development support, requirements management, system administration, IT and data security, and coordination and consulting. Admitted firms compete for individual call-offs.</p>
-    <dl class="facts">
-      <dt>Estimated value</dt><dd>Per call-off; not published</dd>
-      <dt>Duration</dt><dd>System open until 24 Jul 2029</dd>
-      <dt>Portal / notice</dt><dd>DTVP · <a href="https://www.dtvp.de/Satellite/notice/CXP4D05HGSB/documents" rel="noopener noreferrer">public notice and documents</a> · <a href="https://ted.europa.eu/en/notice/-/detail/47039-2025" rel="noopener noreferrer">EU notice 47039-2025</a></dd>
-      <dt>Key requirements</dt><dd><ul class="req">
-        <li>One reference per category applied for, from the last 3 years, each with at least 160 hours</li>
-        <li>Liability insurance €500k personal/property and €200k financial loss</li>
-        <li>Company description (max. 2 pages) and trade-register extract</li>
-        <li>Applications only through the DTVP messaging function</li>
-      </ul></dd>
-    </dl>
-    <div class="fit"><strong>Fit for a 1–2 person team</strong>Low entry and no deadline pressure; a Berlin buyer. Admission gives access to call-offs, not a guaranteed contract, and a small team can apply for just the categories it has references for.</div>
+    <div class="fit"><strong>Why in this group</strong>Strong topic match for AI work, but a large, long framework with a shortlist of 5. Realistic only inside a consortium that brings the security certification and the client-facing German lead.</div>
   </article>
 </section>
 
 <!-- ================= WATCHING ================= -->
 <section id="watch" data-status="watch">
-  <h2>2. Watching</h2>
+  <h2>Watching</h2>
   <p class="lead">Not open for bids today, but expected to come back or to open later.</p>
 
   <article class="card">
@@ -423,7 +440,7 @@ permalink: /tenders.html
 
 <!-- ================= RULED OUT ================= -->
 <section id="out" data-status="out">
-  <h2>3. Ruled out or closed</h2>
+  <h2>Ruled out or closed</h2>
   <p class="lead">One line each, with the public reason. "Requires…" lines are still open but ask for more than a 1–2 person team can show.</p>
   <table class="out">
     <thead><tr><th>Buyer – tender</th><th>Deadline</th><th>Reason</th></tr></thead>
