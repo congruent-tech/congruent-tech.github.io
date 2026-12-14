@@ -1,0 +1,466 @@
+---
+layout: null
+sitemap: false
+permalink: /tenders.html
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Public IT tenders – shortlist (as of 14 Dec 2026)</title>
+<style>
+  :root {
+    --ink: #1d232b;
+    --muted: #5b6570;
+    --line: #dde2e7;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --open: #1f7a4d;
+    --open-bg: #e6f4ec;
+    --watch: #8a5a00;
+    --watch-bg: #fdf3dc;
+    --out: #6b7280;
+    --out-bg: #eef0f3;
+    --accent: #1d4f91;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--ink);
+    background: var(--bg);
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 20px 64px; }
+  header h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  header p { margin: 0 0 6px; color: var(--muted); max-width: 760px; }
+  .meta { font-size: 0.9rem; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  .summary {
+    display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 8px;
+  }
+  .filter {
+    position: sticky; top: 0; z-index: 5;
+    background: var(--bg);
+    padding: 10px 0; margin: 0 0 8px;
+    border-bottom: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  }
+  .filter span { font-size: 0.9rem; color: var(--muted); margin-right: 4px; }
+  .filter button {
+    font: inherit; font-size: 0.9rem;
+    border: 1px solid var(--line); background: var(--card); color: var(--ink);
+    padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  }
+  .filter button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .filter button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  section { margin-top: 34px; }
+  section h2 { font-size: 1.35rem; margin: 0 0 4px; }
+  section > p.lead { margin: 0 0 16px; color: var(--muted); }
+  .badge {
+    display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em;
+    text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+  }
+  .b-open { color: var(--open); background: var(--open-bg); }
+  .b-watch { color: var(--watch); background: var(--watch-bg); }
+  .b-out { color: var(--out); background: var(--out-bg); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 20px 22px; margin: 0 0 16px;
+  }
+  .card-head { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; justify-content: space-between; }
+  .card h3 { font-size: 1.12rem; margin: 0; line-height: 1.3; }
+  .buyer { color: var(--muted); font-size: 0.95rem; margin: 4px 0 0; }
+  .gloss { color: var(--muted); font-style: italic; }
+  .deadline {
+    font-weight: 600; white-space: nowrap; font-size: 0.95rem;
+  }
+  .scope { margin: 12px 0 14px; }
+  dl.facts {
+    display: grid; grid-template-columns: 170px 1fr; gap: 6px 16px; margin: 0;
+    font-size: 0.95rem;
+  }
+  dl.facts dt { color: var(--muted); }
+  dl.facts dd { margin: 0; }
+  ul.req { margin: 0; padding-left: 18px; }
+  ul.req li { margin: 2px 0; }
+  .fit {
+    margin-top: 14px; padding: 10px 14px; border-left: 3px solid var(--accent);
+    background: #f1f5fb; font-size: 0.95rem; border-radius: 0 6px 6px 0;
+  }
+  .fit strong { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin-bottom: 2px; }
+  .src { font-size: 0.82rem; color: var(--muted); margin-top: 10px; }
+  table.out {
+    width: 100%; border-collapse: collapse; background: var(--card);
+    border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 0.93rem;
+  }
+  table.out th, table.out td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+  table.out th { background: #f0f2f5; font-weight: 600; font-size: 0.85rem; color: var(--muted); }
+  table.out tr:last-child td { border-bottom: 0; }
+  table.out td.when { white-space: nowrap; }
+  .group-row td { background: #fafbfc; font-weight: 600; font-size: 0.85rem; color: var(--muted); }
+  .qualify {
+    margin-top: 40px; background: var(--card); border: 1px solid var(--line);
+    border-top: 4px solid var(--ink); border-radius: 10px; padding: 20px 22px;
+  }
+  .qualify h2 { margin-top: 0; font-size: 1.25rem; }
+  .qualify ol, .qualify ul { padding-left: 20px; margin: 6px 0 12px; }
+  .qualify li { margin: 3px 0; }
+  footer { margin-top: 36px; font-size: 0.85rem; color: var(--muted); }
+  [hidden] { display: none !important; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 20px 14px 48px; }
+    header h1 { font-size: 1.5rem; }
+    .card { padding: 16px; }
+    dl.facts { grid-template-columns: 1fr; gap: 0; }
+    dl.facts dt { margin-top: 8px; font-size: 0.85rem; }
+    table.out thead { display: none; }
+    table.out, table.out tbody, table.out tr, table.out td { display: block; width: 100%; }
+    table.out tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+    table.out td { border: 0; padding: 2px 12px; }
+    table.out td.when { white-space: normal; color: var(--muted); font-size: 0.85rem; }
+    .group-row td { padding: 6px 12px; }
+  }
+  @media print {
+    .filter { display: none; }
+    body { background: #fff; }
+    .card, .qualify { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Public IT tenders – shortlist (as of 14 Dec 2026)</h1>
+  <p>German public-sector IT tenders that a small team of one or two people could realistically take on, or take on with a partner. Everything here comes from public notices and the buyers' published tender documents.</p>
+  <p class="meta">Status checked on 14 Dec 2026. Deadlines are German time. Always confirm dates on the portal: buyers extend, change or cancel tenders.</p>
+</header>
+
+<div class="summary">
+  <span class="badge b-open">7 open</span>
+  <span class="badge b-watch">2 watching</span>
+  <span class="badge b-out">ruled out or closed: see list</span>
+</div>
+
+<nav class="filter" aria-label="Filter by status">
+  <span>Show:</span>
+  <button type="button" data-filter="all" aria-pressed="true">All</button>
+  <button type="button" data-filter="open" aria-pressed="false">Open</button>
+  <button type="button" data-filter="watch" aria-pressed="false">Watching</button>
+  <button type="button" data-filter="out" aria-pressed="false">Ruled out / closed</button>
+</nav>
+
+<!-- ================= OPEN ================= -->
+<section id="open" data-status="open">
+  <h2>1. Open and worth a look</h2>
+  <p class="lead">Sorted by deadline. "Fit" notes describe what the tender asks of a 1–2 person team; they are not bid decisions.</p>
+
+  <!-- BfN -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Requirements Engineering für Fachanwendungen VIA, WISIA und WISIA Online <span class="gloss">(requirements analysis for three species-protection database applications)</span></h3>
+      <span class="deadline">Bids: 16 Dec 2026, 10:00</span>
+    </div>
+    <p class="buyer">Bundesamt für Naturschutz (BfN, Federal Agency for Nature Conservation), Bonn · ref. Z3-2026-050 · EU open procedure</p>
+    <p class="scope">Study three old in-house database applications (CITES import/export permits, the official list of protected species, and its public website), run workshops with the agency's staff, and write an implementation-ready functional and technical specification plus a management report on how to replace them. Analysis and documents only: the contract includes no programming.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Budget cap €175,000 net, including travel; bids above the cap are excluded. Single fixed price.</dd>
+      <dt>Duration</dt><dd>9 months, about Jan–Sep 2027</dd>
+      <dt>Portal / notice</dt><dd>evergabe-online, ID 906716 · <a href="https://www.evergabe-online.de/tenderdetails.html?id=906716" rel="noopener noreferrer">public notice</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>Everyone who writes deliverables or talks to the agency must have full German, written and spoken (pass/fail)</li>
+        <li>The project lead must show at least one project in this field that they led; a deputy lead is expected</li>
+        <li>References in requirements engineering, IT security, process optimisation, and data/AI analysis of documents</li>
+        <li>Company profile with staff and turnover; fewer than 5 permanent staff gets the lowest rating, which is tolerated only if every other suitability item is average or better</li>
+        <li>At least 5 days on site in Bonn (kick-off, workshops, final meeting); the rest may be remote</li>
+        <li>No certificates required. Award on concept quality and price</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>Workload fits two people. The language rule applies to every team member, and the company-size item scores small firms low, so all other suitability items must be solid.</div>
+  </article>
+
+  <!-- Fraunhofer PREPARE -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Wartungsvertrag PREPARE <span class="gloss">(maintenance contract for the PREPARE web application)</span></h3>
+      <span class="deadline">Bids: 18 Dec 2026, 11:00</span>
+    </div>
+    <p class="buyer">Fraunhofer-Gesellschaft (head office, internal research programmes), Munich · PR1284113-9733-I · national open procedure (UVgO)</p>
+    <p class="scope">Remote maintenance, support and small extensions for an existing in-house web app used to review internal research project proposals (dashboard, project lists, roles, ratings, CSV import/export). Stack: React/TypeScript, Node.js, PostgreSQL, on a Fraunhofer server reached only via SSH. The buyer assumes about 14 person-days in year 1 plus up to 5 days of extras.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published (small: roughly 50 person-days over 3 years by the buyer's assumptions)</dd>
+      <dt>Duration</dt><dd>1 year from 1 Feb 2027, plus 2 optional years</dd>
+      <dt>Portal / notice</dt><dd>Fraunhofer e-tendering portal · <a href="https://vergabe.fraunhofer.de/NetServer/PublicationControllerServlet?function=Detail&amp;TWOID=54321-Tender-1a1e8f250b9-67c717196d3a540a&amp;PublicationType=0" rel="noopener noreferrer">public notice</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>3 comparable references from the last 3 years (client may be anonymised by category)</li>
+        <li>At least 2 qualified people plus a stand-in arrangement; the work must not depend on one person</li>
+        <li>Binding reaction times: 1 hour for top-priority faults up to 4 hours, within weekday service hours</li>
+        <li>No staff outside Europe; communication in German; fully remote, no on-site work</li>
+        <li>Award: 65% concept (max. 6 pages), 35% price</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>Small, remote, modern web stack: sized for two people. The two-person and stand-in rule rules out a one-person bidder, and the 1-hour reaction time needs both people available on working days.</div>
+  </article>
+
+  <!-- ZVEH -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Construct-X: Datenraum-Plattform <span class="gloss">(data-space platform for the construction sector)</span></h3>
+      <span class="deadline">Participation: 28 Dec 2026, 23:59</span>
+    </div>
+    <p class="buyer">Zentralverband der Deutschen Elektro- und Informationstechnischen Handwerke (ZVEH), Frankfurt am Main · IT-2026-1 · EU negotiated procedure with participation round · publicly funded research project</p>
+    <p class="scope">Extend an existing open-source platform into a Gaia-X/Catena-X-style data space: EDC connectors, catalogue and service offerings; wallet, decentralised identities and verifiable credentials; ontologies and Asset Administration Shell (AAS) models in RDF/SHACL; a digital product passport; frontend and CI/CD. Stated stack: PHP, Java, MySQL, Kubernetes, Helm, Argo CD (equivalents allowed).</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Fixed price €150,000 gross (about €126,000 net), no options</dd>
+      <dt>Duration</dt><dd>12 months</dd>
+      <dt>Portal / notice</dt><dd>DTVP, CXPIYDQYY5X · <a href="https://s2.dtvp.de/Satellite/notice/CXPIYDQYY5X/documents" rel="noopener noreferrer">public notice and documents</a> · questions by 18 Dec 2026</dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>At least 2 references (last 5 years) on interface development in construction or a similar industrial setting, with automated data-model mapping</li>
+        <li>Practical Gaia-X or comparable data-space experience, including trust infrastructure</li>
+        <li>Skills in EDC/DSP, decentralised identities, AAS/IDTA, semantic technologies, Kubernetes CI/CD</li>
+        <li>Named key staff; one person may hold several roles. No turnover, staff or insurance minimums</li>
+        <li>Subcontracting and borrowed references allowed, but technical lead and architecture must stay with the bidder</li>
+        <li>German procedure; technical evidence may be in English. All eligible applicants are invited; award on quality only</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>No size minimums, and one person may fill several roles, so a small team is formally possible. The data-space and semantics expertise has to sit inside the bidding team, typically through a specialist partner.</div>
+  </article>
+
+  <!-- Spree-Neisse -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Relaunch Website und Intranet <span class="gloss">(website relaunch and new intranet for a rural district)</span></h3>
+      <span class="deadline">Bids: 7 Jan 2027, 09:00</span>
+    </div>
+    <p class="buyer">Landkreis Spree-Neiße, Forst (Lausitz) · Vergabe-Nr. 00.1-2026-02 · national open procedure (UVgO)</p>
+    <p class="scope">About 100 fixed-price items: analysis and concept workshops, UX/UI and design system, a CMS (preferably WordPress) for the public site and an intranet (search, service finder, news, events, jobs, maps, tickets, document-system link), Sorbian/Wendish language version, online appointment booking, content migration with redirects, accessibility test report, security (MFA, backups), 4 trainings, documentation and go-live. Optional: 12 months of support.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published (below the EU threshold)</dd>
+      <dt>Duration</dt><dd>15 Feb – 3 Aug 2027 (about 24 weeks), plus optional support</dd>
+      <dt>Portal / notice</dt><dd>Vergabemarktplatz Brandenburg, CXS0YDDDYMVBJMF8 · <a href="https://vergabemarktplatz.brandenburg.de/VMPSatellite/notice/CXS0YDDDYMVBJMF8" rel="noopener noreferrer">public notice</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>Eligibility by self-declaration; turnover for the last 3 years</li>
+        <li>3 references, named only if the bid reaches the short list; no minimum turnover, staff or reference value</li>
+        <li>Workshops and trainings in German, place of performance Forst (Lausitz)</li>
+        <li>Award on price only; delay penalty 0.2% per working day, capped at 5%</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>No formal barriers. In practice it is a full site plus intranet in six months; our rough reading of the item list is 190–330 person-days, i.e. 2–3 people, competing on price with web agencies.</div>
+  </article>
+
+  <!-- HPA -->
+  <article class="card">
+    <div class="card-head">
+      <h3>KI-Agenten für das Bauwesen und Building Information Modeling <span class="gloss">(AI agents for construction and BIM)</span></h3>
+      <span class="deadline">Participation: 7 Jan 2027, 10:00</span>
+    </div>
+    <p class="buyer">Hamburg Port Authority AöR · CS-3130-26-VT-EU · EU negotiated procedure with participation round (sector rules); 5 candidates invited</p>
+    <p class="scope">Validate an existing concept for AI agents in construction and BIM, build pilots and a reference architecture, then implementation and enablement of the buyer's staff. Single-supplier framework.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>€1,150,000 (framework)</dd>
+      <dt>Duration</dt><dd>Up to 8 years (framework term per notice)</dd>
+      <dt>Portal / notice</dt><dd>RIB meinauftrag, tender 157973 · <a href="https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/3/tenderId/157973" rel="noopener noreferrer">public notice</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>German at C1 level for everyone in direct contact with the buyer</li>
+        <li>At least 3 references (last 5 years) on LLM agents or RAG, covering at least 4 topic areas; 2–3 years of LLM-agent experience</li>
+        <li>ISO 27001 certificate, or at least 75% on a security self-assessment</li>
+        <li>Willingness to undergo security vetting (SÜG)</li>
+        <li>Turnover, average staff numbers, liability insurance</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>Strong topic match for AI work, but a large, long framework with a shortlist of 5. Realistic for a small team only inside a consortium that brings the security certification and the client-facing German lead.</div>
+  </article>
+
+  <!-- BGZ -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Programmierunterstützung, Los 1 (ILS) und Los 2 (BIS) <span class="gloss">(programming support for in-house applications, 2 lots)</span></h3>
+      <span class="deadline">Bids: 8 Jan 2027, 16:00</span>
+    </div>
+    <p class="buyer">BGZ Gesellschaft für Zwischenlagerung mbH (federal interim-storage company), Essen · tender no. 00510171975 · EU open procedure, framework per lot</p>
+    <p class="scope">Programming, extension, bug fixing, testing and technical documentation of the buyer's own applications, built on its in-house development framework and coordinated with its technical project lead. Lot 1 (ILS): storage information system, about 1,600 hours. Lot 2 (BIS): operations information system (orders, recurring inspections, asset data, change handling), about 2,000 hours, roughly 2 days a week. A bidder may bid on both lots.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published; budgeted hours as above, no guaranteed volume</dd>
+      <dt>Duration</dt><dd>24 months per lot</dd>
+      <dt>Portal / notice</dt><dd>subreport ELViS, E21692431 · <a href="https://www.subreport.de/E21692431" rel="noopener noreferrer">portal notice</a> · <a href="https://ted.europa.eu/de/notice/-/detail/784542-2026" rel="noopener noreferrer">EU notice 784542-2026</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>The notice marks it "especially suitable for freelancers, self-employed, start-ups and SMEs"; place of performance largely remote</li>
+        <li>Lot 2, from the tender documents: named person(s) with practical experience in server-side C++ on Linux, Microsoft SQL Server, SQL, JavaScript/HTML/CSS, REST and Git</li>
+        <li>2 references (last 5 years) for comparable software development, each with a client contact</li>
+        <li>Current social-insurance, accident-insurance (Berufsgenossenschaft) and tax certificates; trade-register extract; liability insurance before contract</li>
+        <li>Award 60% quality / 40% price. Quality: a written concept in German (max. 5 pages) on a set task, plus a 15-minute presentation and 30-minute technical interview in German, normally in Essen</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>Explicitly aimed at freelancers and small firms, and each lot is part-time work for one named person. Scoring weighs a live technical interview in German heavily.</div>
+  </article>
+
+  <!-- RMV -->
+  <article class="card">
+    <div class="card-head">
+      <h3>Verbunddatenbank <span class="gloss">(web database application for the regional transport association)</span></h3>
+      <span class="deadline">Participation: 19 Jan 2027, 11:00</span>
+    </div>
+    <p class="buyer">Rhein-Main-Verkehrsverbund GmbH (RMV), Hofheim am Taunus · EU restricted procedure (VgV); 5 candidates invited to bid</p>
+    <p class="scope">Concept, development and launch of a database application in which local transport organisations enter clearing data online: validation checks, import and export, user and role management, audit trail, documentation, tests and go-live support.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Not published</dd>
+      <dt>Duration</dt><dd>52 months</dd>
+      <dt>Portal / notice</dt><dd>subreport ELViS, E94943643 · <a href="https://vergabe-rmv.de/E94943643" rel="noopener noreferrer">public notice</a></dd>
+      <dt>Key requirements</dt><dd><ul class="req">
+        <li>At least 2 completed references (last 3 years) in concept, development and delivery of web database solutions</li>
+        <li>Total turnover and turnover in this kind of work for 3 years; short company profile with staff numbers (no minimums stated)</li>
+        <li>Liability insurance €500k each for injury, property and financial loss (commitment to obtain on award is enough)</li>
+        <li>Extra references and public-transport experience score positively; German procedure; no security clearance</li>
+      </ul></dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>Core web-database work with no size minimums. The shortlist of 5 ranks on references and sector experience, which favours larger firms, and 52 months is a long commitment for a small team.</div>
+  </article>
+</section>
+
+<!-- ================= WATCHING ================= -->
+<section id="watch" data-status="watch">
+  <h2>2. Watching</h2>
+  <p class="lead">Not open for bids today, but expected to come back or to open later.</p>
+
+  <article class="card">
+    <div class="card-head">
+      <h3>Weiterentwicklung der Simulationssoftware SUMO <span class="gloss">(further development of the city's SUMO traffic simulation)</span></h3>
+      <span class="badge b-watch">Re-tender expected</span>
+    </div>
+    <p class="buyer">Stadtverwaltung Jena · 2026-ÖA-SC-07 · national open procedure (UVgO)</p>
+    <p class="scope">Connect external or virtual traffic-light controllers to the city's existing SUMO traffic model, and consolidate and calibrate the model (network, demand, traffic data).</p>
+    <dl class="facts">
+      <dt>Status</dt><dd>Cancelled by the buyer on 4 Dec 2026 (§ 48 UVgO) because the service description needed rework. The city announced a reworked tender for later in 2026.</dd>
+      <dt>Portal / notice</dt><dd>evergabe-online, ID 909317 · <a href="https://www.evergabe-online.de/tenderdetails.html?id=909317" rel="noopener noreferrer">original notice</a></dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>A defined technical build with a clear end; sized for one or two people.</div>
+  </article>
+
+  <article class="card">
+    <div class="card-head">
+      <h3>Rahmenvereinbarung Prüfung und Weiterentwicklung von Individualsoftware <span class="gloss">(framework for reviewing and improving police-built software)</span></h3>
+      <span class="badge b-watch">Ex-ante notice</span>
+    </div>
+    <p class="buyer">Präsidium Technik, Logistik, Service der Polizei Baden-Württemberg, Stuttgart · TLS011-466-2026-11V-70-AIM · planned restricted procedure (UVgO)</p>
+    <p class="scope">One framework partner to review software built in-house by the police, including AI-generated code (security, quality, maintainability, licences), report and plan fixes, then fix, develop further to production readiness, document and maintain on call. First call-off: review of one named application.</p>
+    <dl class="facts">
+      <dt>Estimated value</dt><dd>Maximum €200,000 net</dd>
+      <dt>Duration</dt><dd>Up to 4 years; place of performance Stuttgart</dd>
+      <dt>Portal / notice</dt><dd>Vergabeplattform Baden-Württemberg (landbw), CXR6YYDY4FS · ex-ante notice of 4 Dec 2026</dd>
+      <dt>Status</dt><dd>Restricted procedure: the buyer selects which firms to invite. Eligibility, language and security-vetting rules are not published yet.</dd>
+    </dl>
+    <div class="fit"><strong>Fit for a 1–2 person team</strong>Good size and scope for a small team doing code review and maintenance; depends entirely on the buyer's invitation list.</div>
+  </article>
+</section>
+
+<!-- ================= RULED OUT ================= -->
+<section id="out" data-status="out">
+  <h2>3. Ruled out or closed</h2>
+  <p class="lead">One line each, with the public reason. "Requires…" lines are still open but ask for more than a 1–2 person team can show.</p>
+  <table class="out">
+    <thead><tr><th>Buyer – tender</th><th>Deadline</th><th>Reason</th></tr></thead>
+    <tbody>
+      <tr class="group-row"><td colspan="3">Cancelled by the buyer</td></tr>
+      <tr><td>HTW Berlin – AI (RAG) assistant for application processes (HTW_TIEs_2026_011)</td><td class="when">was 4 Dec 2026</td><td>Cancelled by the buyer on 25 Nov 2026</td></tr>
+
+      <tr class="group-row"><td colspan="3">Still open, but requirements beyond a small team or outside software development</td></tr>
+      <tr><td>Landkreis Merzig-Wadern – AI assistant</td><td class="when">16 Dec 2026</td><td>Licence/SaaS platform purchase (180–380 seats)</td></tr>
+      <tr><td>SBK – custom software development and operations (DTVP CXVHYY6DY54J9P63)</td><td class="when">17 Dec 2026</td><td>ISO 27001, 4 company references, many named Java profiles, turnover scored from €25M</td></tr>
+      <tr><td>IT.NRW – Softwareentwicklung für das Projekt Genesis (26-F710000088)</td><td class="when">18 Dec 2026</td><td>Requires 2 years on GENESIS in the federal/state statistics network, Java/Hibernate/JBoss, fluent German</td></tr>
+      <tr><td>Chemnitz – hosted AI inference service</td><td class="when">18 Dec 2026</td><td>2 references operating LLM inference for public bodies; GPU hosting</td></tr>
+      <tr><td>Hessen – KI-Hub</td><td class="when">21 Dec 2026</td><td>Learning-platform product plus training courses, not development</td></tr>
+      <tr><td>CSBW – website and cyber-security portal (landbw CXUEYYDDY5XYAKXG)</td><td class="when">22 Dec 2026</td><td>At least 10 staff, references with budgets of €200k+, €100k a year in relevant turnover</td></tr>
+      <tr><td>Hereon – IT services framework (Brandenburg CXU1YYDDYMR4DVL7)</td><td class="when">22 Dec 2026</td><td>Consulting (project and change management, training), not development; core team of at least 3</td></tr>
+      <tr><td>Common Codes – EUDI wallet development support (DTVP CXP4D9L4DLK)</td><td class="when">29 Dec 2026</td><td>€3.96M framework with 6 mandatory roles, an EUDI-wallet reference and ISO 27001/SOC 2</td></tr>
+      <tr><td>GIZ 10034893 – website/CMS for the Federal High Court of Ethiopia</td><td class="when">29 Dec 2026</td><td>Average turnover €300k+, 5+ staff, references €150k+, East Africa reference</td></tr>
+      <tr><td>GIZ 10035410 – Zanzibar business registration system</td><td class="when">29 Dec 2026</td><td>Turnover €400k+, 7+ staff, references €150k+</td></tr>
+      <tr><td>Bayern StMJ – support for in-house administration software (evergabe.bayern 2026000468)</td><td class="when">29 Dec 2026</td><td>€150k a year in MS Office custom-software turnover, VB.NET/VSTO/VBA/Access, €5M insurance</td></tr>
+      <tr><td>Landkreis Mayen-Koblenz – MYK.Mental mental-health app</td><td class="when">29 Dec 2026</td><td>Needs an existing certified medical-device app (MDR class I+)</td></tr>
+      <tr><td>BfN – FINK funding information system (evergabe-online 888347)</td><td class="when">4 Jan 2027</td><td>Whole project team must work in fluent German (pass/fail)</td></tr>
+      <tr><td>UFZ – DataMon geodata platform framework (OV 189_26)</td><td class="when">6 Jan 2027</td><td>3 geodata-platform company references and 7 named specialist roles</td></tr>
+      <tr><td>Frankfurt – AI heavy-rain early-warning system</td><td class="when">6 Jan 2027</td><td>Turnover €450k+, 3 references of €50k+ a year, emergency control-centre integration reference</td></tr>
+      <tr><td>Fraunhofer – Web-CMS (PR1269855)</td><td class="when">7 Jan 2027</td><td>2 cloud-CMS operation references at the scale of about 500 websites and up to 1,000 editors</td></tr>
+      <tr><td>Fraunhofer – chemistry/biology database (PR1273094)</td><td class="when">7 Jan 2027</td><td>Content-database subscription (product purchase)</td></tr>
+      <tr><td>H-BRS – website relaunch framework (NRW CXS0YHPDYMURCVS8)</td><td class="when">11 Jan 2027</td><td>Turnover €1M+, 3 relaunches of €100k+, German C1 for the whole team, certified product owner and scrum master</td></tr>
+      <tr><td>BVL – Wartung und Pflege von drei datenbankbasierten Webanwendungen (BA184-25, evergabe-online 910100)</td><td class="when">12 Jan 2027</td><td>Java 21/Spring Boot/JBoss/Keycloak, German C1 (or B2 plus English C1), company reference for the same kind of application; one lot exceeds one person's year</td></tr>
+      <tr><td>Fraunhofer – Softwarewartung Verzeichnisdienst (PR1315751-9632-I)</td><td class="when">12 Jan 2027</td><td>Resale of a vendor's licence maintenance, not services</td></tr>
+      <tr><td>CISPA – Drupal CMS, migration and hosting (DTVP CXS0YHKDYRVWG016)</td><td class="when">12 Jan 2027</td><td>3 completed Drupal migration references and ISO 27001</td></tr>
+      <tr><td>HLNUG – 2nd-level IT support</td><td class="when">12 Jan 2027</td><td>NetApp storage administration references</td></tr>
+      <tr><td>Nordseebad Carolinensiel – dashboard "Power-Caro-BI" (DTVP CXP4YMGM21T)</td><td class="when">13 Jan 2027</td><td>2 completed dashboard references of €100k+ gross each; hosted cloud service</td></tr>
+      <tr><td>Stadtwerke Leipzig – AI platform further development</td><td class="when">15 Jan 2027</td><td>Requires at least 150 employees</td></tr>
+      <tr><td>BMV – CMS for the procurement handbooks (CXWSYYDDYH0CUXKK)</td><td class="when">18 Jan 2027</td><td>2 CMS-introduction references including SaaS operation; BSI C5 Type 2 and ISO 27001</td></tr>
+      <tr><td>WSA Donau-MDK – digitising legal documents (evergabe-online 910035)</td><td class="when">19 Jan 2027</td><td>Paper scanning job, not software</td></tr>
+      <tr><td>Bayern – citizen chatbots (SaaS framework)</td><td class="when">25 Jan 2027</td><td>3 references of productive multilingual SaaS chatbots with RAG</td></tr>
+      <tr><td>Products, licences, hardware or clearly large purchases: Munich TempVAO, Leipzig after-school attendance, Ulm employee portal, BALM fleet management, DAAD event software, KRH transport platform, Iserlohn day-care software, ITZBund ALM licences, BMI migration service portal, Bonn S/4HANA consulting, ICPR Rhine pollution model, HZDR control system, RNV voicebot (market consultation only)</td><td class="when">various</td><td>Not development work, or far too large</td></tr>
+
+      <tr class="group-row"><td colspan="3">Deadline passed</td></tr>
+      <tr><td>dena – web-application frameworks (TED 848519-2026)</td><td class="when">14 Dec 2026</td><td>Deadline was today (14 Dec)</td></tr>
+      <tr><td>ADS (Federal Anti-Discrimination Agency) – knowledge and data platform with AI (evergabe-online 904219)</td><td class="when">9 Dec 2026</td><td>Deadline passed; also required social-research references</td></tr>
+      <tr><td>BBSR – circularity tool for buildings (evergabe-online 905087)</td><td class="when">8 Dec 2026</td><td>Deadline passed</td></tr>
+      <tr><td>GovTech Platforms – AI-assisted development and operation (DTVP CXP4YWLMTL4)</td><td class="when">8 Dec 2026</td><td>Deadline passed</td></tr>
+      <tr><td>Saarland LUA – digitising drilling records into SEP3</td><td class="when">7 Dec 2026</td><td>Deadline passed; required geologists, an SEP3 reference and a test project</td></tr>
+      <tr><td>LUNG M-V – digitising water-level charts (IT 007-2026)</td><td class="when">4 Dec 2026</td><td>Deadline passed; mostly physical scanning</td></tr>
+      <tr><td>Helmholtz Munich – DigiT1DMaster software</td><td class="when">3 Dec 2026</td><td>Deadline passed; consultant needed a science degree and clinical-research experience</td></tr>
+      <tr><td>Fraunhofer IIS – web platform for audio applications (PR1260373)</td><td class="when">30 Nov 2026</td><td>Deadline passed</td></tr>
+      <tr><td>Saxony palaces, Meissen – mobile discovery app</td><td class="when">30 Nov 2026</td><td>Deadline passed</td></tr>
+      <tr><td>ZUG – PtX/BtX analysis tool (017-E-2605)</td><td class="when">26 Nov 2026</td><td>Deadline passed; required PtX and life-cycle-assessment experts</td></tr>
+      <tr><td>Earlier November tenders: Jobcenter Kreis Bergstraße AI prototype, LDBV/IT-DLZ Bayern, Uni Magdeburg web app, DBR77, Bamberg MoMM app, FIZ Karlsruhe framework, Bezirk Oberbayern PAB database</td><td class="when">Nov 2026</td><td>Deadlines passed</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ================= QUALIFYING ================= -->
+<aside class="qualify" data-status="all">
+  <h2>How we qualify a tender</h2>
+  <p>Five questions, in order; we stop at the first "no":</p>
+  <ol>
+    <li><strong>Pass/fail rules.</strong> Can the team meet every eligibility rule today, with named people? We read the eligibility list itself (Eignungskriterien), not just the scoring: friendly scoring often sits next to strict entry rules.</li>
+    <li><strong>Time.</strong> Is there enough time for concept, price and forms (typically 3–6 working days), plus portal set-up?</li>
+    <li><strong>Capacity.</strong> Can one or two people deliver it alongside current work, for the whole term?</li>
+    <li><strong>Domain.</strong> Do we know the subject, or is there a named partner who does?</li>
+    <li><strong>Contract risk.</strong> Are liability, fixed price and payment-after-acceptance terms acceptable?</li>
+  </ol>
+  <p>What tends to suit a small team:</p>
+  <ul>
+    <li>A defined piece of work with a clear end, rather than operations with tight response-time promises</li>
+    <li>Scoring on people (CV, test task, interview) rather than company size</li>
+    <li>Roughly 6–18 months of work for 1–2 people</li>
+    <li>No rule demanding three or more named staff or a stand-in within days</li>
+    <li>Technology the team already uses: Python, data and AI/LLM, web (React/TypeScript), iOS, C#/.NET, Elixir</li>
+  </ul>
+  <p>Where a gap is only in references or one specialist skill, German procurement law allows subcontractors, joint bids (Bietergemeinschaft) and borrowing a partner's capacity (Eignungsleihe), all declared in the bid.</p>
+</aside>
+
+<footer>
+  Compiled from public tender notices and published tender documents. Not legal advice; the buyer's portal is authoritative. Status as of 14 Dec 2026.
+</footer>
+
+</div>
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.filter button');
+  var sections = document.querySelectorAll('section[data-status]');
+  function apply(which) {
+    for (var i = 0; i < sections.length; i++) {
+      var s = sections[i];
+      s.hidden = !(which === 'all' || s.getAttribute('data-status') === which);
+    }
+    for (var j = 0; j < buttons.length; j++) {
+      var b = buttons[j];
+      b.setAttribute('aria-pressed', b.getAttribute('data-filter') === which ? 'true' : 'false');
+    }
+  }
+  for (var k = 0; k < buttons.length; k++) {
+    buttons[k].addEventListener('click', function () { apply(this.getAttribute('data-filter')); });
+  }
+})();
+</script>
+</body>
+</html>
