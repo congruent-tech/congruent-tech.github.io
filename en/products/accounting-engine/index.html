@@ -1,0 +1,63 @@
+---
+layout: default
+title: Accounting Engine (coming soon) - transparent bookkeeping for German UG and GmbH
+description: A transparent accounting engine for small German limited companies. From bank statement and receipts to VAT returns, annual accounts and the E-Bilanz, every figure checked twice. Coming soon; pilot partners welcome.
+permalink: /en/products/accounting-engine/
+lang: en
+translation_url: /de/produkte/buchhaltung/
+---
+<div class="wrap">
+  <section class="hero">
+    <p class="kicker"><a href="/en/products/" style="color:inherit;text-decoration:none">Products</a> · Accounting · Germany</p>
+    <h1 class="measure">Accounting Engine <span class="tag">Coming soon</span></h1>
+    <p class="lead">From the bank statement and the receipts to the VAT returns, the annual accounts and the
+      E-Bilanz, for small German UG and GmbH. Every figure is computed in the open and checked a second way,
+      and where something is missing, it says so instead of guessing.</p>
+    <div class="actions">
+      <a class="btn primary" href="/en/contact-us/">Become a pilot partner</a>
+      <a class="btn" href="#proof">How we know it works</a>
+    </div>
+    <p class="fine">In development · SKR03 · UG and GmbH · German and English</p>
+  </section>
+
+  <pre class="terminal"><code><span class="c"># what you bring: the bank statement as CSV, the invoices as PDF or photo</span>
+<span class="c"># what comes out, step by step, each one checked before the next</span>
+check 2025          <span class="c"># every booking tied to its receipt, every figure cross-checked</span>
+ustva 2025 3        <span class="c"># the VAT return's Kennziffern, as the ELSTER form asks for them</span>
+jahresabschluss 2025  <span class="c"># balance sheet, profit and loss, the shareholders' resolution</span>
+ebilanz 2025        <span class="c"># the E-Bilanz as XBRL, validated and sent through ELSTER's ERiC</span></code></pre>
+
+  <section id="proof" class="section">
+    <div class="cols">
+      <div><h2 style="font-size:1.2rem;margin-top:0">Proven on real books</h2>
+        <p>Before it was allowed to produce anything new, the engine had to reproduce six years of a real company's
+          filed accounts from the tax adviser's DATEV journals, to the cent. It runs our own books today.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">E-Bilanz, end to end</h2>
+        <p>From the books to XBRL (HGB taxonomy), validated with ELSTER's own ERiC library and transmitted.
+          Our own 2025 E-Bilanz was accepted by ELSTER this way, with our own registered software.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">No booking without a receipt</h2>
+        <p>Every bank row and every entry is tied to its document, and the amounts are compared. A receipt that is
+          not addressed to the company is flagged before its VAT is reclaimed.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Checked twice, refuses to guess</h2>
+        <p>Openings against last year's closing, the VAT return against the ledger, the bank balance against the
+          bank. An unknown account stops the E-Bilanz instead of being placed somewhere silently.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">AI that is held to rules</h2>
+        <p>An assistant reads receipts and proposes the account and the VAT code with its reason. The engine then
+          checks every proposal; what fails is refused, not booked.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Plain files, readable rules</h2>
+        <p>The books are plain CSV files with the documents beside them, and every rule is readable, tested code.
+          Nothing is locked in a database you cannot open.</p></div>
+    </div>
+  </section>
+
+  <section class="section measure" style="padding-bottom:5rem">
+    <h2>For tax advisers and founders</h2>
+    <p><strong>Steuerkanzleien and bookkeeping offices</strong> with many small UG and GmbH clients: the year-end
+      chain costs the same effort for a small client as for a large one. We are looking for a few offices to try it
+      on anonymised cases and tell us what it needs to save them time.</p>
+    <p><strong>Founders</strong> who want to understand their own books: see how every figure is made, from the
+      bank row to the return.</p>
+    <p style="margin-top:1.2rem">It is not certified software and does not replace your tax adviser's judgement.
+      If you would like a demo or to be a pilot partner, <a href="/en/contact-us/">get in touch</a>.</p>
+  </section>
+</div>
