@@ -1,0 +1,143 @@
+---
+layout: default
+title: Git47Extension - Git status badges and file history in the Mac Finder
+description: Git47Extension shows the git status of every file as a badge in Finder, and opens every earlier version of a file with its changes from the right-click menu. Fast, local, private.
+permalink: /en/products/git47extension/
+lang: en
+translation_url: /de/produkte/git47extension/
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Git47Extension",
+  "operatingSystem": "macOS 12 or later",
+  "applicationCategory": "DeveloperApplication",
+  "description": "Git status badges in Finder and the full history of any file, with readable diffs, from the right-click menu.",
+  "image": "https://congruent-tech.github.io/assets/products/git47extension/history-window.png",
+  "publisher": { "@type": "Organization", "name": "Congruent Tech UG", "url": "https://congruent-tech.github.io" }
+}
+</script>
+<div class="wrap">
+  <section class="hero">
+    <img class="icon" src="/assets/products/git47extension/icon.png" alt="Git47Extension app icon" width="128" height="128">
+    <p class="kicker"><a href="/en/products/" style="color:inherit;text-decoration:none">Products</a> · Mac · Finder extension</p>
+    <h1 class="measure">Git47Extension <span class="tag">Beta</span></h1>
+    <p class="lead">See what changed in your project without leaving Finder. Every file shows its git status as a badge,
+      and every earlier version of a file is one right-click away.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/congruent-tech-berlin/hindsight-releases/releases/latest/download/Hindsight.dmg">Download Git47Extension</a>
+      <a class="btn" href="#features">See what it does</a>
+    </div>
+    <p class="fine">macOS 12 or later · Apple silicon and Intel · signed and notarized · public beta · free for 6 months · badges free forever</p>
+    <p class="fine">Formerly called Hindsight. The current download, version 0.6.0, still installs under that name; the next version uses the new one and replaces it.</p>
+  </section>
+
+  <figure class="shot">
+    <img src="/assets/products/git47extension/history-window.png" width="1400" height="600" loading="lazy"
+         alt="The Git47Extension history window: a list of commits that changed a file on the left, and the changes of the selected commit on the right">
+    <figcaption>Right-click a file in Finder and choose Git History… to see every version of it.</figcaption>
+  </figure>
+
+  <section id="features" class="section">
+    <div class="cols two">
+      <div>
+        <h2 style="font-size:1.2rem;margin-top:0">Badges on every file</h2>
+        <p>Files and folders in a git repository get a small badge, so you see at a glance what is
+          finished and what is not. A folder shows the most important state of what is inside it.</p>
+        <ul style="padding-left:1.1rem">
+          <li><strong>✓</strong> committed, nothing changed</li>
+          <li><strong>M</strong> modified · <strong>A</strong> added · <strong>D</strong> deleted inside</li>
+          <li><strong>?</strong> new, not yet in git · <strong>!</strong> merge conflict</li>
+          <li>Ignored files get no badge</li>
+        </ul>
+      </div>
+      <div>
+        <h2 style="font-size:1.2rem;margin-top:0">Every version of a file</h2>
+        <p><strong>Git History…</strong> lists every commit that touched a file, renames included, with
+          your uncommitted changes at the top. For each version you choose what to see: the changes made
+          in that commit, the difference to the file as it is now, or the whole file as it was. Save or
+          open any old version with one click.</p>
+      </div>
+      <div>
+        <h2 style="font-size:1.2rem;margin-top:0">Commit from Finder</h2>
+        <p><strong>Commit Changes…</strong> shows what changed in the repository. Stage, unstage, write a
+          message and commit. Discarding a change moves your version to the Trash first, so a wrong click
+          can be undone.</p>
+      </div>
+      <div>
+        <h2 style="font-size:1.2rem;margin-top:0">The small things</h2>
+        <p>The <strong>Git</strong> menu copies the branch name, opens the folder in Terminal, or opens the
+          file on GitHub or GitLab. Diffs show right-to-left text such as Persian and Arabic the right way
+          round, and follow light and dark mode.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section measure">
+    <h2>Fast, and it stays on your Mac</h2>
+    <dl class="facts" style="grid-template-columns:9rem 1fr">
+      <dt>Light on your Mac</dt><dd>Git47Extension asks git only about the folders you are looking at,
+        caches the answer, and backs off on very large repositories. It never takes git's lock, so it
+        does not get in the way of your editor or terminal.</dd>
+      <dt>Nothing leaves your Mac</dt><dd>No account, no tracking, no network calls. Even the
+        license key is checked offline.</dd>
+      <dt>Uses your own git</dt><dd>Git47Extension runs the git that is already installed
+        (it comes with Apple's Command Line Tools), so it reads your repositories exactly as git does.</dd>
+    </dl>
+  </section>
+
+  <section id="support" class="section measure">
+    <p class="kicker">Public beta</p>
+    <h2 style="margin-top:0">Free for 6 months, while we listen</h2>
+    <p>Every feature is free for 6 months, and your ideas decide what comes next. After that, Git History,
+      Commit Changes and the Git menu need a license: planned <strong>€1.99 one-time, per Mac</strong>.
+      Online purchase is coming soon; until then, <strong>Request a License…</strong> in the app emails us.
+      The Finder badges stay free for good.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/congruent-tech-berlin/hindsight-releases/releases/latest/download/Hindsight.dmg">Download Git47Extension</a>
+      {% if site.git47extension_tip_url and site.git47extension_tip_url != "" %}
+      <a class="btn" href="{{ site.git47extension_tip_url }}" target="_blank" rel="noopener">Buy me a coffee <span class="sub">PayPal</span></a>
+      {% endif %}
+      <a class="btn" href="mailto:{{ site.email }}?subject=Git47Extension%3A%20tell%20me%20when%20licenses%20are%20on%20sale">Email me when licenses are on sale</a>
+    </div>
+    <p class="fine">What do you use it for, and what is missing? Every message is read
+      and shapes what comes next. In the app: <strong>Git47Extension › Send Feedback…</strong>, or
+      <a href="mailto:{{ site.email }}?subject=Git47Extension%20feedback">email us</a>.</p>
+  </section>
+
+  <section class="section measure faq" style="padding-bottom:5rem">
+    <h2>Questions</h2>
+    <details>
+      <summary>Do I need to set anything up?</summary>
+      <p>Open the downloaded disk image, drag Git47Extension to Applications and open it once.
+        It switches on its Finder extension for you. Badges appear in every git repository you open in Finder.</p>
+    </details>
+    <details>
+      <summary>Does it work with iCloud Drive or Dropbox folders?</summary>
+      <p>Not in folders that macOS shows through a cloud provider (iCloud Drive, Dropbox,
+        OneDrive, Google Drive): macOS does not allow Finder badges there. Repositories anywhere else, including
+        external drives, work.</p>
+    </details>
+    <details>
+      <summary>Can it damage my repository?</summary>
+      <p>The badges and the history only read. Changes happen only when you click
+        Stage, Commit or Discard in the commit window, and Discard puts your version in the Trash first.</p>
+    </details>
+    <details>
+      <summary>I already use another Finder badge app.</summary>
+      <p>macOS lets only one extension badge a folder. Switch the other one off in
+        System Settings › General › Login Items &amp; Extensions › Finder before you try Git47Extension.</p>
+    </details>
+    <details>
+      <summary>What happens when my 6 months are over?</summary>
+      <p>Git History, Commit Changes and the Git menu stop until you add a license
+        (planned €1.99, one-time, for your Mac). The Finder badges keep working. Until online purchase opens, click
+        <strong>Request a License…</strong> in Git47Extension › License… and we'll email you a key.</p>
+    </details>
+    <details>
+      <summary>How do I remove it?</summary>
+      <p>Quit Git47Extension and move it from Applications to the Trash. The Finder extension goes with it.</p>
+    </details>
+  </section>
+</div>

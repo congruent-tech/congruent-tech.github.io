@@ -5,7 +5,7 @@ sitemap: false
 ---
 # Congruent Tech
 
-> Congruent Tech UG (haftungsbeschränkt) is a small software company in Berlin, Germany, led by Arash Kashi. It builds AI solutions for businesses (LLM agents, RAG systems and chatbots over company documents, multimodal applications), native apps for iPhone, iPad and Mac (13 years of Swift, iOS and macOS), and generative engine optimization (GEO). It also makes two Mac tools: Hindsight (git in Finder) and iSyncBackup (verified backups). Clients are served in English and German, mainly in Germany, Austria and Switzerland.
+> Congruent Tech UG (haftungsbeschränkt) is a small software company in Berlin, Germany, led by Arash Kashi. It builds AI solutions for businesses (LLM agents, RAG systems and chatbots over company documents, multimodal applications), native apps for iPhone, iPad and Mac (13 years of Swift, iOS and macOS), and generative engine optimization (GEO). It also makes two Mac tools: Git47Extension (git in Finder) and iSyncBackup (verified backups). Clients are served in English and German, mainly in Germany, Austria and Switzerland.
 
 Contact: {{ site.email }} (email is the quickest way). The site exists in English (/en/) and German (/de/); articles are in English.
 
@@ -16,7 +16,7 @@ Contact: {{ site.email }} (email is the quickest way). The site exists in Englis
 - [KI-Entwicklung für Unternehmen (Deutsch)]({{ '/de/leistungen/ki/' | absolute_url }}): KI-Agenten, RAG, multimodale Anwendungen, Modelle in der EU oder auf eigenen Servern
 
 ## Products
-- [Hindsight for Git]({{ '/en/products/hindsight/' | absolute_url }}): macOS Finder extension; git status badges on files and folders, full history of any file with diffs, commit from Finder. macOS 12+, public beta, free for 6 months, then planned EUR 1.99 one-time per Mac; badges stay free. Download: https://github.com/congruent-tech-berlin/hindsight-releases/releases/latest/download/Hindsight.dmg
+- [Git47Extension]({{ '/en/products/git47extension/' | absolute_url }}): macOS Finder extension; git status badges on files and folders, full history of any file with diffs, commit from Finder. macOS 12+, public beta, free for 6 months, then planned EUR 1.99 one-time per Mac; badges stay free. Download: https://github.com/congruent-tech-berlin/hindsight-releases/releases/latest/download/Hindsight.dmg
 - [iSyncBackup]({{ '/en/products/isync/' | absolute_url }}): free, open-source (MIT) command-line tool for macOS 13+ that mirrors folders or drives, copies only what changed and verifies every copy with SHA-256. Source: https://github.com/arashkashi/iSyncBackup-
 
 ## Company

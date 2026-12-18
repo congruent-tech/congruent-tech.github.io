@@ -20,8 +20,8 @@
 
 title: Congruent Tech UG
 email: congruent.tech.ug@gmail.com
-# Tip jar for Hindsight (Ko-fi or Buy Me a Coffee). Empty hides the button.
-hindsight_tip_url: "https://paypal.me/arashkashithegreat"
+# Tip jar for Git47Extension (Ko-fi or Buy Me a Coffee). Empty hides the button.
+git47extension_tip_url: "https://paypal.me/arashkashithegreat"
 description: >- # this means to ignore newlines until "baseurl:"
   Berlin software engineer building AI-powered products — RAG systems, LLM agents,
   and developer tooling — on 13 years of Swift, iOS and macOS experience, shipped
