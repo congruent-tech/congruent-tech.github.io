@@ -1,0 +1,116 @@
+---
+layout: default
+title: E-Bilanz kostenlos selbst erstellen und an ELSTER senden – für UG, GmbH und e.K.
+description: Kostenlose Open-Source-Software für die E-Bilanz (§ 5b EStG). Aus der Saldenliste wird die XBRL-Datei, geprüft und über ELSTERs ERiC übermittelt. Für UG, GmbH, e.K. und bilanzierende Einzelunternehmer. Apache-2.0.
+lang: de
+translation_url: /en/products/ebilanz/
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ebilanz",
+  "alternateName": "E-Bilanz Software (Open Source)",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "macOS, Linux, Windows (Python 3.9+)",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "codeRepository": "https://github.com/arashkashi/ebilanz",
+  "downloadUrl": "https://github.com/arashkashi/ebilanz/releases/latest",
+  "inLanguage": ["de", "en"],
+  "description": "Kostenlose Software für die E-Bilanz nach § 5b EStG: XBRL aus der Saldenliste, geprüft und über ERiC an ELSTER übermittelt.",
+  "publisher": { "@type": "Organization", "name": "Congruent Tech UG", "url": "https://congruent-tech.github.io" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Wer muss eine E-Bilanz abgeben?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jedes Unternehmen, das seinen Gewinn durch Bilanzierung ermittelt (§ 5b EStG): jede UG und GmbH, der eingetragene Kaufmann (e.K.) und Einzelunternehmer, die bilanzieren. Wer seinen Gewinn mit der Einnahmenüberschussrechnung (EÜR) ermittelt, gibt keine E-Bilanz ab, sondern die Anlage EÜR." } },
+    { "@type": "Question", "name": "Ist die Software wirklich kostenlos?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ja. Sie ist Open Source unter der Apache-Lizenz 2.0. ERiC, die Bibliothek der Finanzverwaltung, laden Sie kostenlos selbst im ELSTER-Entwicklerportal herunter." } },
+    { "@type": "Question", "name": "Was brauche ich dafür?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Python 3.9 oder neuer, Ihre Saldenliste als CSV, die Stammdaten der Firma, ERiC mit einer eigenen HerstellerID aus dem ELSTER-Entwicklerportal und Ihr ELSTER-Zertifikat zum Senden." } },
+    { "@type": "Question", "name": "Ersetzt die Software meine Steuerberatung?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nein. Sie erstellt und prüft die Datei aus Ihren Zahlen. Für die Richtigkeit des Abschlusses und der Übermittlung bleiben Sie verantwortlich; es ist keine zertifizierte Software." } }
+  ]
+}
+</script>
+<div class="wrap">
+  <section class="hero">
+    <p class="kicker"><a href="/de/produkte/" style="color:inherit;text-decoration:none">Produkte</a> · Kostenlos · Open Source (Apache-2.0)</p>
+    <h1 class="measure">E-Bilanz selbst erstellen und an ELSTER senden</h1>
+    <p class="lead">Kostenlose Software für die E-Bilanz nach § 5b EStG. Aus Ihrer Saldenliste wird die XBRL-Datei
+      der HGB-Taxonomie, sie wird geprüft und über ERiC, die Bibliothek von ELSTER, validiert und übermittelt.
+      Für UG, GmbH, den eingetragenen Kaufmann (e.K.) und bilanzierende Einzelunternehmer.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/arashkashi/ebilanz/releases/latest">Herunterladen</a>
+      <a class="btn" href="#so-gehts">So geht's</a>
+    </div>
+    <p class="fine">Python 3.9 oder neuer · macOS, Linux, Windows · keine Installation nötig · HGB-Taxonomie 6.8 (Wirtschaftsjahre bis 2025)</p>
+  </section>
+
+  <pre class="terminal"><code><span class="c"># 1. die E-Bilanz aus der Saldenliste erstellen</span>
+python3 -I saldenliste.py saldenliste.csv stammdaten.csv 2025 --adopted 2026-06-30
+
+<span class="c"># 2. ohne ERiC prüfen</span>
+python3 -I validate.py E-Bilanz-2025.xbrl
+
+<span class="c"># 3. mit ERiC validieren, dann erst testweise, dann echt senden</span>
+python3 eric_send.py validate E-Bilanz-2025.xbrl --stammdaten stammdaten.csv --hersteller-id &lt;Ihre-ID&gt;</code></pre>
+
+  <section class="section">
+    <div class="cols">
+      <div><h2 style="font-size:1.2rem;margin-top:0">Von ELSTER angenommen</h2>
+        <p>Mit genau dieser Software haben wir die E-Bilanz 2025 unserer eigenen UG übermittelt, und ELSTER hat sie
+          angenommen. ERiC validiert die Beispielfirmen ohne Fehler und ohne Hinweise.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Prüft, bevor gesendet wird</h2>
+        <p>Jede Summe wird über den Rechenbaum der Taxonomie nachgerechnet und mit Ihrem Abschluss verglichen.
+          Ein Konto ohne Zuordnung wird gemeldet, statt irgendwo stillschweigend zu landen.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Ohne Buchhaltungsprogramm</h2>
+        <p>Sie brauchen nur die Saldenliste als CSV: Konto, Bezeichnung, Bilanzzeile, Anfangs- und Endsaldo.
+          Ein Beispiel liegt bei. Buchhaltungsprogramme können die Software auch direkt aufrufen.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">SKR03 inklusive</h2>
+        <p>Die Zuordnung der SKR03-Konten zur Taxonomie ist dabei, für Kapitalgesellschaften und für
+          Einzelunternehmen. Abweichende Konten ergänzen Sie in einer kleinen Datei.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Kleine und volle GuV</h2>
+        <p>Die verkürzte GuV der Kleinstkapitalgesellschaft (MicroBilG) oder die volle GuV nach dem
+          Gesamtkostenverfahren; auf Wunsch mit Kontennachweis.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Offen und nachvollziehbar</h2>
+        <p>Lesbarer Python-Code ohne Abhängigkeiten, über 90 Tests. Ihre Daten bleiben auf Ihrem Rechner.</p></div>
+    </div>
+  </section>
+
+  <section id="so-gehts" class="section measure">
+    <h2>So geht's</h2>
+    <ol>
+      <li><strong>Herunterladen</strong> und entpacken: <a href="https://github.com/arashkashi/ebilanz/releases/latest">die neueste Version auf GitHub</a>.</li>
+      <li><strong>Zwei Dateien ausfüllen</strong>, ausgehend von den Beispielen im Ordner <code>examples/</code>: die Stammdaten der Firma und die Saldenliste.</li>
+      <li><strong>Erstellen und prüfen</strong> mit <code>saldenliste.py</code> und <code>validate.py</code>.</li>
+      <li><strong>ERiC besorgen</strong>: im ELSTER-Entwicklerportal registrieren, ERiC herunterladen und Ihre <strong>eigene HerstellerID</strong> erhalten. Nutzen Sie nie die eines anderen: Sie benennt, wer die übermittelten Daten erstellt hat.</li>
+      <li><strong>Validieren, testweise senden, dann echt senden</strong> mit <code>eric_send.py</code> und Ihrem ELSTER-Zertifikat. Die PIN geben Sie selbst ein; sie wird nirgends gespeichert.</li>
+    </ol>
+    <p>Die genaue Anleitung steht in der <a href="https://github.com/arashkashi/ebilanz#quick-start">README</a>.</p>
+  </section>
+
+  <section class="section measure" style="padding-bottom:5rem">
+    <h2>Häufige Fragen</h2>
+    <h3>Wer muss eine E-Bilanz abgeben?</h3>
+    <p>Wer seinen Gewinn durch Bilanzierung ermittelt (§ 5b EStG): jede UG und GmbH, der eingetragene Kaufmann (e.K.)
+      und Einzelunternehmer, die bilanzieren. Freiberufler und kleine Gewerbetreibende mit
+      <strong>Einnahmenüberschussrechnung (EÜR)</strong> geben keine E-Bilanz ab, sondern die Anlage EÜR.</p>
+    <h3>Was ist nicht abgedeckt?</h3>
+    <p>Personengesellschaften (GbR, OHG, KG) und ein negatives Kapitalkonto eines Einzelunternehmers. Die Taxonomie
+      6.8 gilt für Wirtschaftsjahre bis 2025.</p>
+    <h3>Ersetzt das meine Steuerberatung?</h3>
+    <p>Nein. Die Software erstellt und prüft die Datei aus Ihren Zahlen; für den Abschluss und die Übermittlung bleiben
+      Sie verantwortlich. Es ist keine zertifizierte Software, und sie kommt ohne Gewährleistung
+      (<a href="https://github.com/arashkashi/ebilanz/blob/main/LICENSE">Apache-2.0</a>).</p>
+    <h3>Gibt es mehr als die E-Bilanz?</h3>
+    <p>Die E-Bilanz ist ein Baustein unserer <a href="/de/produkte/buchhaltung/">Buchhaltungs-Engine</a>, die vom
+      Kontoauszug bis zum Abschluss führt. Fragen oder Fehler: <a href="https://github.com/arashkashi/ebilanz/issues">GitHub Issues</a>
+      oder <a href="/de/kontakt/">schreiben Sie uns</a>.</p>
+  </section>
+</div>

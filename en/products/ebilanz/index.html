@@ -1,0 +1,86 @@
+---
+layout: default
+title: Free E-Bilanz software - create and send the German E-Bilanz to ELSTER yourself
+description: Free, open-source software for the German E-Bilanz (§ 5b EStG). Turns a trial balance into the XBRL file, checks it and transmits it through ELSTER's ERiC. For UG, GmbH, e.K. and sole traders who keep a balance sheet. Apache-2.0.
+permalink: /en/products/ebilanz/
+lang: en
+translation_url: /de/produkte/e-bilanz/
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ebilanz",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "macOS, Linux, Windows (Python 3.9+)",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "codeRepository": "https://github.com/arashkashi/ebilanz",
+  "downloadUrl": "https://github.com/arashkashi/ebilanz/releases/latest",
+  "description": "Free software for the German E-Bilanz (§ 5b EStG): XBRL from a trial balance, checked and transmitted to ELSTER through ERiC.",
+  "publisher": { "@type": "Organization", "name": "Congruent Tech UG", "url": "https://congruent-tech.github.io" }
+}
+</script>
+<div class="wrap">
+  <section class="hero">
+    <p class="kicker"><a href="/en/products/" style="color:inherit;text-decoration:none">Products</a> · Free · open source (Apache-2.0)</p>
+    <h1 class="measure">Create the E-Bilanz yourself and send it to ELSTER</h1>
+    <p class="lead">Free software for the German E-Bilanz (§ 5b EStG). It turns your trial balance into the XBRL
+      file of the HGB taxonomy, checks it, and validates and transmits it through ERiC, ELSTER's own library.
+      For UG, GmbH, the registered merchant (e.K.) and sole traders who keep a balance sheet.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/arashkashi/ebilanz/releases/latest">Download</a>
+      <a class="btn" href="#how">How it works</a>
+    </div>
+    <p class="fine">Python 3.9 or later · macOS, Linux, Windows · nothing to install · HGB taxonomy 6.8 (financial years up to 2025)</p>
+  </section>
+
+  <pre class="terminal"><code><span class="c"># 1. the E-Bilanz from the trial balance</span>
+python3 -I saldenliste.py saldenliste.csv stammdaten.csv 2025 --adopted 2026-06-30
+
+<span class="c"># 2. check it without ERiC</span>
+python3 -I validate.py E-Bilanz-2025.xbrl
+
+<span class="c"># 3. validate with ERiC, then a test transmission, then the real one</span>
+python3 eric_send.py validate E-Bilanz-2025.xbrl --stammdaten stammdaten.csv --hersteller-id &lt;your-id&gt;</code></pre>
+
+  <section class="section">
+    <div class="cols">
+      <div><h2 style="font-size:1.2rem;margin-top:0">Accepted by ELSTER</h2>
+        <p>We sent our own UG's 2025 E-Bilanz with exactly this software, and ELSTER accepted it. ERiC validates the
+          example companies with no errors and no hints.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Checks before it sends</h2>
+        <p>Every total is recomputed through the taxonomy's calculation tree and compared with your accounts. An
+          account without a position is reported, never placed somewhere silently.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">No bookkeeping program needed</h2>
+        <p>All it needs is the trial balance as CSV: account, name, balance-sheet line, opening and closing
+          balance. An example is included. Bookkeeping programs can also call it directly.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">SKR03 included</h2>
+        <p>The mapping of SKR03 accounts to the taxonomy is included, for companies and for sole traders. Accounts
+          that differ go into a small file of your own.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Short and full GuV</h2>
+        <p>The short profit and loss of a micro company (MicroBilG) or the full one by the nature-of-expense method,
+          optionally with the account-level Kontennachweis.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Open and readable</h2>
+        <p>Readable Python with no dependencies and more than 90 tests. Your data stays on your computer.</p></div>
+    </div>
+  </section>
+
+  <section id="how" class="section measure" style="padding-bottom:5rem">
+    <h2>How it works</h2>
+    <ol>
+      <li><strong>Download</strong> and unpack <a href="https://github.com/arashkashi/ebilanz/releases/latest">the latest release</a>.</li>
+      <li><strong>Fill in two files</strong> from the examples in <code>examples/</code>: the company's master data and the trial balance.</li>
+      <li><strong>Create and check</strong> with <code>saldenliste.py</code> and <code>validate.py</code>.</li>
+      <li><strong>Get ERiC</strong>: register in ELSTER's developer portal, download ERiC and receive <strong>your own HerstellerID</strong>. Never use someone else's: it names who made the transmitted data.</li>
+      <li><strong>Validate, send a test, then send for real</strong> with <code>eric_send.py</code> and your ELSTER certificate. You type the PIN yourself; it is never stored.</li>
+    </ol>
+    <p>Who needs an E-Bilanz: every business that determines its profit by balance sheet, so every UG and GmbH, the
+      e.K. and sole traders who keep a balance sheet. Freelancers and small traders on the cash-basis EÜR file the
+      Anlage EÜR instead. Not covered: partnerships (GbR, OHG, KG). It is not certified software, comes with no
+      warranty (<a href="https://github.com/arashkashi/ebilanz/blob/main/LICENSE">Apache-2.0</a>) and does not
+      replace your tax adviser. Full guide in the <a href="https://github.com/arashkashi/ebilanz#quick-start">README</a>;
+      questions in <a href="https://github.com/arashkashi/ebilanz/issues">GitHub issues</a>. It is one part of our
+      <a href="/en/products/accounting-engine/">accounting engine</a>.</p>
+  </section>
+</div>
