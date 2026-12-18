@@ -33,7 +33,7 @@ translation_url: /de/produkte/
     <li><a href="/en/products/accounting-engine/">
       <span class="meta"><span class="app-mark" aria-hidden="true">€</span></span>
       <span><span class="title">Accounting Engine <span class="tag">Coming soon</span></span>
-      <span class="desc" style="display:block">From the bank statement and the receipts to the VAT returns, the annual accounts and the E-Bilanz, for small German UG and GmbH. Every figure checked twice.</span>
+      <span class="desc" style="display:block">From the bank statement and the receipts to the VAT returns, the annual accounts and the E-Bilanz, for small German businesses, from UG and GmbH to sole traders and freelancers. Every figure checked twice.</span>
       <span class="desc small muted" style="display:block">In development · pilot partners welcome</span></span>
     </a></li>
   </ul>

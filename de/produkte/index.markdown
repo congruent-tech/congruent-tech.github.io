@@ -32,7 +32,7 @@ translation_url: /en/products/
     <li><a href="/de/produkte/buchhaltung/">
       <span class="meta"><span class="app-mark" aria-hidden="true">€</span></span>
       <span><span class="title">Buchhaltungs-Engine <span class="tag">Bald verfügbar</span></span>
-      <span class="desc" style="display:block">Vom Kontoauszug und den Belegen bis zur Umsatzsteuer, zum Jahresabschluss und zur E-Bilanz, für kleine UG und GmbH. Jede Zahl doppelt geprüft.</span>
+      <span class="desc" style="display:block">Vom Kontoauszug und den Belegen bis zur Umsatzsteuer, zum Jahresabschluss und zur E-Bilanz, für kleine Unternehmen, von UG und GmbH bis zu Einzelunternehmen und Freiberuflern. Jede Zahl doppelt geprüft.</span>
       <span class="desc small muted" style="display:block">In Entwicklung · Pilotpartner willkommen</span></span>
     </a></li>
   </ul>

@@ -236,6 +236,16 @@ img.app-mark { display: block; background: none; }  /* real app icons: same box 
   .highlight .gd { color: #fca5a5; } .highlight .gi { color: #86efac; }
 }
 
+/* product screenshots */
+.screens .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 1.5rem; margin-top: 1.5rem; }
+.screens .shots.phone-row { grid-template-columns: 1fr; justify-items: center; }
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--rule); box-shadow: 0 6px 24px rgba(0,0,0,.08); }
+.shot.phone img { max-width: 300px; border-radius: 22px; }
+.shot figcaption { font-size: .9rem; color: var(--ink-3); margin-top: .6rem; line-height: 1.45; }
+.shot.phone figcaption { max-width: 300px; }
+@media (max-width: 760px) { .screens .shots { grid-template-columns: 1fr; } }
+
 @media print {
   .site-head, .site-foot, .consent, .menu-toggle { display: none !important; }
   body { background: #fff; color: #000; }

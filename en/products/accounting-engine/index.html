@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Accounting Engine (coming soon) - transparent bookkeeping for German UG and GmbH
-description: A transparent accounting engine for small German limited companies. From bank statement and receipts to VAT returns, annual accounts and the E-Bilanz, every figure checked twice. Coming soon; pilot partners welcome.
+title: Accounting Engine (coming soon) - transparent bookkeeping for German small businesses
+description: A transparent accounting engine for small German businesses, from UG and GmbH to sole traders and freelancers. From bank statement and receipts to VAT returns, annual accounts and the E-Bilanz, every figure checked twice. Coming soon; pilot partners welcome.
 permalink: /en/products/accounting-engine/
 lang: en
 translation_url: /de/produkte/buchhaltung/
@@ -11,13 +11,13 @@ translation_url: /de/produkte/buchhaltung/
     <p class="kicker"><a href="/en/products/" style="color:inherit;text-decoration:none">Products</a> · Accounting · Germany</p>
     <h1 class="measure">Accounting Engine <span class="tag">Coming soon</span></h1>
     <p class="lead">From the bank statement and the receipts to the VAT returns, the annual accounts and the
-      E-Bilanz, for small German UG and GmbH. Every figure is computed in the open and checked a second way,
+      E-Bilanz, for small German businesses: UG and GmbH, the registered merchant (e.K.), sole traders and freelancers. Every figure is computed in the open and checked a second way,
       and where something is missing, it says so instead of guessing.</p>
     <div class="actions">
       <a class="btn primary" href="/en/contact-us/">Become a pilot partner</a>
       <a class="btn" href="#proof">How we know it works</a>
     </div>
-    <p class="fine">In development · SKR03 · UG and GmbH · German and English</p>
+    <p class="fine">In development · SKR03 · UG, GmbH, e.K., sole traders, freelancers (EÜR) · German and English</p>
   </section>
 
   <pre class="terminal"><code><span class="c"># what you bring: the bank statement as CSV, the invoices as PDF or photo</span>
@@ -26,6 +26,50 @@ check 2025          <span class="c"># every booking tied to its receipt, every f
 ustva 2025 3        <span class="c"># the VAT return's Kennziffern, as the ELSTER form asks for them</span>
 jahresabschluss 2025  <span class="c"># balance sheet, profit and loss, the shareholders' resolution</span>
 ebilanz 2025        <span class="c"># the E-Bilanz as XBRL, validated and sent through ELSTER's ERiC</span></code></pre>
+
+  <section class="section screens">
+    <h2>See it work</h2>
+    <p class="measure">Screens from our demo, with invented companies only. You bring the bank statement and the receipts; the app asks the legal form first and then shows only what that business owes.</p>
+    <div class="shots">
+      <figure class="shot">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/legal-form-choice-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/legal-form-choice.webp" alt="Choosing the legal form in the demo app" width="1440" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Choosing the legal form first: UG, GmbH, e.K., sole trader or freelancer, each with what it owes at year end.</figcaption>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/company-overview-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/company-overview.webp" alt="A company's overview in the demo app" width="1440" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>A company's overview: its goal, the four steps, the data it holds and what is still open.</figcaption>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/suggestions-receipt-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/suggestions-receipt.webp" alt="A booking suggestion beside its receipt" width="1440" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>A booking suggestion checked against its receipt: account, VAT code, the engine's checks and the posting.</figcaption>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/result-key-figures-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/result-key-figures.webp" alt="The result of a sole trader's year" width="1440" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>The result for a sole trader on the EÜR: income, expenses, profit and trade tax after the allowance.</figcaption>
+      </figure>
+    </div>
+    <div class="shots phone-row">
+      <figure class="shot phone">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/phone-result-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/phone-result.webp" alt="The demo app on a phone" width="390" height="844" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>On the phone: a freelancer's EÜR and profit for Anlage S.</figcaption>
+      </figure>
+    </div>
+  </section>
 
   <section id="proof" class="section">
     <div class="cols">

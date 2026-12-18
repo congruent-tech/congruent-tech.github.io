@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Buchhaltungs-Engine (bald verfügbar) – transparente Buchhaltung für UG und GmbH
-description: Eine transparente Buchhaltungs-Engine für kleine Kapitalgesellschaften. Vom Kontoauszug und den Belegen bis zur Umsatzsteuer, zum Jahresabschluss und zur E-Bilanz, jede Zahl doppelt geprüft. Bald verfügbar; Pilotpartner willkommen.
+title: Buchhaltungs-Engine (bald verfügbar) – transparente Buchhaltung für kleine Unternehmen
+description: Eine transparente Buchhaltungs-Engine für kleine Unternehmen, von UG und GmbH bis zu Einzelunternehmen und Freiberuflern. Vom Kontoauszug und den Belegen bis zur Umsatzsteuer, zum Jahresabschluss und zur E-Bilanz, jede Zahl doppelt geprüft. Bald verfügbar; Pilotpartner willkommen.
 lang: de
 translation_url: /en/products/accounting-engine/
 ---
@@ -10,13 +10,13 @@ translation_url: /en/products/accounting-engine/
     <p class="kicker"><a href="/de/produkte/" style="color:inherit;text-decoration:none">Produkte</a> · Buchhaltung · Deutschland</p>
     <h1 class="measure">Buchhaltungs-Engine <span class="tag">Bald verfügbar</span></h1>
     <p class="lead">Vom Kontoauszug und den Belegen bis zur Umsatzsteuer-Voranmeldung, zum Jahresabschluss und zur
-      E-Bilanz, für kleine UG und GmbH. Jede Zahl wird nachvollziehbar berechnet und auf einem zweiten Weg geprüft,
+      E-Bilanz, für kleine Unternehmen: UG und GmbH, den eingetragenen Kaufmann (e.K.), Einzelunternehmen und Freiberufler. Jede Zahl wird nachvollziehbar berechnet und auf einem zweiten Weg geprüft,
       und wo etwas fehlt, sagt sie es, statt zu raten.</p>
     <div class="actions">
       <a class="btn primary" href="/de/kontakt/">Pilotpartner werden</a>
       <a class="btn" href="#nachweis">Woher wir wissen, dass es stimmt</a>
     </div>
-    <p class="fine">In Entwicklung · SKR03 · UG und GmbH · Deutsch und Englisch</p>
+    <p class="fine">In Entwicklung · SKR03 · UG, GmbH, e.K., Einzelunternehmen, Freiberufler (EÜR) · Deutsch und Englisch</p>
   </section>
 
   <pre class="terminal"><code><span class="c"># was Sie mitbringen: den Kontoauszug als CSV, die Rechnungen als PDF oder Foto</span>
@@ -25,6 +25,50 @@ check 2025          <span class="c"># jede Buchung mit ihrem Beleg, jede Zahl ge
 ustva 2025 3        <span class="c"># die Kennziffern der Voranmeldung, wie ELSTER sie verlangt</span>
 jahresabschluss 2025  <span class="c"># Bilanz, GuV und Feststellungsbeschluss</span>
 ebilanz 2025        <span class="c"># die E-Bilanz als XBRL, geprüft und über ERiC an ELSTER übermittelt</span></code></pre>
+
+  <section class="section screens">
+    <h2>So sieht es aus</h2>
+    <p class="measure">Bilder aus unserer Demo, nur mit erfundenen Firmen. Sie bringen den Kontoauszug und die Belege; die App fragt zuerst die Rechtsform und zeigt dann nur, was dieses Unternehmen schuldet.</p>
+    <div class="shots">
+      <figure class="shot">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/legal-form-choice-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/legal-form-choice.webp" alt="Die Wahl der Rechtsform in der Demo-App" width="1440" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Zuerst die Rechtsform: UG, GmbH, e.K., Einzelunternehmen oder Freiberufler, jeweils mit dem, was am Jahresende fällig ist.</figcaption>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/company-overview-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/company-overview.webp" alt="Die Übersicht einer Firma in der Demo-App" width="1440" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Die Übersicht einer Firma: Ziel, vier Schritte, vorhandene Daten und was noch offen ist.</figcaption>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/suggestions-receipt-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/suggestions-receipt.webp" alt="Ein Buchungsvorschlag neben seinem Beleg" width="1440" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Ein Buchungsvorschlag, geprüft am Beleg: Konto, Steuerschlüssel, die Prüfungen der Engine und der Buchungssatz.</figcaption>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/result-key-figures-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/result-key-figures.webp" alt="Das Jahresergebnis eines Einzelunternehmens" width="1440" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Das Ergebnis eines Einzelunternehmens mit EÜR: Einnahmen, Ausgaben, Gewinn und Gewerbesteuer nach dem Freibetrag.</figcaption>
+      </figure>
+    </div>
+    <div class="shots phone-row">
+      <figure class="shot phone">
+        <picture>
+          <source srcset="/assets/products/accounting-engine/phone-result-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="/assets/products/accounting-engine/phone-result.webp" alt="Die Demo-App auf dem Telefon" width="390" height="844" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Auf dem Telefon: EÜR und Gewinn für die Anlage S einer Freiberuflerin.</figcaption>
+      </figure>
+    </div>
+  </section>
 
   <section id="nachweis" class="section">
     <div class="cols">
