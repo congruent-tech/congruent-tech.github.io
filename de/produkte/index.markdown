@@ -8,7 +8,7 @@ translation_url: /en/products/
 <div class="wrap page">
   <p class="kicker">Produkte</p>
   <h1 class="measure">Produkte</h1>
-  <p class="lead">Software, die wir für unsere eigene Arbeit bauen und allen zur Verfügung stellen: kleine, schnelle Mac-Apps und bald unsere Buchhaltungs-Engine.</p>
+  <p class="lead">Software, die wir für unsere eigene Arbeit bauen und allen zur Verfügung stellen: kleine, schnelle Mac-Apps, unsere kostenlose E-Bilanz-Software und bald unsere Buchhaltungs-Engine.</p>
 
   <ul class="entries section" style="margin-top:3rem">
     <li><a href="/de/produkte/git47extension/">
@@ -22,6 +22,12 @@ translation_url: /en/products/
       <span><span class="title">iSyncBackup</span>
       <span class="desc" style="display:block">Spiegelt einen Ordner oder ein ganzes Laufwerk auf ein anderes Laufwerk, kopiert nur Geändertes und prüft jede Kopie mit SHA-256, bevor es SYNCED meldet. Geben Sie nur <code>isync</code> ein, und es führt Sie durch alles.</span>
       <span class="desc small muted" style="display:block">macOS 13 oder neuer · Kommandozeile · kostenlos, Open Source</span></span>
+    </a></li>
+    <li><a href="/de/produkte/e-bilanz/">
+      <span class="meta"><span class="app-mark" aria-hidden="true">§</span></span>
+      <span><span class="title">E-Bilanz</span>
+      <span class="desc" style="display:block">Die E-Bilanz aus der Saldenliste erstellen, prüfen und über ERiC an ELSTER senden. Für UG, GmbH und e.K.</span>
+      <span class="desc small muted" style="display:block">Python · kostenlos, Open Source (Apache-2.0)</span></span>
     </a></li>
     <li><a href="/de/produkte/buchhaltung/">
       <span class="meta"><span class="app-mark" aria-hidden="true">€</span></span>

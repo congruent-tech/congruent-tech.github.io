@@ -18,6 +18,7 @@ Contact: {{ site.email }} (email is the quickest way). The site exists in Englis
 ## Products
 - [Git47Extension]({{ '/en/products/git47extension/' | absolute_url }}): macOS Finder extension; git status badges on files and folders, full history of any file with diffs, commit from Finder. macOS 12+, public beta, free for 6 months, then planned EUR 1.99 one-time per Mac; badges stay free. Download: https://github.com/congruent-tech-berlin/hindsight-releases/releases/latest/download/Hindsight.dmg
 - [iSyncBackup]({{ '/en/products/isync/' | absolute_url }}): free, open-source (MIT) command-line tool for macOS 13+ that mirrors folders or drives, copies only what changed and verifies every copy with SHA-256. Source: https://github.com/arashkashi/iSyncBackup-
+- [E-Bilanz]({{ '/en/products/ebilanz/' | absolute_url }}): free, open-source (Apache-2.0) Python software for the German E-Bilanz (§ 5b EStG) of UG, GmbH and e.K.: XBRL from a trial balance CSV, checked, validated and sent to ELSTER through ERiC (user's own ERiC and HerstellerID). German page: {{ '/de/produkte/e-bilanz/' | absolute_url }}. Source: https://github.com/arashkashi/ebilanz
 
 ## Company
 - [About]({{ '/en/about-us/' | absolute_url }}): who we are and what we work on
