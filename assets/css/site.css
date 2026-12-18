@@ -138,6 +138,7 @@ p { margin: 0 0 1.1rem; }
 .product-row { display: grid; grid-template-columns: 4rem 1fr; gap: 1.25rem; align-items: start; }
 .product-row img, .app-mark { width: 4rem; height: 4rem; border-radius: 22%; }
 .app-mark { display: grid; place-items: center; background: var(--ink); color: var(--paper); font: 700 1.5rem var(--sans); }
+img.app-mark { display: block; background: none; }  /* real app icons: same box as the letter marks */
 
 /* Columns of short text blocks separated by hairlines (no cards) */
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0 3rem; }
