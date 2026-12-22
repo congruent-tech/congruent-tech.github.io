@@ -26,6 +26,45 @@ ustva 2025 3        <span class="c"># die Kennziffern der Voranmeldung, wie ELST
 jahresabschluss 2025  <span class="c"># Bilanz, GuV und Feststellungsbeschluss</span>
 ebilanz 2025        <span class="c"># die E-Bilanz als XBRL, geprüft und über ERiC an ELSTER übermittelt</span></code></pre>
 
+  <section id="herausforderungen" class="section">
+    <h2>Fünf Probleme der Branche und was die Engine dagegen tut</h2>
+    <p class="measure">Steuerkanzleien und Buchhaltungsbüros nennen Jahr für Jahr dieselben Probleme. So begegnet
+      die Engine jedem davon, und wo noch nicht.</p>
+    <div class="cols">
+      <div><h3>1. Zu wenige Fachkräfte</h3>
+        <p>Kanzleien finden nicht genug Personal, und die Routinebuchung frisst die Stunden für die Beratung.
+          <strong>Die Engine:</strong> liest den Kontoauszug, schlägt für jede Zeile Konto und Steuerschlüssel mit
+          Begründung vor und prüft jeden Vorschlag gegen ihre Regeln. Ihr Team prüft die Ausnahmen, nicht jede
+          Zeile.</p></div>
+      <div><h3>2. Mandanten liefern spät, lückenhaft oder auf Papier</h3>
+        <p>Fehlende Belege und säumige Mandanten bremsen jede Frist.
+          <strong>Die Engine:</strong> nimmt den Bankexport als CSV und Belege als PDF oder Foto, verknüpft jede
+          Buchung mit ihrem Beleg und listet pro Jahr genau, welche Belege noch fehlen. So fragen Sie einmal nach,
+          und zwar das Richtige.</p></div>
+      <div><h3>3. Regeln, die sich ständig ändern</h3>
+        <p>Neue Grenzen, neue Formulare, neue Taxonomien: jeden Mandanten richtig zu halten, ist Daueraufwand.
+          <strong>Die Engine:</strong> hält jede Regel als lesbaren, getesteten Code mit ihrer Rechtsquelle, von der
+          Kleinunternehmergrenze über den Verlustabzug bis zur E-Bilanz-Taxonomie. Geprüft wird sie an 75
+          ausformulierten Fällen über alle Rechtsformen.</p></div>
+      <div><h3>4. Der Abschluss kostet beim Kleinmandanten genauso viel</h3>
+        <p>Bilanz, GuV, Feststellungsbeschluss, Offenlegung und E-Bilanz brauchen bei einer 5.000-Euro-Gesellschaft
+          dieselben Schritte wie bei einer großen, bei kleinem Honorar.
+          <strong>Die Engine:</strong> erstellt alles aus denselben Büchern, jedes gegen die anderen geprüft, auch die E-Bilanz
+          als XBRL, geprüft und über ERiC an ELSTER übermittelt.</p></div>
+      <div><h3>5. Fehler, die spät auffallen und schwer zu finden sind</h3>
+        <p>Eine falsche Umsatzsteuer oder ein Bankkonto, das nicht abstimmt, zeigt sich oft erst beim Abschluss.
+          <strong>Die Engine:</strong> rechnet jede Zahl auf einem zweiten Weg nach (Eröffnung gegen Vorjahresabschluss,
+          Voranmeldung gegen Hauptbuch, Bank gegen den Saldo der Bank) und verweigert, statt zu raten. Jede Zahl
+          führt zurück zur Bankzeile, aus der sie stammt.</p></div>
+    </div>
+    <p class="fine measure">Noch nicht abgedeckt: Lohnbuchhaltung und einige Sonderfälle wie der
+      Investitionsabzugsbetrag (§ 7g EStG) und monatliche Voranmeldungen mit Sondervorauszahlung. Fachkräftemangel,
+      Mitwirkung der Mandanten und Bürokratie nennen Umfragen der Branche, etwa der
+      <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien/datev-seismograf">DATEV-Seismograf</a>,
+      die <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien/datev-digitalisierungsumfrage">DATEV-Digitalisierungsumfrage</a>
+      und das <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien">DATEV-Branchenbarometer</a>.</p>
+  </section>
+
   <section class="section screens">
     <h2>So sieht es aus</h2>
     <p class="measure">Bilder aus unserer Demo, nur mit erfundenen Firmen. Sie bringen den Kontoauszug und die Belege; die App fragt zuerst die Rechtsform und zeigt dann nur, was dieses Unternehmen schuldet.</p>

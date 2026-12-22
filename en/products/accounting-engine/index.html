@@ -27,6 +27,45 @@ ustva 2025 3        <span class="c"># the VAT return's Kennziffern, as the ELSTE
 jahresabschluss 2025  <span class="c"># balance sheet, profit and loss, the shareholders' resolution</span>
 ebilanz 2025        <span class="c"># the E-Bilanz as XBRL, validated and sent through ELSTER's ERiC</span></code></pre>
 
+  <section id="pain-points" class="section">
+    <h2>Five pains of the profession, and what the engine does about them</h2>
+    <p class="measure">Tax advisers and bookkeeping offices name the same problems year after year. Here is how
+      the engine meets each one, and where it does not yet.</p>
+    <div class="cols">
+      <div><h3>1. Too few hands</h3>
+        <p>Offices cannot hire the staff they need, so routine posting eats the hours meant for advice.
+          <strong>The engine:</strong> reads the bank statement, proposes the account and VAT code for every row
+          with its reason, and checks each proposal against its rules. Your people review exceptions, not every
+          line.</p></div>
+      <div><h3>2. Clients who deliver late, incomplete or on paper</h3>
+        <p>Missing receipts and slow clients hold up every deadline.
+          <strong>The engine:</strong> takes the bank export as CSV and receipts as PDF or photo, ties every booking
+          to its document and lists, per year, exactly which receipts are still missing, so you ask once, for
+          the right thing.</p></div>
+      <div><h3>3. Rules that keep changing</h3>
+        <p>New thresholds, new forms, new taxonomies: keeping every client's year right is constant work.
+          <strong>The engine:</strong> holds each rule as readable, tested code with its legal source, from the
+          Kleinunternehmer limits to the loss offset and the E-Bilanz taxonomy. It is checked against 75 written
+          cases across the legal forms.</p></div>
+      <div><h3>4. A year-end that costs the same for a small client</h3>
+        <p>Balance sheet, profit and loss, shareholders' resolution, Offenlegung and E-Bilanz take the same steps
+          for a 5,000-euro company as for a large one, on a small fee.
+          <strong>The engine:</strong> produces all of them from the same books, each checked against the others, including the
+          E-Bilanz as XBRL, validated and sent through ELSTER's ERiC.</p></div>
+      <div><h3>5. Errors found late, and hard to trace</h3>
+        <p>A wrong VAT figure or a bank balance that does not tie often shows up only at year end.
+          <strong>The engine:</strong> computes every figure a second way (openings against last year's closing,
+          the VAT return against the ledger, the bank against the bank's own balance) and refuses instead of
+          guessing. Every figure leads back to the bank row that made it.</p></div>
+    </div>
+    <p class="fine measure">Not yet covered: payroll, and some special cases such as investment deductions (§ 7g)
+      and monthly VAT returns with the special prepayment. The staffing, client and bureaucracy pains are those
+      named in surveys of the profession, for example the
+      <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien/datev-seismograf">DATEV-Seismograf</a>,
+      the <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien/datev-digitalisierungsumfrage">DATEV digitalisation survey</a>
+      and the <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien">DATEV-Branchenbarometer</a>.</p>
+  </section>
+
   <section class="section screens">
     <h2>See it work</h2>
     <p class="measure">Screens from our demo, with invented companies only. You bring the bank statement and the receipts; the app asks the legal form first and then shows only what that business owes.</p>
