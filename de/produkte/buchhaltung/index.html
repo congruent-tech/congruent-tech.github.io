@@ -33,19 +33,19 @@ ebilanz 2025        <span class="c"># die E-Bilanz als XBRL, geprüft und über 
     <div class="cols">
       <div><h3>1. Zu wenige Fachkräfte</h3>
         <p>Kanzleien finden nicht genug Personal, und die Routinebuchung frisst die Stunden für die Beratung.
-          <strong>Die Engine:</strong> liest den Kontoauszug, schlägt für jede Zeile Konto und Steuerschlüssel mit
-          Begründung vor und prüft jeden Vorschlag gegen ihre Regeln. Ihr Team prüft die Ausnahmen, nicht jede
-          Zeile.</p></div>
+          <strong>Die Engine:</strong> liest den Kontoauszug, bucht die Zeilen, die Ihre eigenen Regeln klären, schlägt den
+          Rest danach vor, wie derselbe Empfänger früher gebucht wurde, und prüft jede Buchung gegen ihre Regeln. Ihr
+          Team sieht sich die Ausnahmen an, nicht jede Zeile.</p></div>
       <div><h3>2. Mandanten liefern spät, lückenhaft oder auf Papier</h3>
         <p>Fehlende Belege und säumige Mandanten bremsen jede Frist.
-          <strong>Die Engine:</strong> nimmt den Bankexport als CSV und Belege als PDF oder Foto, verknüpft jede
+          <strong>Die Engine:</strong> liest Bankexporte (CSV, CAMT, MT940), verknüpft jede
           Buchung mit ihrem Beleg und listet pro Jahr genau, welche Belege noch fehlen. So fragen Sie einmal nach,
           und zwar das Richtige.</p></div>
       <div><h3>3. Regeln, die sich ständig ändern</h3>
         <p>Neue Grenzen, neue Formulare, neue Taxonomien: jeden Mandanten richtig zu halten, ist Daueraufwand.
           <strong>Die Engine:</strong> hält jede Regel als lesbaren, getesteten Code mit ihrer Rechtsquelle, von der
-          Kleinunternehmergrenze über den Verlustabzug bis zur E-Bilanz-Taxonomie. Geprüft wird sie an 75
-          ausformulierten Fällen über alle Rechtsformen.</p></div>
+          Kleinunternehmergrenze über den Verlustabzug bis zur E-Bilanz-Taxonomie. Ein Register sagt, wann jeder Satz und jedes Formular neu zu prüfen
+          ist. Getestet wird sie an 75 ausformulierten Fällen über die Rechtsformen.</p></div>
       <div><h3>4. Der Abschluss kostet beim Kleinmandanten genauso viel</h3>
         <p>Bilanz, GuV, Feststellungsbeschluss, Offenlegung und E-Bilanz brauchen bei einer 5.000-Euro-Gesellschaft
           dieselben Schritte wie bei einer großen, bei kleinem Honorar.
@@ -57,12 +57,38 @@ ebilanz 2025        <span class="c"># die E-Bilanz als XBRL, geprüft und über 
           Voranmeldung gegen Hauptbuch, Bank gegen den Saldo der Bank) und verweigert, statt zu raten. Jede Zahl
           führt zurück zur Bankzeile, aus der sie stammt.</p></div>
     </div>
-    <p class="fine measure">Noch nicht abgedeckt: Lohnbuchhaltung und einige Sonderfälle wie der
-      Investitionsabzugsbetrag (§ 7g EStG) und monatliche Voranmeldungen mit Sondervorauszahlung. Fachkräftemangel,
+    <p class="fine measure">Noch nicht abgedeckt: Personengesellschaften, der SKR04, Bücher in Fremdwährung, abweichende Wirtschaftsjahre,
+      die Vorsteuerberichtigung nach § 15a UStG und der Versand von Umsatzsteuer- und Lohnsteuer-Anmeldungen: Sie erhalten die Werte
+      für ELSTER, übermittelt wird nur die E-Bilanz. Fachkräftemangel,
       Mitwirkung der Mandanten und Bürokratie nennen Umfragen der Branche, etwa der
       <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien/datev-seismograf">DATEV-Seismograf</a>,
       die <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien/datev-digitalisierungsumfrage">DATEV-Digitalisierungsumfrage</a>
       und das <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien">DATEV-Branchenbarometer</a>.</p>
+  </section>
+
+  <section id="umfang" class="section">
+    <h2>Was sie abdeckt</h2>
+    <p class="measure">Von der ersten Bankzeile bis zum Bescheid des Finanzamts. Die Zahlen kommen aus festen, getesteten Regeln, nie von einer KI.</p>
+    <div class="cols">
+      <div><h2 style="font-size:1.2rem;margin-top:0">Lohnabrechnung</h2>
+        <p>Für 2025 und 2026: Entgeltabrechnungen, Lohnsteuer nach dem veröffentlichten Programmablaufplan des BMF, Sozialversicherungsbeiträge, die Werte der
+          Lohnsteuer-Anmeldung und die Buchungen. Meldungen an die Krankenkassen geben Sie im SV-Meldeportal ein: Nur zertifizierte Programme dürfen sie senden.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Umsatzsteuer, das ganze Jahr</h2>
+        <p>Monatliche oder vierteljährliche Voranmeldungen mit Sondervorauszahlung, Einkäufe und Verkäufe in der EU, § 13b UStG, die
+          Zusammenfassende Meldung, die Jahreserklärung und die Kleinunternehmerregelung samt dem Tag, an dem sie endet.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Anlagen und Jahresende</h2>
+        <p>Abschreibung, Verkauf von Anlagen, Investitionsabzugsbetrag (§ 7g EStG), Vorräte, Rechnungsabgrenzung und Rückstellungen,
+          Anlagenspiegel und Ausschüttungen mit der einzubehaltenden Steuer.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Wenn der Bescheid kommt</h2>
+        <p>Sie vergleicht den Bescheid mit der Erklärung, nennt den letzten Tag für den Einspruch und listet die Erklärungen,
+          die nicht mehr zu den Büchern passen, mit dem Weg zur Berichtigung.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Bücher, die belegen, dass sie unverändert sind</h2>
+        <p>Ein fertiger Zeitraum lässt sich versiegeln: Jede spätere Änderung wird gemeldet, eine Korrektur bewahrt die alte Fassung
+          und ihren Grund. Ein Befehl packt das Jahr für die Betriebsprüfung.</p></div>
+      <div><h2 style="font-size:1.2rem;margin-top:0">Schritt für Schritt, auch ohne Buchhaltungswissen</h2>
+        <p>Ein geführter Modus stellt eine Frage nach der anderen, sagt, was erledigt ist, was fehlt und was als Nächstes kommt,
+          und überlässt Ihnen die Entscheidungen, die Ihre sind.</p></div>
+    </div>
   </section>
 
   <section class="section screens">
@@ -113,7 +139,8 @@ ebilanz 2025        <span class="c"># die E-Bilanz als XBRL, geprüft und über 
     <div class="cols">
       <div><h2 style="font-size:1.2rem;margin-top:0">An echten Büchern bewiesen</h2>
         <p>Bevor sie Neues erstellen durfte, musste die Engine sechs Jahre eingereichter Abschlüsse eines echten
-          Unternehmens aus den DATEV-Journalen der Steuerberatung centgenau nachbilden. Heute führt sie unsere eigenen Bücher.</p></div>
+          Unternehmens aus den DATEV-Journalen der Steuerberatung centgenau nachbilden. Jede neue Version
+          wird vor der Freigabe mit unseren eigenen Büchern verglichen.</p></div>
       <div><h2 style="font-size:1.2rem;margin-top:0">E-Bilanz durchgängig</h2>
         <p>Von den Büchern zu XBRL (HGB-Taxonomie), geprüft mit ELSTERs eigener ERiC-Bibliothek und übermittelt.
           Unsere eigene E-Bilanz 2025 wurde so von ELSTER angenommen, mit unserer eigenen registrierten Software.</p></div>
@@ -124,7 +151,7 @@ ebilanz 2025        <span class="c"># die E-Bilanz als XBRL, geprüft und über 
         <p>Eröffnung gegen den Vorjahresabschluss, Voranmeldung gegen das Hauptbuch, Bankstand gegen die Bank.
           Ein unbekanntes Konto stoppt die E-Bilanz, statt stillschweigend irgendwo zu landen.</p></div>
       <div><h2 style="font-size:1.2rem;margin-top:0">KI mit klaren Regeln</h2>
-        <p>Ein Assistent liest Belege und schlägt Konto und Steuerschlüssel mit Begründung vor. Die Engine prüft jeden
+        <p>In unserer Demo-App liest ein Assistent Belege und schlägt Konto und Steuerschlüssel mit Begründung vor. Die Engine prüft jeden
           Vorschlag; was durchfällt, wird abgelehnt, nicht gebucht.</p></div>
       <div><h2 style="font-size:1.2rem;margin-top:0">Einfache Dateien, lesbare Regeln</h2>
         <p>Die Bücher sind einfache CSV-Dateien mit den Belegen daneben, und jede Regel ist lesbarer, getesteter Code.
