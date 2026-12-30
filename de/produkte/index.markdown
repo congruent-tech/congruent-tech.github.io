@@ -8,7 +8,7 @@ translation_url: /en/products/
 <div class="wrap page">
   <p class="kicker">Produkte</p>
   <h1 class="measure">Produkte</h1>
-  <p class="lead">Software, die wir für unsere eigene Arbeit bauen und allen zur Verfügung stellen: kleine, schnelle Mac-Apps, unsere kostenlose E-Bilanz-Software und bald unsere Buchhaltungs-Engine.</p>
+  <p class="lead">Software, die wir für unsere eigene Arbeit bauen und allen zur Verfügung stellen: kleine, schnelle Mac-Apps, unsere kostenlose E-Bilanz-Software und bald unsere Buchhaltungs-Engine und die App dazu.</p>
 
   <ul class="entries section" style="margin-top:3rem">
     <li><a href="/de/produkte/git47extension/">
@@ -28,6 +28,12 @@ translation_url: /en/products/
       <span><span class="title">E-Bilanz</span>
       <span class="desc" style="display:block">Die E-Bilanz aus der Saldenliste erstellen, prüfen und über ERiC an ELSTER senden. Für UG, GmbH und e.K.</span>
       <span class="desc small muted" style="display:block">Python · kostenlos, Open Source (Apache-2.0)</span></span>
+    </a></li>
+    <li><a href="/de/produkte/books/">
+      <span class="meta"><img class="app-mark" src="/assets/products/books/icon.png" alt="App-Symbol von Books" width="64" height="64"></span>
+      <span><span class="title">Books <span class="tag">Bald verfügbar</span></span>
+      <span class="desc" style="display:block">Die Buchhaltung einer kleinen Firma, auf Ihrem Mac: eine Frage nach der anderen, mit einem Assistenten, der die Antworten zuerst in Ihren Unterlagen sucht.</span>
+      <span class="desc small muted" style="display:block">macOS 14 oder neuer · in Entwicklung · mit kurzem Film</span></span>
     </a></li>
     <li><a href="/de/produkte/buchhaltung/">
       <span class="meta"><span class="app-mark" aria-hidden="true">€</span></span>

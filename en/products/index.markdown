@@ -9,7 +9,7 @@ translation_url: /de/produkte/
 <div class="wrap page">
   <p class="kicker">Products</p>
   <h1 class="measure">Products</h1>
-  <p class="lead">Software we build for our own work and make available to everyone: small, fast Mac apps, our free E-Bilanz software, and soon our accounting engine.</p>
+  <p class="lead">Software we build for our own work and make available to everyone: small, fast Mac apps, our free E-Bilanz software, and soon our accounting engine and the app built on it.</p>
 
   <ul class="entries section" style="margin-top:3rem">
     <li><a href="/en/products/git47extension/">
@@ -29,6 +29,12 @@ translation_url: /de/produkte/
       <span><span class="title">E-Bilanz</span>
       <span class="desc" style="display:block">Create the German E-Bilanz from a trial balance, check it and send it to ELSTER through ERiC. For UG, GmbH and e.K.</span>
       <span class="desc small muted" style="display:block">Python · free, open source (Apache-2.0)</span></span>
+    </a></li>
+    <li><a href="/en/products/books/">
+      <span class="meta"><img class="app-mark" src="/assets/products/books/icon.png" alt="Books app icon" width="64" height="64"></span>
+      <span><span class="title">Books <span class="tag">Coming soon</span></span>
+      <span class="desc" style="display:block">The books of a small German company, on your Mac: one question at a time, with an assistant that looks for the answers in your papers first.</span>
+      <span class="desc small muted" style="display:block">macOS 14 or later · in development · with a short film</span></span>
     </a></li>
     <li><a href="/en/products/accounting-engine/">
       <span class="meta"><span class="app-mark" aria-hidden="true">€</span></span>
