@@ -242,6 +242,8 @@ img.app-mark { display: block; background: none; }  /* real app icons: same box 
 .shot { margin: 0; }
 .shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--rule); box-shadow: 0 6px 24px rgba(0,0,0,.08); }
 .shot.phone img { max-width: 300px; border-radius: 22px; }
+.shot video { display: block; width: 100%; height: auto; border-radius: 10px; background: #0a4a41; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+.shot.film { margin: 2.5rem 0 0; }
 .shot figcaption { font-size: .9rem; color: var(--ink-3); margin-top: .6rem; line-height: 1.45; }
 .shot.phone figcaption { max-width: 300px; }
 @media (max-width: 760px) { .screens .shots { grid-template-columns: 1fr; } }
